@@ -1,0 +1,655 @@
+{
+ "versao": 1,
+ "id": "veneza",
+ "creditos": "Guia independente, sem vínculo com o museu. Pinturas reproduzidas em domínio público, via Wikimedia Commons. Foto do palácio: Dimitris Kamaras, CC BY 2.0.",
+ "museu": "Coleção Peggy Guggenheim",
+ "cidade": "Veneza",
+ "obras": [
+  {
+   "id": "palacio",
+   "titulo": "O palácio e a dona da casa",
+   "artista": "Palazzo Venier dei Leoni",
+   "ano": "",
+   "tecnica": "",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Antes de ser museu, este lugar foi uma casa. Peggy Guggenheim comprou o Palazzo Venier dei Leoni em julho de 1949 e morou aqui por cerca de trinta anos.",
+     "foco": null
+    },
+    {
+     "t": 11.19,
+     "texto": "Em 1951, ela começou a abrir a casa e a coleção ao público, três tardes por semana.",
+     "foco": null
+    },
+    {
+     "t": 18.81,
+     "texto": "Depois doou tudo à Fundação Guggenheim: o palácio em 1970, e a coleção em 1976.",
+     "foco": null
+    },
+    {
+     "t": 26.75,
+     "texto": "Peggy morreu em 23 de dezembro de 1979, aos 81 anos. As cinzas dela estão num canto do jardim.",
+     "foco": null
+    },
+    {
+     "t": 35.49,
+     "texto": "Pense nisso ao entrar nas salas. Estes quadros não foram escolhidos por um comitê. Foram escolhidos por uma pessoa, que vivia com eles.",
+     "foco": null
+    }
+   ],
+   "duracao": 45.3,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/palacio-fcea4f6ccb.jpg",
+    "bytes": 307656
+   },
+   "audio": {
+    "arquivo": "audio/palacio-6d72a73da3.mp3",
+    "bytes": 362622
+   }
+  },
+  {
+   "id": "kandinsky-manchas",
+   "titulo": "Paisagem com manchas vermelhas, nº 2",
+   "artista": "Vasily Kandinsky",
+   "ano": "1913",
+   "tecnica": "Óleo sobre tela, 117,5 × 140 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "À primeira vista, parece só cor. Dê alguns segundos, e uma paisagem começa a aparecer.",
+     "foco": null
+    },
+    {
+     "t": 7.08,
+     "texto": "À esquerda, há picos de montanha, um atrás do outro.",
+     "foco": [
+      17,
+      28,
+      2.2
+     ]
+    },
+    {
+     "t": 11.31,
+     "texto": "Kandinsky conhecia bem uma paisagem assim. A partir de 1908, passou temporadas em Murnau, no sul da Alemanha, perto dos Alpes.",
+     "foco": null
+    },
+    {
+     "t": 20.65,
+     "texto": "Olhe a faixa clara que sobe até sair do quadro. Ele vinha pintando igrejas na paisagem, e com o tempo a torre virou isto: uma forma alongada, quase sem dizer que é torre.",
+     "foco": [
+      60,
+      20,
+      2
+     ]
+    },
+    {
+     "t": 31.28,
+     "texto": "No meio está a mancha vermelha que dá nome à obra. É para ela que o olho sempre volta.",
+     "foco": [
+      52,
+      46,
+      2.8
+     ]
+    },
+    {
+     "t": 37.51,
+     "texto": "Repare como a tinta é fina e deixa o fundo branco respirar. A luz do quadro vem daí.",
+     "foco": null
+    }
+   ],
+   "duracao": 43.8,
+   "imagem": {
+    "l": 979,
+    "a": 814,
+    "arquivo": "obras/kandinsky-manchas-f7dfacd139.jpg",
+    "bytes": 138228
+   },
+   "audio": {
+    "arquivo": "audio/kandinsky-manchas-ef6cb997f2.mp3",
+    "bytes": 350919
+   }
+  },
+  {
+   "id": "delaunay",
+   "titulo": "Janelas abertas simultaneamente",
+   "artista": "Robert Delaunay",
+   "ano": "1912",
+   "tecnica": "Óleo sobre tela, 57 × 123 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Uma tela oval, coberta de pedaços de cor que parecem vidro.",
+     "foco": null
+    },
+    {
+     "t": 4.65,
+     "texto": "Procure perto do centro uma forma verde, comprida e pontuda. É um fantasma da Torre Eiffel.",
+     "foco": [
+      54,
+      30,
+      2.6
+     ]
+    },
+    {
+     "t": 11.54,
+     "texto": "Em 1912, Delaunay já tinha quase abandonado as figuras. Mas a torre, símbolo da vida moderna, ainda aparece.",
+     "foco": null
+    },
+    {
+     "t": 21.04,
+     "texto": "Ele aprendeu com o cubismo a partir a imagem em pedaços. A diferença está na cor: os cubistas usavam tons apagados, e ele usa cores transparentes, como luz passando por um prisma.",
+     "foco": null
+    },
+    {
+     "t": 32.1,
+     "texto": "Agora deixe o olho andar. Ele pula do laranja para o azul, do azul para o verde, e não para em lugar nenhum. Nenhuma parte manda nas outras.",
+     "foco": [
+      80,
+      48,
+      2
+     ]
+    }
+   ],
+   "duracao": 41.7,
+   "imagem": {
+    "l": 1280,
+    "a": 626,
+    "arquivo": "obras/delaunay-09cc8c2911.jpg",
+    "bytes": 157479
+   },
+   "audio": {
+    "arquivo": "audio/delaunay-c1fce9a69b.mp3",
+    "bytes": 333783
+   }
+  },
+  {
+   "id": "malevich",
+   "titulo": "Sem título",
+   "artista": "Kazimir Malevich",
+   "ano": "cerca de 1916",
+   "tecnica": "Óleo sobre tela, 53 × 53 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Não há nada para reconhecer aqui, e é de propósito. Malevich chamou essa pintura de suprematismo: só linhas retas, planos e cor.",
+     "foco": null
+    },
+    {
+     "t": 9.46,
+     "texto": "As formas estão quase todas inclinadas. Por isso parecem se mover, como se o conjunto girasse devagar.",
+     "foco": null
+    },
+    {
+     "t": 17.06,
+     "texto": "Veja como elas se sobrepõem no centro. Uma passa na frente da outra, e surge uma profundidade sem perspectiva nenhuma.",
+     "foco": [
+      50,
+      48,
+      2
+     ]
+    },
+    {
+     "t": 25.27,
+     "texto": "O branco em volta não é um fundo vazio. É espaço, e parece continuar para além da tela.",
+     "foco": null
+    },
+    {
+     "t": 32.05,
+     "texto": "O quadro é pequeno, tem 53 centímetros de lado. Dê um passo para trás e veja como ele parece maior do que é.",
+     "foco": null
+    }
+   ],
+   "duracao": 40.2,
+   "imagem": {
+    "l": 1280,
+    "a": 1294,
+    "arquivo": "obras/malevich-b1dfd56a38.jpg",
+    "bytes": 438030
+   },
+   "audio": {
+    "arquivo": "audio/malevich-ccfb886f9d.mp3",
+    "bytes": 321871
+   }
+  },
+  {
+   "id": "kandinsky-cruz",
+   "titulo": "Cruz branca",
+   "artista": "Vasily Kandinsky",
+   "ano": "1922",
+   "tecnica": "Óleo sobre tela, 100,5 × 110,6 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Se você já ouviu a outra obra de Kandinsky deste guia, compare. Passaram nove anos. As manchas soltas deram lugar a círculos, linhas e ângulos.",
+     "foco": null
+    },
+    {
+     "t": 11.34,
+     "texto": "Ele chamava o começo dos anos 20 de seu período frio.",
+     "foco": null
+    },
+    {
+     "t": 15.6,
+     "texto": "A cruz branca do título está no alto, à direita. Ela nasce do próprio xadrez de losangos.",
+     "foco": [
+      86,
+      27,
+      2.6
+     ]
+    },
+    {
+     "t": 22.44,
+     "texto": "À esquerda, há dois sinais parecidos com o número 3, de cabeça para baixo. As setas ao lado sugerem que a tela pode girar.",
+     "foco": [
+      25,
+      64,
+      2.3
+     ]
+    },
+    {
+     "t": 31.21,
+     "texto": "Se puder, incline a cabeça. O quadro continua funcionando.",
+     "foco": null
+    }
+   ],
+   "duracao": 36.8,
+   "imagem": {
+    "l": 979,
+    "a": 880,
+    "arquivo": "obras/kandinsky-cruz-e9ed584b1b.jpg",
+    "bytes": 161437
+   },
+   "audio": {
+    "arquivo": "audio/kandinsky-cruz-b522df6fee.mp3",
+    "bytes": 294704
+   }
+  },
+  {
+   "id": "klee",
+   "titulo": "Jardim mágico",
+   "artista": "Paul Klee",
+   "ano": "1926",
+   "tecnica": "Óleo sobre gesso em tela de arame, na moldura do artista, 52,9 × 44,9 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Chegue perto, sem tocar. Isto não é uma tela comum. Klee pintou sobre gesso, aplicado numa malha de arame.",
+     "foco": null
+    },
+    {
+     "t": 8.44,
+     "texto": "Por isso a superfície parece uma parede antiga, gasta pelo tempo.",
+     "foco": [
+      40,
+      82,
+      2.4
+     ]
+    },
+    {
+     "t": 13.21,
+     "texto": "Há pequenos prédios riscados, com janelas e portas.",
+     "foco": [
+      18,
+      46,
+      2.8
+     ]
+    },
+    {
+     "t": 17.57,
+     "texto": "E há um rosto verde, no centro, que sai de uma espécie de taça, como uma planta.",
+     "foco": [
+      51,
+      50,
+      2.8
+     ]
+    },
+    {
+     "t": 23.11,
+     "texto": "Quanto ao círculo azul, cabe a você decidir: lua, fruta ou planeta.",
+     "foco": [
+      73,
+      39,
+      2.8
+     ]
+    },
+    {
+     "t": 28.23,
+     "texto": "Em 1926, Klee voltava a dar aulas na Bauhaus, na nova sede em Dessau. Ele estudava o crescimento das plantas, e nesse ano misturou jardins e construções em várias obras.",
+     "foco": null
+    },
+    {
+     "t": 40.55,
+     "texto": "Até a moldura é dele. Ela faz parte do trabalho.",
+     "foco": null
+    }
+   ],
+   "duracao": 45.0,
+   "imagem": {
+    "l": 1280,
+    "a": 1492,
+    "arquivo": "obras/klee-bc65d4b5da.jpg",
+    "bytes": 680751
+   },
+   "audio": {
+    "arquivo": "audio/klee-321c88a62d.mp3",
+    "bytes": 360950
+   }
+  },
+  {
+   "id": "doesburg",
+   "titulo": "Contracomposição XIII",
+   "artista": "Theo van Doesburg",
+   "ano": "1925–1926",
+   "tecnica": "Óleo sobre tela, 49,9 × 50 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Poucas formas, poucas cores, e mesmo assim nada fica parado.",
+     "foco": null
+    },
+    {
+     "t": 4.99,
+     "texto": "O segredo são as diagonais. Elas cortam o quadro inteiro e parecem empurrar as formas para fora.",
+     "foco": null
+    },
+    {
+     "t": 12.07,
+     "texto": "O vermelho avança da direita e encosta no preto num único ponto. Toda a tensão do quadro está ali.",
+     "foco": [
+      42,
+      59,
+      2.8
+     ]
+    },
+    {
+     "t": 18.93,
+     "texto": "No canto, um pedaço de amarelo equilibra o peso do vermelho.",
+     "foco": [
+      9,
+      76,
+      2.6
+     ]
+    },
+    {
+     "t": 23.25,
+     "texto": "Guarde estas diagonais na memória e compare com a obra de Mondrian neste guia, em que só existem linhas verticais e horizontais.",
+     "foco": null
+    }
+   ],
+   "duracao": 31.1,
+   "imagem": {
+    "l": 980,
+    "a": 1006,
+    "arquivo": "obras/doesburg-45253118c6.jpg",
+    "bytes": 89822
+   },
+   "audio": {
+    "arquivo": "audio/doesburg-30f1b8f304.mp3",
+    "bytes": 249146
+   }
+  },
+  {
+   "id": "mondrian",
+   "titulo": "Composição nº 1 com cinza e vermelho",
+   "artista": "Piet Mondrian",
+   "ano": "1938–1939",
+   "tecnica": "Óleo sobre tela, 105,2 × 102,3 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Linhas pretas, retângulos brancos, e quase nada de cor.",
+     "foco": null
+    },
+    {
+     "t": 4.95,
+     "texto": "Quase. Procure bem embaixo, à direita: há um pequeno retângulo vermelho.",
+     "foco": [
+      75,
+      97,
+      3
+     ]
+    },
+    {
+     "t": 10.95,
+     "texto": "Tampe esse vermelho com a mão, de longe. O quadro muda.",
+     "foco": null
+    },
+    {
+     "t": 15.66,
+     "texto": "As linhas parecem calculadas, mas não são. Mondrian não usava fórmula matemática. Ele decidia cada distância pela intuição.",
+     "foco": null
+    },
+    {
+     "t": 24.91,
+     "texto": "Ele morou em Londres entre 1938 e 1940, e este é um dos quadros mais austeros dele em matéria de cor.",
+     "foco": null
+    },
+    {
+     "t": 33.39,
+     "texto": "O que ele queria era repouso. Fique um pouco mais e veja se funciona com você.",
+     "foco": null
+    }
+   ],
+   "duracao": 39.4,
+   "imagem": {
+    "l": 1170,
+    "a": 1206,
+    "arquivo": "obras/mondrian-256cbc5931.jpg",
+    "bytes": 114109
+   },
+   "audio": {
+    "arquivo": "audio/mondrian-6c7e5f0897.mp3",
+    "bytes": 316020
+   }
+  },
+  {
+   "id": "picasso",
+   "cor": "#23688C",
+   "titulo": "Na praia",
+   "artista": "Pablo Picasso",
+   "ano": "1937",
+   "tecnica": "Óleo, conté e giz sobre tela, 129,1 × 194 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Praia, mar e céu: três faixas planas, sem mais detalhes.",
+     "foco": null
+    },
+    {
+     "t": 5.5,
+     "texto": "Na frente, duas banhistas brincam com um barquinho. Os corpos parecem esculturas, mas o gesto é de criança.",
+     "foco": null
+    },
+    {
+     "t": 13.18,
+     "texto": "Agora olhe o horizonte. Há uma terceira figura, que observa as duas. A cena tranquila fica um pouco ameaçadora.",
+     "foco": null
+    },
+    {
+     "t": 21.37,
+     "texto": "Picasso pintou esta tela em fevereiro de 1937. O museu lembra histórias antigas de mulheres espiadas no banho, como Diana e Susana.",
+     "foco": null
+    },
+    {
+     "t": 31.71,
+     "texto": "Peggy comprou o quadro em Nova York, em 1947. Depois ele ficou no hall de entrada desta casa.",
+     "foco": null
+    }
+   ],
+   "duracao": 39.6,
+   "audio": {
+    "arquivo": "audio/picasso-0db9b0543c.mp3",
+    "bytes": 317065
+   }
+  },
+  {
+   "id": "ernst",
+   "cor": "#A82A1C",
+   "titulo": "A vestição da noiva",
+   "artista": "Max Ernst",
+   "ano": "1940",
+   "tecnica": "Óleo sobre tela, 130,1 × 96,5 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "A cena é elegante e assustadora ao mesmo tempo. Tudo é pintado com técnica tradicional, e nada faz sentido.",
+     "foco": null
+    },
+    {
+     "t": 8.36,
+     "texto": "À esquerda, há um homem-pássaro com uma lança. Ernst se identificava com pássaros e criou um alter ego chamado Loplop. Talvez seja ele.",
+     "foco": null
+    },
+    {
+     "t": 18.02,
+     "texto": "A noiva pode representar Leonora Carrington, artista surrealista inglesa.",
+     "foco": null
+    },
+    {
+     "t": 23.1,
+     "texto": "Procure, no alto à esquerda, um quadro dentro do quadro. A noiva aparece de novo, na mesma pose, caminhando entre ruínas.",
+     "foco": null
+    },
+    {
+     "t": 31.93,
+     "texto": "Ali o pintor usou uma técnica chamada decalcomania: a tinta é prensada na superfície, por exemplo com um vidro, e se espalha sozinha. O acaso ajudou a pintar.",
+     "foco": null
+    }
+   ],
+   "duracao": 42.4,
+   "audio": {
+    "arquivo": "audio/ernst-5573eacbe9.mp3",
+    "bytes": 340052
+   }
+  },
+  {
+   "id": "pollock",
+   "cor": "#23282C",
+   "titulo": "Alquimia",
+   "artista": "Jackson Pollock",
+   "ano": "1947",
+   "tecnica": "Óleo, alumínio, esmalte, areia, pedrinhas, fibras e palitos sobre tecido, 114,6 × 221,3 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Comece de longe. De longe, a pintura parece um ambiente, uma parede inteira.",
+     "foco": null
+    },
+    {
+     "t": 6.47,
+     "texto": "Agora chegue mais perto. Há areia, pedrinhas, fibras e pedaços de madeira misturados à tinta.",
+     "foco": null
+    },
+    {
+     "t": 13.56,
+     "texto": "Esta é uma das primeiras telas em que Pollock derramou a tinta em vez de usar o pincel do jeito comum. Ele deixava a tinta escorrer da lata com a ajuda de um palito, e usava o corpo inteiro.",
+     "foco": null
+    },
+    {
+     "t": 24.56,
+     "texto": "As linhas não desenham nada. Elas são o registro do movimento dele: mais finas, mais grossas, mais rápidas, mais lentas.",
+     "foco": null
+    },
+    {
+     "t": 33.46,
+     "texto": "O título não foi ideia do pintor. Quem sugeriu foram os vizinhos, Ralph Manheim e a mulher dele.",
+     "foco": null
+    }
+   ],
+   "duracao": 40.6,
+   "audio": {
+    "arquivo": "audio/pollock-2661931960.mp3",
+    "bytes": 325633
+   }
+  },
+  {
+   "id": "magritte",
+   "cor": "#1B3C73",
+   "titulo": "O império das luzes",
+   "artista": "René Magritte",
+   "ano": "1953–1954",
+   "tecnica": "Óleo sobre tela, 195,4 × 131,2 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Olhe só a metade de baixo. É noite, a rua está escura.",
+     "foco": null
+    },
+    {
+     "t": 5.3,
+     "texto": "Agora olhe só a metade de cima. É dia, com céu azul e nuvens claras.",
+     "foco": null
+    },
+    {
+     "t": 11.11,
+     "texto": "Cada metade é perfeitamente normal. O impossível está em juntar as duas.",
+     "foco": null
+    },
+    {
+     "t": 16.88,
+     "texto": "Magritte pinta tudo com calma e precisão, sem drama. É essa neutralidade que faz a estranheza crescer aos poucos.",
+     "foco": null
+    },
+    {
+     "t": 25.18,
+     "texto": "Ele gostou tanto da ideia que fez várias versões. Há outras em Nova York, em Houston e em Bruxelas.",
+     "foco": null
+    }
+   ],
+   "duracao": 33.0,
+   "audio": {
+    "arquivo": "audio/magritte-34557e0317.mp3",
+    "bytes": 264402
+   }
+  },
+  {
+   "id": "marini",
+   "cor": "#4F5B3F",
+   "titulo": "O anjo da cidade",
+   "artista": "Marino Marini",
+   "ano": "1948, fundido em 1949",
+   "tecnica": "Bronze, 175 × 176 × 106 cm",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Um cavalo e um cavaleiro, em bronze.",
+     "foco": null
+    },
+    {
+     "t": 3.74,
+     "texto": "O cavalo está plantado no chão, com o pescoço esticado, as orelhas para trás e a boca aberta. O corpo inteiro está tenso.",
+     "foco": null
+    },
+    {
+     "t": 12.54,
+     "texto": "Marini voltou a esse tema muitas vezes. Nas primeiras versões, de 1936, cavalo e cavaleiro eram esguios e calmos. Com os anos, ficaram mais pesados e mais simples.",
+     "foco": null
+    },
+    {
+     "t": 25.58,
+     "texto": "Ele olhava para a escultura etrusca, muito antiga, e queria uma imagem que servisse para o seu próprio tempo.",
+     "foco": null
+    },
+    {
+     "t": 32.39,
+     "texto": "O museu descreve a obra como uma afirmação de força, ligada abertamente à potência sexual.",
+     "foco": null
+    },
+    {
+     "t": 38.95,
+     "texto": "Aqui termina a visita. Obrigado pela companhia.",
+     "foco": null
+    }
+   ],
+   "duracao": 43.4,
+   "audio": {
+    "arquivo": "audio/marini-e30590348a.mp3",
+    "bytes": 347785
+   }
+  }
+ ],
+ "formato": 1
+}
