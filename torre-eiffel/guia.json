@@ -1,0 +1,687 @@
+{
+ "versao": 1,
+ "id": "torre-eiffel",
+ "creditos": "Guia independente, sem vínculo com os lugares. Fotos via Wikimedia Commons, em domínio público ou CC0, exceto: topo da torre, xiquinhosilva, CC BY 2.0; Campo de Marte, Diliff, editada por Fir0002, CC BY 2.5; Escola Militar, DXR, CC BY-SA 3.0; Ponte de Iena, Fernando Losada Rodríguez, CC BY-SA 4.0; Trocadéro, NonOmnisMoriar, CC BY-SA 3.0; Ilha dos Cisnes, Formulavee, CC BY-SA 4.0; Inválidos, Maksim Sokolov (maxergon.com), CC BY-SA 4.0.",
+ "museu": "Torre Eiffel e arredores",
+ "cidade": "Paris",
+ "obras": [
+  {
+   "id": "torre-historia",
+   "area": "torre",
+   "titulo": "A torre que ia ser desmontada",
+   "artista": "Torre Eiffel",
+   "ano": "1887 a 1889",
+   "tecnica": "Ferro",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Esta torre nasceu para uma festa: a Exposição Universal de 1889, que marcava os 100 anos da Revolução Francesa.",
+     "foco": null
+    },
+    {
+     "t": 9.13,
+     "texto": "O projeto saiu da empresa de Gustave Eiffel. Os primeiros desenhos foram dos engenheiros Maurice Koechlin e Émile Nouguier, com o arquiteto Stephen Sauvestre.",
+     "foco": null
+    },
+    {
+     "t": 19.22,
+     "texto": "A obra levou 2 anos, 2 meses e 5 dias, e terminou em março de 1889.",
+     "foco": null
+    },
+    {
+     "t": 26.01,
+     "texto": "Nem todos gostaram. Em 1887, um grupo de artistas e escritores publicou um protesto contra a torre, que chamavam de inútil e monstruosa.",
+     "foco": null
+    },
+    {
+     "t": 37.16,
+     "texto": "Ela tinha licença para ficar de pé só 20 anos. O que a salvou foi a ciência: no alto, uma antena de rádio mostrou que a torre era útil.",
+     "foco": null
+    },
+    {
+     "t": 47.01,
+     "texto": "Por 41 anos, foi a construção mais alta do mundo. Só perdeu o posto em 1930, para um arranha-céu de Nova York.",
+     "foco": null
+    }
+   ],
+   "duracao": 55.0,
+   "imagem": {
+    "l": 692,
+    "a": 1280,
+    "arquivo": "obras/torre-historia-6b4ed0958c.jpg",
+    "bytes": 149231
+   },
+   "audio": {
+    "arquivo": "audio/torre-historia-180fa6e9e8.mp3",
+    "bytes": 440989
+   },
+   "cor": "#496270"
+  },
+  {
+   "id": "torre-ferro",
+   "area": "torre",
+   "titulo": "Ferro e rebites",
+   "artista": "Torre Eiffel",
+   "ano": "1889",
+   "tecnica": "Ferro rebitado",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Chegue perto de um dos quatro pés e olhe para cima. Tudo o que você vê é ferro, preso por rebites.",
+     "foco": null
+    },
+    {
+     "t": 6.86,
+     "texto": "São 18.038 peças de ferro e 2 milhões e meio de rebites. Cada peça foi desenhada e furada na fábrica, antes de chegar aqui.",
+     "foco": null
+    },
+    {
+     "t": 17.0,
+     "texto": "A parte de metal pesa cerca de 7.300 toneladas. Parece muito, mas a torre é leve para o tamanho: o vento passa por dentro dela.",
+     "foco": null
+    },
+    {
+     "t": 26.61,
+     "texto": "As curvas dos pés não são enfeite. Eiffel calculou a forma para resistir ao vento.",
+     "foco": null
+    },
+    {
+     "t": 32.75,
+     "texto": "Para não enferrujar, a torre é repintada mais ou menos a cada 7 anos. São cerca de 60 toneladas de tinta por vez.",
+     "foco": null
+    },
+    {
+     "t": 41.2,
+     "texto": "Abaixo do primeiro andar, procure os nomes gravados em letras douradas. São 72 cientistas e engenheiros franceses, homenageados por Eiffel.",
+     "foco": null
+    }
+   ],
+   "duracao": 51.0,
+   "imagem": {
+    "l": 1280,
+    "a": 878,
+    "arquivo": "obras/torre-ferro-1ec5670621.jpg",
+    "bytes": 353060
+   },
+   "audio": {
+    "arquivo": "audio/torre-ferro-503868a1ee.mp3",
+    "bytes": 408389
+   },
+   "cor": "#3B3F41"
+  },
+  {
+   "id": "torre-andares",
+   "area": "torre",
+   "titulo": "Os três andares",
+   "artista": "Torre Eiffel",
+   "ano": "1889",
+   "tecnica": "",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "A torre tem três andares abertos ao público. O primeiro fica a 57 metros do chão, o segundo a 115 e o último a 276.",
+     "foco": null
+    },
+    {
+     "t": 10.31,
+     "texto": "Com as antenas, a torre chega hoje a 330 metros.",
+     "foco": null
+    },
+    {
+     "t": 14.67,
+     "texto": "Quem sobe de escada vai até o segundo andar. São 674 degraus. Dali em diante, só de elevador.",
+     "foco": null
+    },
+    {
+     "t": 22.85,
+     "texto": "No topo, Gustave Eiffel reservou para si um pequeno escritório. Hoje, bonecos de cera mostram Eiffel recebendo o inventor Thomas Edison.",
+     "foco": null
+    },
+    {
+     "t": 33.82,
+     "texto": "Lá de cima, em dia claro, a vista alcança dezenas de quilômetros.",
+     "foco": null
+    }
+   ],
+   "duracao": 37.9,
+   "imagem": {
+    "l": 1280,
+    "a": 854,
+    "arquivo": "obras/torre-andares-cb715ad7f2.jpg",
+    "bytes": 86868
+   },
+   "audio": {
+    "arquivo": "audio/torre-andares-c80ba429e6.mp3",
+    "bytes": 303690
+   },
+   "cor": "#8EBCE8"
+  },
+  {
+   "id": "torre-luzes",
+   "area": "torre",
+   "titulo": "A torre à noite",
+   "artista": "Torre Eiffel",
+   "ano": "",
+   "tecnica": "",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Volte aqui depois que escurecer. A torre acende em dourado, e esse é um espetáculo à parte.",
+     "foco": null
+    },
+    {
+     "t": 6.8,
+     "texto": "A iluminação dourada de hoje foi criada em 1985 pelo engenheiro de luz Pierre Bideau.",
+     "foco": null
+    },
+    {
+     "t": 13.4,
+     "texto": "A cada hora cheia, a torre cintila por 5 minutos. São 20 mil lâmpadas piscando.",
+     "foco": null
+    },
+    {
+     "t": 19.66,
+     "texto": "Esse brilho estreou na virada para o ano 2000.",
+     "foco": null
+    },
+    {
+     "t": 22.88,
+     "texto": "No topo, um farol gira e corta o céu de Paris.",
+     "foco": null
+    },
+    {
+     "t": 26.77,
+     "texto": "Um detalhe curioso: a torre é de domínio público, mas a iluminação é protegida por direito de autor. Por isso este guia mostra a torre de dia.",
+     "foco": null
+    }
+   ],
+   "duracao": 36.6,
+   "imagem": {
+    "l": 825,
+    "a": 1280,
+    "arquivo": "obras/torre-luzes-3969b8b530.jpg",
+    "bytes": 155858
+   },
+   "audio": {
+    "arquivo": "audio/torre-luzes-84b538b246.mp3",
+    "bytes": 293659
+   },
+   "cor": "#A1ADB2"
+  },
+  {
+   "id": "campo-de-marte",
+   "area": "campo",
+   "titulo": "Campo de Marte",
+   "artista": "Jardim público",
+   "ano": "Século 18",
+   "tecnica": "",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Este gramado comprido atrás da torre é o Campo de Marte. O nome vem de Marte, o deus romano da guerra.",
+     "foco": null
+    },
+    {
+     "t": 7.29,
+     "texto": "Ele foi aberto no século 18 como campo de treino dos alunos da Escola Militar, o prédio que fecha o gramado lá no fundo.",
+     "foco": null
+    },
+    {
+     "t": 15.47,
+     "texto": "Em 27 de agosto de 1783, o físico Jacques Charles soltou daqui o primeiro balão de hidrogênio.",
+     "foco": null
+    },
+    {
+     "t": 23.51,
+     "texto": "Em 14 de julho de 1790, um ano depois da queda da Bastilha, uma multidão se reuniu aqui para a Festa da Federação.",
+     "foco": null
+    },
+    {
+     "t": 32.66,
+     "texto": "No século 19, o campo virou palco das Exposições Universais. Foi para a de 1889 que a torre foi erguida.",
+     "foco": null
+    },
+    {
+     "t": 41.32,
+     "texto": "Hoje é onde os parisienses fazem piquenique. Sente na grama e olhe a torre inteira, sem pressa.",
+     "foco": null
+    }
+   ],
+   "duracao": 48.4,
+   "imagem": {
+    "l": 1280,
+    "a": 1260,
+    "arquivo": "obras/campo-de-marte-da6324ebb5.jpg",
+    "bytes": 798762
+   },
+   "audio": {
+    "arquivo": "audio/campo-de-marte-22b4410273.mp3",
+    "bytes": 388118
+   },
+   "cor": "#7A7C69"
+  },
+  {
+   "id": "escola-militar",
+   "area": "campo",
+   "titulo": "Escola Militar",
+   "artista": "Ange-Jacques Gabriel",
+   "ano": "Fundada em 1751",
+   "tecnica": "",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "No fim do Campo de Marte está a Escola Militar. Ela foi fundada em 1751 pelo rei Luís XV, para formar oficiais entre jovens nobres sem fortuna.",
+     "foco": null
+    },
+    {
+     "t": 11.34,
+     "texto": "O arquiteto foi Ange-Jacques Gabriel, o mesmo da Praça da Concórdia.",
+     "foco": null
+    },
+    {
+     "t": 15.87,
+     "texto": "O aluno mais famoso entrou em 1784, aos 15 anos: Napoleão Bonaparte. Ele se formou em um ano.",
+     "foco": null
+    },
+    {
+     "t": 24.49,
+     "texto": "Olhe a fachada: colunas, um frontão e uma cúpula quadrada no centro.",
+     "foco": null
+    },
+    {
+     "t": 30.23,
+     "texto": "O prédio ainda é militar e não abre para visitas no dia a dia. A vista de fora já vale.",
+     "foco": null
+    }
+   ],
+   "duracao": 35.7,
+   "imagem": {
+    "l": 1280,
+    "a": 525,
+    "arquivo": "obras/escola-militar-5160a554c4.jpg",
+    "bytes": 135944
+   },
+   "audio": {
+    "arquivo": "audio/escola-militar-3e829f0163.mp3",
+    "bytes": 286136
+   },
+   "cor": "#959290"
+  },
+  {
+   "id": "ponte-de-iena",
+   "area": "sena",
+   "titulo": "Ponte de Iena",
+   "artista": "Ponte sobre o Sena",
+   "ano": "1807 a 1814",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "A ponte em frente à torre é a Ponte de Iena. Ela liga a torre ao Trocadéro, do outro lado do Sena.",
+     "foco": null
+    },
+    {
+     "t": 6.56,
+     "texto": "Napoleão mandou construir em 1807. O nome lembra a vitória dele em Iena, na Alemanha, no ano anterior.",
+     "foco": null
+    },
+    {
+     "t": 15.17,
+     "texto": "A ponte ficou pronta em 1814.",
+     "foco": null
+    },
+    {
+     "t": 18.26,
+     "texto": "Olhe os pilares: as águias de pedra são o símbolo do império.",
+     "foco": null
+    },
+    {
+     "t": 22.72,
+     "texto": "Nas quatro pontas, há estátuas de guerreiros ao lado de cavalos: um gaulês, um romano, um árabe e um grego.",
+     "foco": null
+    },
+    {
+     "t": 31.53,
+     "texto": "Para a Exposição de 1937, a ponte foi alargada. Hoje tem 35 metros de largura.",
+     "foco": null
+    }
+   ],
+   "duracao": 38.6,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/ponte-de-iena-3839f3ec92.jpg",
+    "bytes": 475791
+   },
+   "audio": {
+    "arquivo": "audio/ponte-de-iena-7314e875a1.mp3",
+    "bytes": 309123
+   },
+   "cor": "#7F8072"
+  },
+  {
+   "id": "trocadero",
+   "area": "sena",
+   "titulo": "Trocadéro",
+   "artista": "Palácio de Chaillot",
+   "ano": "1937",
+   "tecnica": "",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Suba a escadaria do outro lado do rio. Este terraço, o Trocadéro, dá a vista mais famosa da torre.",
+     "foco": null
+    },
+    {
+     "t": 7.82,
+     "texto": "O nome vem de uma batalha de 1823, na Espanha, vencida pelo exército francês.",
+     "foco": null
+    },
+    {
+     "t": 14.3,
+     "texto": "O prédio de duas alas curvas é o Palácio de Chaillot. Foi construído para a Exposição de 1937.",
+     "foco": null
+    },
+    {
+     "t": 22.22,
+     "texto": "Em 10 de dezembro de 1948, a Assembleia Geral das Nações Unidas se reuniu aqui e adotou a Declaração Universal dos Direitos Humanos.",
+     "foco": null
+    },
+    {
+     "t": 33.37,
+     "texto": "Por isso o terraço entre as duas alas se chama Esplanada dos Direitos Humanos.",
+     "foco": null
+    },
+    {
+     "t": 38.86,
+     "texto": "Abaixo, os jardins descem até o Sena, com uma grande fonte de canhões de água.",
+     "foco": null
+    }
+   ],
+   "duracao": 44.7,
+   "imagem": {
+    "l": 1280,
+    "a": 823,
+    "arquivo": "obras/trocadero-813a185682.jpg",
+    "bytes": 217302
+   },
+   "audio": {
+    "arquivo": "audio/trocadero-3796b4d158.mp3",
+    "bytes": 358443
+   },
+   "cor": "#6A8AA0"
+  },
+  {
+   "id": "quai-branly",
+   "area": "sena",
+   "titulo": "Museu do Quai Branly",
+   "artista": "Jean Nouvel",
+   "ano": "2006",
+   "tecnica": "",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "A poucos passos da torre, atrás de uma parede de vidro, fica o Museu do Quai Branly.",
+     "foco": null
+    },
+    {
+     "t": 5.15,
+     "texto": "Ele abriu em 2006 e guarda artes da África, da Ásia, da Oceania e das Américas.",
+     "foco": null
+    },
+    {
+     "t": 12.27,
+     "texto": "O prédio é do arquiteto Jean Nouvel. Ele fica erguido sobre pilares, por cima de um jardim.",
+     "foco": null
+    },
+    {
+     "t": 18.37,
+     "texto": "Na fachada voltada para o rio, repare na parede coberta de plantas. É um jardim vertical, criado pelo botânico Patrick Blanc.",
+     "foco": null
+    },
+    {
+     "t": 27.52,
+     "texto": "Desde 2016, o museu leva também o nome de Jacques Chirac, o presidente que o idealizou.",
+     "foco": null
+    }
+   ],
+   "duracao": 33.8,
+   "audio": {
+    "arquivo": "audio/quai-branly-b1a2036920.mp3",
+    "bytes": 270671
+   }
+  },
+  {
+   "id": "bir-hakeim",
+   "area": "sena",
+   "titulo": "Ponte de Bir-Hakeim",
+   "artista": "Ponte sobre o Sena",
+   "ano": "1905",
+   "tecnica": "Aço",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Siga o rio até a ponte de dois andares. Embaixo passam carros e pedestres; em cima, o metrô.",
+     "foco": null
+    },
+    {
+     "t": 7.52,
+     "texto": "É a Ponte de Bir-Hakeim, inaugurada em 1905. Antes se chamava Ponte de Passy.",
+     "foco": null
+    },
+    {
+     "t": 14.55,
+     "texto": "O nome atual veio em 1949. Ele homenageia uma batalha de 1942, no deserto da Líbia, em que soldados da França Livre resistiram.",
+     "foco": null
+    },
+    {
+     "t": 25.93,
+     "texto": "Ande por baixo do viaduto, entre as colunas de metal. O corredor parece não ter fim.",
+     "foco": null
+    },
+    {
+     "t": 31.93,
+     "texto": "É um dos lugares mais filmados de Paris. Aparece, por exemplo, no filme A Origem, de 2010.",
+     "foco": null
+    },
+    {
+     "t": 38.76,
+     "texto": "Do meio da ponte, a torre aparece inteira sobre o Sena.",
+     "foco": null
+    }
+   ],
+   "duracao": 42.2,
+   "imagem": {
+    "l": 1280,
+    "a": 721,
+    "arquivo": "obras/bir-hakeim-a5d0f09cf8.jpg",
+    "bytes": 207729
+   },
+   "audio": {
+    "arquivo": "audio/bir-hakeim-5ddeb2d5af.mp3",
+    "bytes": 337963
+   },
+   "cor": "#515F7F"
+  },
+  {
+   "id": "ilha-dos-cisnes",
+   "area": "sena",
+   "titulo": "Ilha dos Cisnes e a Liberdade",
+   "artista": "Frédéric Auguste Bartholdi",
+   "ano": "1889",
+   "tecnica": "Bronze",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "No meio da ponte, uma escada desce para uma ilha estreita: a Ilha dos Cisnes.",
+     "foco": null
+    },
+    {
+     "t": 5.29,
+     "texto": "Ela é artificial. Nasceu nos anos 1820 como parte de um porto e tem quase 900 metros de comprimento.",
+     "foco": null
+    },
+    {
+     "t": 14.07,
+     "texto": "Caminhe até a outra ponta. Lá está uma Estátua da Liberdade, cópia menor da de Nova York.",
+     "foco": null
+    },
+    {
+     "t": 20.4,
+     "texto": "Foi um presente dos americanos que viviam em Paris, inaugurado em 4 de julho de 1889.",
+     "foco": null
+    },
+    {
+     "t": 27.08,
+     "texto": "Ela tem cerca de 11 metros e meio e olha para o oeste, na direção de Nova York.",
+     "foco": null
+    },
+    {
+     "t": 32.85,
+     "texto": "Na tábua que ela segura estão duas datas: a independência dos Estados Unidos e a queda da Bastilha.",
+     "foco": null
+    }
+   ],
+   "duracao": 38.9,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/ilha-dos-cisnes-d34b632b7f.jpg",
+    "bytes": 277319
+   },
+   "audio": {
+    "arquivo": "audio/ilha-dos-cisnes-2970965139.mp3",
+    "bytes": 311422
+   },
+   "cor": "#928F7D"
+  },
+  {
+   "id": "invalidos",
+   "area": "invalidos",
+   "titulo": "Os Inválidos",
+   "artista": "Jules Hardouin-Mansart",
+   "ano": "1670 a 1706",
+   "tecnica": "",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "A cúpula dourada que você vê ao longe é a dos Inválidos.",
+     "foco": null
+    },
+    {
+     "t": 3.66,
+     "texto": "O rei Luís XIV fundou o conjunto em 1670, para abrigar soldados velhos e feridos.",
+     "foco": null
+    },
+    {
+     "t": 10.57,
+     "texto": "A igreja da cúpula é do arquiteto Jules Hardouin-Mansart e ficou pronta em 1706. A cúpula passa dos 100 metros de altura.",
+     "foco": null
+    },
+    {
+     "t": 20.08,
+     "texto": "Embaixo dela está o túmulo de Napoleão. O corpo voltou da ilha de Santa Helena em 1840.",
+     "foco": null
+    },
+    {
+     "t": 27.19,
+     "texto": "O túmulo de pedra vermelha só ficou pronto em 1861. Os visitantes olham para ele de cima, de uma galeria circular.",
+     "foco": null
+    },
+    {
+     "t": 36.46,
+     "texto": "O conjunto abriga também o Museu do Exército.",
+     "foco": null
+    }
+   ],
+   "duracao": 39.4,
+   "imagem": {
+    "l": 1280,
+    "a": 857,
+    "arquivo": "obras/invalidos-e37dd461e3.jpg",
+    "bytes": 174022
+   },
+   "audio": {
+    "arquivo": "audio/invalidos-b505d88a5b.mp3",
+    "bytes": 315393
+   },
+   "cor": "#96AABA"
+  },
+  {
+   "id": "ponte-alexandre-iii",
+   "area": "invalidos",
+   "titulo": "Ponte Alexandre III",
+   "artista": "Ponte sobre o Sena",
+   "ano": "1900",
+   "tecnica": "Aço",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Dos Inválidos, siga em linha reta até o Sena. A ponte à sua frente é a mais enfeitada de Paris.",
+     "foco": null
+    },
+    {
+     "t": 8.62,
+     "texto": "A Ponte Alexandre III foi feita para a Exposição Universal de 1900.",
+     "foco": null
+    },
+    {
+     "t": 13.74,
+     "texto": "O nome homenageia o czar da Rússia, aliado da França. A primeira pedra foi colocada em 1896 pelo filho dele, Nicolau II.",
+     "foco": null
+    },
+    {
+     "t": 23.7,
+     "texto": "A ponte cruza o rio com um único arco de aço, baixo, para não esconder a vista dos Inválidos.",
+     "foco": null
+    },
+    {
+     "t": 30.62,
+     "texto": "Nas quatro pontas, colunas de 17 metros sustentam cavalos alados dourados.",
+     "foco": null
+    },
+    {
+     "t": 36.16,
+     "texto": "Olhe em volta: de um lado, a cúpula dos Inválidos; do outro, a Torre Eiffel ao fundo.",
+     "foco": null
+    }
+   ],
+   "duracao": 43.1,
+   "imagem": {
+    "l": 1280,
+    "a": 853,
+    "arquivo": "obras/ponte-alexandre-iii-4f668945c6.jpg",
+    "bytes": 216065
+   },
+   "audio": {
+    "arquivo": "audio/ponte-alexandre-iii-7f39b615ed.mp3",
+    "bytes": 345695
+   },
+   "cor": "#8D9CA6"
+  }
+ ],
+ "areas": [
+  {
+   "id": "torre",
+   "nome": "A torre",
+   "resumo": "História, ferro, andares e luzes"
+  },
+  {
+   "id": "campo",
+   "nome": "Campo de Marte",
+   "resumo": "O gramado e a Escola Militar"
+  },
+  {
+   "id": "sena",
+   "nome": "Sena e Trocadéro",
+   "resumo": "Pontes, o terraço e a ilha"
+  },
+  {
+   "id": "invalidos",
+   "nome": "Inválidos",
+   "resumo": "A cúpula dourada e a ponte de 1900"
+  }
+ ],
+ "desenho": "M160 6v12M156 18h8M157 18c-1 34-10 66-33 94M163 18c1 34 10 66 33 94M150 58h20M142 82h36M124 112h16M180 112h16M140 112c2-26 38-26 40 0M153 58l14 24M167 58l-14 24M8 112h116M196 112h116M20 112c14-20 36-20 50 0M70 112c12-16 30-16 42 0M252 112V84h40v28M254 84c0-24 36-24 36 0M272 66V54",
+ "formato": 1
+}

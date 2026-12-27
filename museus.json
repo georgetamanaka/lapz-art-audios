@@ -1,5 +1,5 @@
 {
- "versao": 2,
+ "versao": 3,
  "museus": [
   {
    "id": "veneza",
@@ -18,6 +18,15 @@
    "obras": 13,
    "duracao": 533,
    "bytes": 8067003
+  },
+  {
+   "id": "torre-eiffel",
+   "museu": "Torre Eiffel e arredores",
+   "cidade": "Paris",
+   "versao": 1,
+   "obras": 13,
+   "duracao": 545,
+   "bytes": 7617642
   }
  ],
  "formato": 1
