@@ -1,5 +1,5 @@
 {
- "versao": 1,
+ "versao": 2,
  "id": "louvre",
  "creditos": "Guia independente, sem vínculo com o museu. Pinturas em domínio público e fotos sob licenças livres, via Wikimedia Commons. Fotos: palácio, GFreihalter, CC BY-SA 4.0; Escriba sentado, Rama, CC BY-SA 3.0 FR; Escravo moribundo, Jörg Bittner Unna, CC BY-SA 3.0.",
  "museu": "Museu do Louvre",
@@ -7,6 +7,7 @@
  "obras": [
   {
    "id": "palacio",
+   "area": "sully",
    "titulo": "O palácio antes do museu",
    "artista": "Palácio do Louvre",
    "ano": "",
@@ -62,6 +63,7 @@
   },
   {
    "id": "esfinge",
+   "area": "sully",
    "titulo": "Grande Esfinge de Tânis",
    "artista": "Desconhecido (Egito antigo)",
    "ano": "data incerta",
@@ -121,6 +123,7 @@
   },
   {
    "id": "escriba",
+   "area": "sully",
    "titulo": "O escriba sentado",
    "artista": "Desconhecido (Egito antigo)",
    "ano": "c. 2600–2350 a.C.",
@@ -183,7 +186,72 @@
    "cor": "#291A15"
   },
   {
+   "id": "venus-milo",
+   "area": "sully",
+   "titulo": "Vênus de Milo",
+   "artista": "Desconhecido (Grécia antiga)",
+   "ano": "c. 150–125 a.C.",
+   "tecnica": "Mármore, 2,02 m de altura",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Em 1820, um camponês cavava a própria terra na ilha grega de Milos e encontrou esta estátua, em dois pedaços e já sem os braços.",
+     "foco": null
+    },
+    {
+     "t": 9.6,
+     "texto": "No ano seguinte ela estava em Paris, presente para o rei Luís XVIII, que a deu ao Louvre.",
+     "foco": null
+    },
+    {
+     "t": 15.35,
+     "texto": "Os braços se perderam. Ninguém sabe ao certo o que ela fazia com eles.",
+     "foco": [
+      30,
+      52,
+      2.4
+     ]
+    },
+    {
+     "t": 21.1,
+     "texto": "Olhe o rosto, calmo e distante, virado para o lado.",
+     "foco": [
+      52,
+      19,
+      2.4
+     ]
+    },
+    {
+     "t": 25.17,
+     "texto": "Agora desça até o pano enrolado nos quadris. É ali que se juntam os dois blocos de mármore em que ela foi esculpida.",
+     "foco": [
+      48,
+      88,
+      2
+     ]
+    },
+    {
+     "t": 32.87,
+     "texto": "O pano parece prestes a escorregar, e o corpo gira de leve. Dê uma volta em torno dela para ver.",
+     "foco": null
+    }
+   ],
+   "duracao": 39.8,
+   "imagem": {
+    "l": 762,
+    "a": 1280,
+    "arquivo": "obras/venus-milo-4466fad1a8.jpg",
+    "bytes": 150063
+   },
+   "audio": {
+    "arquivo": "audio/venus-milo-6f9dcb6eeb.mp3",
+    "bytes": 318945
+   },
+   "cor": "#8B754C"
+  },
+  {
    "id": "hamurabi",
+   "area": "richelieu",
    "titulo": "Código de Hamurábi",
    "artista": "Desconhecido (Babilônia)",
    "ano": "c. 1750 a.C.",
@@ -251,6 +319,7 @@
   },
   {
    "id": "rendeira",
+   "area": "richelieu",
    "titulo": "A rendeira",
    "artista": "Johannes Vermeer",
    "ano": "c. 1669–1670",
@@ -313,137 +382,8 @@
    "cor": "#786E6B"
   },
   {
-   "id": "venus-milo",
-   "titulo": "Vênus de Milo",
-   "artista": "Desconhecido (Grécia antiga)",
-   "ano": "c. 150–125 a.C.",
-   "tecnica": "Mármore, 2,02 m de altura",
-   "falas": [
-    {
-     "t": 0.3,
-     "texto": "Em 1820, um camponês cavava a própria terra na ilha grega de Milos e encontrou esta estátua, em dois pedaços e já sem os braços.",
-     "foco": null
-    },
-    {
-     "t": 9.6,
-     "texto": "No ano seguinte ela estava em Paris, presente para o rei Luís XVIII, que a deu ao Louvre.",
-     "foco": null
-    },
-    {
-     "t": 15.35,
-     "texto": "Os braços se perderam. Ninguém sabe ao certo o que ela fazia com eles.",
-     "foco": [
-      30,
-      52,
-      2.4
-     ]
-    },
-    {
-     "t": 21.1,
-     "texto": "Olhe o rosto, calmo e distante, virado para o lado.",
-     "foco": [
-      52,
-      19,
-      2.4
-     ]
-    },
-    {
-     "t": 25.17,
-     "texto": "Agora desça até o pano enrolado nos quadris. É ali que se juntam os dois blocos de mármore em que ela foi esculpida.",
-     "foco": [
-      48,
-      88,
-      2
-     ]
-    },
-    {
-     "t": 32.87,
-     "texto": "O pano parece prestes a escorregar, e o corpo gira de leve. Dê uma volta em torno dela para ver.",
-     "foco": null
-    }
-   ],
-   "duracao": 39.8,
-   "imagem": {
-    "l": 762,
-    "a": 1280,
-    "arquivo": "obras/venus-milo-4466fad1a8.jpg",
-    "bytes": 150063
-   },
-   "audio": {
-    "arquivo": "audio/venus-milo-6f9dcb6eeb.mp3",
-    "bytes": 318945
-   },
-   "cor": "#8B754C"
-  },
-  {
-   "id": "escravo-moribundo",
-   "titulo": "Escravo moribundo",
-   "artista": "Michelangelo Buonarroti",
-   "ano": "1513–1515",
-   "tecnica": "Mármore, 2,28 m de altura",
-   "falas": [
-    {
-     "t": 0.3,
-     "texto": "Michelangelo esculpiu esta figura para o túmulo do papa Júlio II, em Roma. O projeto mudou tantas vezes que ela acabou ficando de fora.",
-     "foco": null
-    },
-    {
-     "t": 9.54,
-     "texto": "Olhe o rosto. Os olhos estão fechados e a cabeça cai para trás, como de alguém que adormece.",
-     "foco": [
-      40,
-      36,
-      2.4
-     ]
-    },
-    {
-     "t": 16.65,
-     "texto": "Uma faixa fina prende o peito, mas parece não pesar nada.",
-     "foco": [
-      55,
-      55,
-      2.2
-     ]
-    },
-    {
-     "t": 21.08,
-     "texto": "A mão sobe pelo corpo devagar, sem luta.",
-     "foco": [
-      36,
-      64,
-      2.4
-     ]
-    },
-    {
-     "t": 24.65,
-     "texto": "No cabelo e nas costas ainda se veem marcas do cinzel. Michelangelo nunca terminou a estátua.",
-     "foco": [
-      47,
-      30,
-      2.4
-     ]
-    },
-    {
-     "t": 31.66,
-     "texto": "Por volta de 1546, ele a deu a um amigo, Roberto Strozzi. Foi assim que ela chegou à França.",
-     "foco": null
-    }
-   ],
-   "duracao": 39.5,
-   "imagem": {
-    "l": 854,
-    "a": 1280,
-    "arquivo": "obras/escravo-moribundo-b86a99e147.jpg",
-    "bytes": 62018
-   },
-   "audio": {
-    "arquivo": "audio/escravo-moribundo-662e816f2c.mp3",
-    "bytes": 316438
-   },
-   "cor": "#7E6D60"
-  },
-  {
    "id": "vitoria-samotracia",
+   "area": "denon",
    "titulo": "Vitória de Samotrácia",
    "artista": "Desconhecido (Grécia antiga)",
    "ano": "c. 190 a.C.",
@@ -510,7 +450,76 @@
    "cor": "#887E6B"
   },
   {
+   "id": "escravo-moribundo",
+   "area": "denon",
+   "titulo": "Escravo moribundo",
+   "artista": "Michelangelo Buonarroti",
+   "ano": "1513–1515",
+   "tecnica": "Mármore, 2,28 m de altura",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Michelangelo esculpiu esta figura para o túmulo do papa Júlio II, em Roma. O projeto mudou tantas vezes que ela acabou ficando de fora.",
+     "foco": null
+    },
+    {
+     "t": 9.54,
+     "texto": "Olhe o rosto. Os olhos estão fechados e a cabeça cai para trás, como de alguém que adormece.",
+     "foco": [
+      40,
+      36,
+      2.4
+     ]
+    },
+    {
+     "t": 16.65,
+     "texto": "Uma faixa fina prende o peito, mas parece não pesar nada.",
+     "foco": [
+      55,
+      55,
+      2.2
+     ]
+    },
+    {
+     "t": 21.08,
+     "texto": "A mão sobe pelo corpo devagar, sem luta.",
+     "foco": [
+      36,
+      64,
+      2.4
+     ]
+    },
+    {
+     "t": 24.65,
+     "texto": "No cabelo e nas costas ainda se veem marcas do cinzel. Michelangelo nunca terminou a estátua.",
+     "foco": [
+      47,
+      30,
+      2.4
+     ]
+    },
+    {
+     "t": 31.66,
+     "texto": "Por volta de 1546, ele a deu a um amigo, Roberto Strozzi. Foi assim que ela chegou à França.",
+     "foco": null
+    }
+   ],
+   "duracao": 39.5,
+   "imagem": {
+    "l": 854,
+    "a": 1280,
+    "arquivo": "obras/escravo-moribundo-b86a99e147.jpg",
+    "bytes": 62018
+   },
+   "audio": {
+    "arquivo": "audio/escravo-moribundo-662e816f2c.mp3",
+    "bytes": 316438
+   },
+   "cor": "#7E6D60"
+  },
+  {
    "id": "mona-lisa",
+   "area": "denon",
    "titulo": "Mona Lisa",
    "artista": "Leonardo da Vinci",
    "ano": "c. 1503–1519",
@@ -574,6 +583,7 @@
   },
   {
    "id": "bodas-cana",
+   "area": "denon",
    "titulo": "As bodas de Caná",
    "artista": "Paolo Veronese",
    "ano": "1562–1563",
@@ -637,6 +647,7 @@
   },
   {
    "id": "coroacao-napoleao",
+   "area": "denon",
    "titulo": "A coroação de Napoleão",
    "artista": "Jacques-Louis David",
    "ano": "1805–1807",
@@ -700,6 +711,7 @@
   },
   {
    "id": "balsa-medusa",
+   "area": "denon",
    "titulo": "A balsa da Medusa",
    "artista": "Théodore Géricault",
    "ano": "1818–1819",
@@ -759,6 +771,7 @@
   },
   {
    "id": "liberdade",
+   "area": "denon",
    "titulo": "A Liberdade guiando o povo",
    "artista": "Eugène Delacroix",
    "ano": "1830",
@@ -822,5 +835,22 @@
   }
  ],
  "desenho": "M120 50l40-26 40 26M118 50h84v62h-84zM130 112V66M146 112V66M174 112V66M190 112V66M150 50l10-12 10 12M20 70h98M202 70h98M20 70v42M300 70v42M20 62l12-10h86M300 62l-12-10h-86M34 112V84M54 112V84M74 112V84M94 112V84M226 112V84M246 112V84M266 112V84M286 112V84M8 112h304M152 112v-18c0-8 16-8 16 0v18",
+ "areas": [
+  {
+   "id": "sully",
+   "nome": "Ala Sully",
+   "resumo": "O palácio, Egito e Grécia"
+  },
+  {
+   "id": "richelieu",
+   "nome": "Ala Richelieu",
+   "resumo": "Mesopotâmia e Vermeer"
+  },
+  {
+   "id": "denon",
+   "nome": "Ala Denon",
+   "resumo": "Mona Lisa e as grandes pinturas"
+  }
+ ],
  "formato": 1
 }
