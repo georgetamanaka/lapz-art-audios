@@ -1,0 +1,24 @@
+{
+ "versao": 1,
+ "museus": [
+  {
+   "id": "veneza",
+   "museu": "Coleção Peggy Guggenheim",
+   "cidade": "Veneza",
+   "versao": 2,
+   "obras": 13,
+   "duracao": 522,
+   "bytes": 6272464
+  },
+  {
+   "id": "louvre",
+   "museu": "Museu do Louvre",
+   "cidade": "Paris",
+   "versao": 1,
+   "obras": 13,
+   "duracao": 533,
+   "bytes": 8067003
+  }
+ ],
+ "formato": 1
+}

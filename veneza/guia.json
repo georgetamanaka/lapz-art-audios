@@ -1,5 +1,5 @@
 {
- "versao": 1,
+ "versao": 2,
  "id": "veneza",
  "creditos": "Guia independente, sem vínculo com o museu. Pinturas reproduzidas em domínio público, via Wikimedia Commons. Foto do palácio: Dimitris Kamaras, CC BY 2.0.",
  "museu": "Coleção Peggy Guggenheim",
@@ -48,7 +48,8 @@
    "audio": {
     "arquivo": "audio/palacio-6d72a73da3.mp3",
     "bytes": 362622
-   }
+   },
+   "cor": "#909493"
   },
   {
    "id": "kandinsky-manchas",
@@ -110,7 +111,8 @@
    "audio": {
     "arquivo": "audio/kandinsky-manchas-ef6cb997f2.mp3",
     "bytes": 350919
-   }
+   },
+   "cor": "#A79C82"
   },
   {
    "id": "delaunay",
@@ -163,7 +165,8 @@
    "audio": {
     "arquivo": "audio/delaunay-c1fce9a69b.mp3",
     "bytes": 333783
-   }
+   },
+   "cor": "#8A887C"
   },
   {
    "id": "malevich",
@@ -212,7 +215,8 @@
    "audio": {
     "arquivo": "audio/malevich-ccfb886f9d.mp3",
     "bytes": 321871
-   }
+   },
+   "cor": "#B5B8B7"
   },
   {
    "id": "kandinsky-cruz",
@@ -265,7 +269,8 @@
    "audio": {
     "arquivo": "audio/kandinsky-cruz-b522df6fee.mp3",
     "bytes": 294704
-   }
+   },
+   "cor": "#806E5A"
   },
   {
    "id": "klee",
@@ -336,7 +341,8 @@
    "audio": {
     "arquivo": "audio/klee-321c88a62d.mp3",
     "bytes": 360950
-   }
+   },
+   "cor": "#8C756A"
   },
   {
    "id": "doesburg",
@@ -389,7 +395,8 @@
    "audio": {
     "arquivo": "audio/doesburg-30f1b8f304.mp3",
     "bytes": 249146
-   }
+   },
+   "cor": "#8B5249"
   },
   {
    "id": "mondrian",
@@ -443,7 +450,8 @@
    "audio": {
     "arquivo": "audio/mondrian-6c7e5f0897.mp3",
     "bytes": 316020
-   }
+   },
+   "cor": "#CAC8C9"
   },
   {
    "id": "picasso",
@@ -651,5 +659,6 @@
    }
   }
  ],
+ "desenho": "M40 44c-8-16 10-28 22-20 4-14 26-14 30 0 12-6 26 6 18 20M210 40c-6-18 16-26 24-14 8-10 28-4 24 12 10 2 12 16 0 20M60 64V44M240 58V40M20 66h280v30H20zM20 74h280M44 96V82h14v14M84 96V82h14v14M124 96V82h14v14M182 96V82h14v14M222 96V82h14v14M262 96V82h14v14M150 96V80c0-6 20-6 20 0v16M8 108c14-5 28 5 42 0s28 5 42 0 28 5 42 0 28 5 42 0 28 5 42 0 28 5 42 0 28 5 42 0M30 120c14-5 28 5 42 0s28 5 42 0M180 120c14-5 28 5 42 0s28 5 42 0",
  "formato": 1
 }
