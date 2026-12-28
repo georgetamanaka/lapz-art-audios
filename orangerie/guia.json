@@ -1,0 +1,1009 @@
+{
+ "versao": 1,
+ "id": "orangerie",
+ "creditos": "Guia independente, sem vínculo com o museu. Pinturas em domínio público e fotos via Wikimedia Commons. As telas dos Nenúfares aparecem em recorte. Fotos: fachada, xiquinhosilva, CC BY 2.0; sala dos Nenúfares, Brady Brenot, CC BY-SA 4.0; Meninas ao piano, Siren-Com, CC BY-SA 3.0; Arlequim e Pierrô, Ninara, CC BY 2.0 (recortada).",
+ "museu": "Museu de l'Orangerie",
+ "cidade": "Paris",
+ "obras": [
+  {
+   "id": "das-laranjeiras-a-monet",
+   "area": "sala1",
+   "titulo": "Das laranjeiras a Monet",
+   "artista": "Museu de l'Orangerie",
+   "ano": "1852",
+   "tecnica": "",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Este prédio não nasceu museu. Ele foi construído em 1852 para guardar laranjeiras.",
+     "foco": null
+    },
+    {
+     "t": 7.38,
+     "texto": "No inverno, as árvores do Jardim das Tulherias, plantadas em vasos, vinham para cá fugir do frio. Daí o nome: Orangerie.",
+     "foco": null
+    },
+    {
+     "t": 16.77,
+     "texto": "Por isso a parede voltada para o Sena é de vidro: ela deixa entrar o sol do sul.",
+     "foco": null
+    },
+    {
+     "t": 22.58,
+     "texto": "Em 1921, o lugar passou a ser destinado à arte. E foi escolhido para receber a última grande obra de Claude Monet.",
+     "foco": null
+    },
+    {
+     "t": 31.67,
+     "texto": "O museu abriu em 17 de maio de 1927. Monet tinha morrido cinco meses antes.",
+     "foco": null
+    }
+   ],
+   "duracao": 38.1,
+   "imagem": {
+    "l": 1280,
+    "a": 724,
+    "arquivo": "obras/das-laranjeiras-a-monet-8c1a8b9635.jpg",
+    "bytes": 233412
+   },
+   "audio": {
+    "arquivo": "audio/das-laranjeiras-a-monet-3c8393c490.mp3",
+    "bytes": 305362
+   },
+   "cor": "#818A83"
+  },
+  {
+   "id": "um-presente-de-paz",
+   "area": "sala1",
+   "titulo": "Um presente de paz",
+   "artista": "Claude Monet",
+   "ano": "1914 a 1926",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Entre sem pressa e sente no banco do meio. Esta sala foi pensada para isso.",
+     "foco": null
+    },
+    {
+     "t": 5.16,
+     "texto": "Em 12 de novembro de 1918, um dia depois do fim da Primeira Guerra, Monet escreveu ao amigo Georges Clemenceau, que governava a França.",
+     "foco": null
+    },
+    {
+     "t": 15.79,
+     "texto": "Queria dar pinturas ao país, para celebrar a paz. A ideia cresceu até virar este conjunto: oito composições em duas salas ovais.",
+     "foco": null
+    },
+    {
+     "t": 25.02,
+     "texto": "Todas têm cerca de 2 metros de altura. Lado a lado, somam mais de 90 metros de pintura.",
+     "foco": null
+    },
+    {
+     "t": 31.85,
+     "texto": "O tema é o lago que Monet criou no jardim da casa dele, em Giverny. Nenúfares são as flores que boiam na água.",
+     "foco": null
+    },
+    {
+     "t": 39.57,
+     "texto": "Monet pintou boa parte disto com catarata, enxergando cada vez pior. Clemenceau insistiu para que ele operasse a vista e terminasse.",
+     "foco": null
+    },
+    {
+     "t": 48.83,
+     "texto": "A luz vem do teto, como Monet queria. Se uma nuvem passar lá fora, as pinturas mudam junto.",
+     "foco": null
+    }
+   ],
+   "duracao": 55.0,
+   "imagem": {
+    "l": 1280,
+    "a": 853,
+    "arquivo": "obras/um-presente-de-paz-40793f70b1.jpg",
+    "bytes": 99109
+   },
+   "audio": {
+    "arquivo": "audio/um-presente-de-paz-61496d8f02.mp3",
+    "bytes": 440572
+   },
+   "cor": "#A8A6A4"
+  },
+  {
+   "id": "por-do-sol",
+   "area": "sala1",
+   "titulo": "Pôr do sol",
+   "artista": "Claude Monet",
+   "ano": "1914 a 1926",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Esta é a menor das oito telas, com 6 metros de largura. E é a mais quente.",
+     "foco": null
+    },
+    {
+     "t": 5.49,
+     "texto": "A mancha amarela é o sol se pondo. Mas você não vê o sol: vê só o reflexo dele na água.",
+     "foco": [
+      36,
+      60,
+      2.4
+     ]
+    },
+    {
+     "t": 11.73,
+     "texto": "Repare que não há céu nem horizonte em nenhuma parede. Monet olha para baixo, e o céu aparece dentro do lago.",
+     "foco": null
+    },
+    {
+     "t": 19.7,
+     "texto": "Agora olhe o canto de baixo, à direita. A tinta acaba e a tela fica à mostra.",
+     "foco": [
+      95,
+      88,
+      3
+     ]
+    },
+    {
+     "t": 25.47,
+     "texto": "Monet ficou com estas pinturas até morrer, sempre mexendo nelas. Este canto ele deixou assim.",
+     "foco": null
+    }
+   ],
+   "duracao": 32.0,
+   "imagem": {
+    "l": 1280,
+    "a": 424,
+    "arquivo": "obras/por-do-sol-ec6577d19a.jpg",
+    "bytes": 142828
+   },
+   "audio": {
+    "arquivo": "audio/por-do-sol-e87ff2aedf.mp3",
+    "bytes": 256460
+   },
+   "cor": "#6B6149"
+  },
+  {
+   "id": "as-nuvens",
+   "area": "sala1",
+   "titulo": "As nuvens",
+   "artista": "Claude Monet",
+   "ano": "1914 a 1926",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "São quase 13 metros de pintura, feitos de três painéis colados na parede, um ao lado do outro.",
+     "foco": null
+    },
+    {
+     "t": 7.19,
+     "texto": "As nuvens brancas e rosadas estão na água, de cabeça para baixo.",
+     "foco": [
+      45,
+      40,
+      2.4
+     ]
+    },
+    {
+     "t": 11.5,
+     "texto": "Procure os nenúfares. São eles que mostram onde fica a superfície do lago.",
+     "foco": [
+      40,
+      45,
+      3
+     ]
+    },
+    {
+     "t": 16.6,
+     "texto": "Chegue mais perto, até onde for permitido. As nuvens somem e sobram só pinceladas.",
+     "foco": null
+    },
+    {
+     "t": 22.77,
+     "texto": "Volte devagar para o centro da sala. Em algum momento, a tinta vira água de novo.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.6,
+   "imagem": {
+    "l": 1280,
+    "a": 556,
+    "arquivo": "obras/as-nuvens-43bccff72b.jpg",
+    "bytes": 234974
+   },
+   "audio": {
+    "arquivo": "audio/as-nuvens-3d3a5c42ed.mp3",
+    "bytes": 229711
+   },
+   "cor": "#8C9398"
+  },
+  {
+   "id": "reflexos-verdes",
+   "area": "sala1",
+   "titulo": "Reflexos verdes",
+   "artista": "Claude Monet",
+   "ano": "1914 a 1926",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Aqui a água é funda e escura. O verde e o azul quase não deixam ver onde acaba um e começa o outro.",
+     "foco": null
+    },
+    {
+     "t": 8.02,
+     "texto": "As flores parecem acesas. São toques curtos de branco, rosa e amarelo sobre o fundo escuro.",
+     "foco": [
+      40,
+      75,
+      3
+     ]
+    },
+    {
+     "t": 15.26,
+     "texto": "Compare o tamanho das folhas. As de baixo são maiores, as de cima são menores.",
+     "foco": null
+    },
+    {
+     "t": 20.21,
+     "texto": "É assim que Monet dá profundidade, sem desenhar margem nem horizonte.",
+     "foco": null
+    },
+    {
+     "t": 24.93,
+     "texto": "Em 1952, o pintor André Masson chamou este lugar de a Capela Sistina do impressionismo.",
+     "foco": null
+    }
+   ],
+   "duracao": 31.7,
+   "imagem": {
+    "l": 1280,
+    "a": 568,
+    "arquivo": "obras/reflexos-verdes-09fed77dd6.jpg",
+    "bytes": 177985
+   },
+   "audio": {
+    "arquivo": "audio/reflexos-verdes-e5095a51d6.mp3",
+    "bytes": 254371
+   },
+   "cor": "#434B4F"
+  },
+  {
+   "id": "manha",
+   "area": "sala1",
+   "titulo": "Manhã",
+   "artista": "Claude Monet",
+   "ano": "1914 a 1926",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Do outro lado das nuvens está a manhã. A luz é fria, e a água fica entre o azul e o lilás.",
+     "foco": null
+    },
+    {
+     "t": 7.11,
+     "texto": "Nas pontas da tela aparecem as margens, com capim e folhas que caem sobre o lago.",
+     "foco": [
+      34,
+      14,
+      2.6
+     ]
+    },
+    {
+     "t": 12.36,
+     "texto": "No meio, quase nada acontece. É a parte mais calma da sala.",
+     "foco": null
+    },
+    {
+     "t": 17.49,
+     "texto": "As duas salas foram alinhadas de leste a oeste, no caminho que o sol faz no céu.",
+     "foco": null
+    },
+    {
+     "t": 22.53,
+     "texto": "Monet queria que você ficasse dentro do lago, com a pintura em volta, e o dia passando.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.2,
+   "imagem": {
+    "l": 1280,
+    "a": 566,
+    "arquivo": "obras/manha-519c75beec.jpg",
+    "bytes": 237273
+   },
+   "audio": {
+    "arquivo": "audio/manha-965c97931d.mp3",
+    "bytes": 225740
+   },
+   "cor": "#6C7478"
+  },
+  {
+   "id": "reflexos-de-arvores",
+   "area": "sala2",
+   "titulo": "Reflexos de árvores",
+   "artista": "Claude Monet",
+   "ano": "1914 a 1926",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Nesta segunda sala, os salgueiros tomam conta. Aqui, a árvore só existe como reflexo.",
+     "foco": null
+    },
+    {
+     "t": 6.54,
+     "texto": "Procure uma sombra que sobe torta pelo centro. É um tronco, visto na água.",
+     "foco": [
+      48,
+      40,
+      2.4
+     ]
+    },
+    {
+     "t": 11.75,
+     "texto": "Os tons são de violeta e azul, como no fim do dia. É a tela mais escura e silenciosa daqui.",
+     "foco": null
+    },
+    {
+     "t": 18.73,
+     "texto": "Uma flor cor-de-rosa se destaca no meio do azul.",
+     "foco": [
+      52,
+      68,
+      3
+     ]
+    },
+    {
+     "t": 22.17,
+     "texto": "Depois de 1945, jovens pintores abstratos dos Estados Unidos se encantaram com o Monet desta fase. Olhando esta tela, dá para entender.",
+     "foco": null
+    }
+   ],
+   "duracao": 32.6,
+   "imagem": {
+    "l": 1280,
+    "a": 564,
+    "arquivo": "obras/reflexos-de-arvores-d3b819ce55.jpg",
+    "bytes": 177806
+   },
+   "audio": {
+    "arquivo": "audio/reflexos-de-arvores-1a37b0918e.mp3",
+    "bytes": 261267
+   },
+   "cor": "#525867"
+  },
+  {
+   "id": "manha-clara-com-salgueiros",
+   "area": "sala2",
+   "titulo": "Manhã clara com salgueiros",
+   "artista": "Claude Monet",
+   "ano": "1914 a 1926",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Dois troncos escuros cortam a pintura de cima a baixo. São salgueiros-chorões.",
+     "foco": null
+    },
+    {
+     "t": 6.04,
+     "texto": "Os galhos caem como uma cortina na frente da água.",
+     "foco": [
+      60,
+      25,
+      2.6
+     ]
+    },
+    {
+     "t": 9.56,
+     "texto": "Monet corta as árvores: você não vê a copa nem as raízes. Parece que elas estão bem na sua frente.",
+     "foco": null
+    },
+    {
+     "t": 16.34,
+     "texto": "Na parede oposta há outra manhã com salgueiros. As duas telas conversam, uma de cada lado da sala.",
+     "foco": null
+    },
+    {
+     "t": 23.66,
+     "texto": "Tente ficar no meio, entre as duas.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.0,
+   "imagem": {
+    "l": 1280,
+    "a": 560,
+    "arquivo": "obras/manha-clara-com-salgueiros-3c31f03ca1.jpg",
+    "bytes": 261179
+   },
+   "audio": {
+    "arquivo": "audio/manha-clara-com-salgueiros-f80a6da7a7.mp3",
+    "bytes": 208186
+   },
+   "cor": "#70747C"
+  },
+  {
+   "id": "os-dois-salgueiros",
+   "area": "sala2",
+   "titulo": "Os dois salgueiros",
+   "artista": "Claude Monet",
+   "ano": "1914 a 1926",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Esta é a maior de todas: 17 metros, no fundo da sala, acompanhando a curva da parede.",
+     "foco": null
+    },
+    {
+     "t": 6.92,
+     "texto": "Há um salgueiro em cada ponta. Entre eles, só água, flores e o reflexo de um céu rosado.",
+     "foco": null
+    },
+    {
+     "t": 14.48,
+     "texto": "De perto, não dá para ver os dois ao mesmo tempo. É preciso virar a cabeça, como na beira de um lago de verdade.",
+     "foco": null
+    },
+    {
+     "t": 21.85,
+     "texto": "Nos anos 1960, uma reforma construiu um andar em cima destas salas, e elas perderam a luz do dia.",
+     "foco": null
+    },
+    {
+     "t": 29.36,
+     "texto": "Só em 2006, depois de seis anos de obras, a luz natural voltou.",
+     "foco": null
+    }
+   ],
+   "duracao": 33.7,
+   "imagem": {
+    "l": 1280,
+    "a": 572,
+    "arquivo": "obras/os-dois-salgueiros-589087a8c9.jpg",
+    "bytes": 207003
+   },
+   "audio": {
+    "arquivo": "audio/os-dois-salgueiros-41d4f3189b.mp3",
+    "bytes": 270253
+   },
+   "cor": "#7A7A80"
+  },
+  {
+   "id": "novo-pilota",
+   "area": "colecao",
+   "titulo": "Paul Guillaume, Novo Pilota",
+   "artista": "Amedeo Modigliani",
+   "ano": "1915",
+   "tecnica": "Óleo sobre cartão",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Este é o dono da coleção que você vai ver aqui embaixo: Paul Guillaume. Ele tinha só 23 anos.",
+     "foco": null
+    },
+    {
+     "t": 7.62,
+     "texto": "De chapéu, gravata e luva, com o queixo erguido, ele parece muito seguro de si.",
+     "foco": [
+      48,
+      25,
+      2.2
+     ]
+    },
+    {
+     "t": 13.71,
+     "texto": "No canto de baixo está escrito Novo Pilota, que quer dizer novo piloto. Para Modigliani, ele guiava a arte moderna.",
+     "foco": [
+      15,
+      88,
+      2.6
+     ]
+    },
+    {
+     "t": 23.95,
+     "texto": "Guillaume não nasceu rico. Começou mostrando esculturas africanas em uma garagem de Paris, e virou um grande marchand.",
+     "foco": null
+    },
+    {
+     "t": 31.85,
+     "texto": "Ele sonhava em criar um museu de arte moderna, mas morreu em 1934, aos 42 anos.",
+     "foco": null
+    },
+    {
+     "t": 39.18,
+     "texto": "A viúva, Domenica, mudou parte da coleção e depois a vendeu ao Estado francês. Por isso ela leva o nome dos dois maridos: Walter e Guillaume.",
+     "foco": null
+    }
+   ],
+   "duracao": 48.5,
+   "imagem": {
+    "l": 800,
+    "a": 1126,
+    "arquivo": "obras/novo-pilota-89b06ef1ab.jpg",
+    "bytes": 397901
+   },
+   "audio": {
+    "arquivo": "audio/novo-pilota-86603196f7.mp3",
+    "bytes": 388536
+   },
+   "cor": "#50392C"
+  },
+  {
+   "id": "meninas-ao-piano",
+   "area": "colecao",
+   "titulo": "Meninas ao piano",
+   "artista": "Auguste Renoir",
+   "ano": "Por volta de 1892",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Duas meninas leem a mesma partitura. Uma toca, a outra se inclina para acompanhar.",
+     "foco": null
+    },
+    {
+     "t": 6.37,
+     "texto": "Olhe os rostos, bem juntos. É o ponto mais trabalhado da pintura.",
+     "foco": [
+      42,
+      33,
+      2.2
+     ]
+    },
+    {
+     "t": 10.65,
+     "texto": "Agora veja o fundo: são só manchas de cor. A cortina e a parede mal começaram a aparecer.",
+     "foco": [
+      50,
+      12,
+      2
+     ]
+    },
+    {
+     "t": 17.06,
+     "texto": "É que este é um estudo a óleo. O governo francês tinha pedido um quadro a Renoir, e ele repetiu a cena várias vezes.",
+     "foco": null
+    },
+    {
+     "t": 24.45,
+     "texto": "A versão comprada pelo Estado está perto daqui, no Museu d'Orsay. Vale comparar as duas.",
+     "foco": null
+    }
+   ],
+   "duracao": 30.2,
+   "imagem": {
+    "l": 912,
+    "a": 1280,
+    "arquivo": "obras/meninas-ao-piano-2e4dfc3d20.jpg",
+    "bytes": 179575
+   },
+   "audio": {
+    "arquivo": "audio/meninas-ao-piano-39e0723d6f.mp3",
+    "bytes": 242250
+   },
+   "cor": "#A28761"
+  },
+  {
+   "id": "rochedo-vermelho",
+   "area": "colecao",
+   "titulo": "O rochedo vermelho",
+   "artista": "Paul Cézanne",
+   "ano": "Por volta de 1895",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Uma trilha entra no bosque. E, de repente, um bloco de pedra invade a cena pela direita.",
+     "foco": null
+    },
+    {
+     "t": 5.85,
+     "texto": "O rochedo é liso e alaranjado. Ele quase parece um pedaço de outra pintura.",
+     "foco": [
+      85,
+      30,
+      2
+     ]
+    },
+    {
+     "t": 11.52,
+     "texto": "O lugar existe: é a pedreira de Bibémus, perto de Aix-en-Provence, a cidade de Cézanne, no sul da França.",
+     "foco": null
+    },
+    {
+     "t": 19.99,
+     "texto": "Veja o verde das árvores. São pinceladas curtas e inclinadas, uma ao lado da outra, como pequenos tijolos.",
+     "foco": [
+      40,
+      50,
+      2.4
+     ]
+    },
+    {
+     "t": 28.56,
+     "texto": "Cézanne construía a paisagem com cor. Poucos anos depois, Picasso e Matisse partiriam daí.",
+     "foco": null
+    }
+   ],
+   "duracao": 35.8,
+   "imagem": {
+    "l": 934,
+    "a": 1280,
+    "arquivo": "obras/rochedo-vermelho-1a3ef44b42.jpg",
+    "bytes": 349220
+   },
+   "audio": {
+    "arquivo": "audio/rochedo-vermelho-7cab4c1142.mp3",
+    "bytes": 287180
+   },
+   "cor": "#878C6C"
+  },
+  {
+   "id": "o-casamento",
+   "area": "colecao",
+   "titulo": "O casamento",
+   "artista": "Henri Rousseau",
+   "ano": "Por volta de 1905",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Todo mundo parado, olhando para você, como em uma foto de casamento. É provável que Rousseau tenha partido de uma.",
+     "foco": null
+    },
+    {
+     "t": 7.9,
+     "texto": "Olhe os pés da noiva. Não há pés: ela parece flutuar.",
+     "foco": [
+      52,
+      68,
+      2
+     ]
+    },
+    {
+     "t": 12.05,
+     "texto": "O véu passa por cima do vestido da avó, que está sentada na frente. A conta não fecha, e é essa a graça.",
+     "foco": [
+      74,
+      66,
+      2.6
+     ]
+    },
+    {
+     "t": 19.97,
+     "texto": "Dizem que o homem de bigode logo atrás da noiva, à direita, é o próprio pintor.",
+     "foco": [
+      58,
+      29,
+      3
+     ]
+    },
+    {
+     "t": 24.67,
+     "texto": "Rousseau aprendeu a pintar sozinho. Trabalhava cobrando taxas nas portas de Paris, e por isso ganhou o apelido de Douanier, o fiscal da alfândega.",
+     "foco": null
+    },
+    {
+     "t": 34.3,
+     "texto": "E o cachorro preto, enorme, ficou com o melhor lugar.",
+     "foco": [
+      62,
+      83,
+      2.2
+     ]
+    }
+   ],
+   "duracao": 37.7,
+   "imagem": {
+    "l": 893,
+    "a": 1280,
+    "arquivo": "obras/o-casamento-411b7c1e82.jpg",
+    "bytes": 292662
+   },
+   "audio": {
+    "arquivo": "audio/o-casamento-5063cd4aad.mp3",
+    "bytes": 301809
+   },
+   "cor": "#636B60"
+  },
+  {
+   "id": "a-carroca",
+   "area": "colecao",
+   "titulo": "A carroça do senhor Junier",
+   "artista": "Henri Rousseau",
+   "ano": "1908",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "O senhor Junier era dono de uma mercearia, vizinho e amigo de Rousseau. Aqui ele leva a família para passear.",
+     "foco": null
+    },
+    {
+     "t": 7.64,
+     "texto": "Ele segura as rédeas. Ao lado, de chapéu de palha, está o próprio Rousseau.",
+     "foco": [
+      38,
+      36,
+      2.6
+     ]
+    },
+    {
+     "t": 13.03,
+     "texto": "Conta-se que o pintor devia dinheiro na mercearia, e que o quadro pagou a conta.",
+     "foco": null
+    },
+    {
+     "t": 18.46,
+     "texto": "Há três cachorros. Um vai na carroça, um está embaixo dela, e o menor corre lá na frente.",
+     "foco": [
+      88,
+      86,
+      3
+     ]
+    },
+    {
+     "t": 25.09,
+     "texto": "Compare os tamanhos: o cachorro preto é enorme, e o outro parece um ratinho.",
+     "foco": null
+    },
+    {
+     "t": 30.42,
+     "texto": "Para Rousseau, o tamanho das coisas não obedecia à distância.",
+     "foco": null
+    }
+   ],
+   "duracao": 34.5,
+   "imagem": {
+    "l": 1280,
+    "a": 950,
+    "arquivo": "obras/a-carroca-2d641c10c2.jpg",
+    "bytes": 297238
+   },
+   "audio": {
+    "arquivo": "audio/a-carroca-3ccfa20a38.mp3",
+    "bytes": 276732
+   },
+   "cor": "#707064"
+  },
+  {
+   "id": "as-tres-irmas",
+   "area": "colecao",
+   "titulo": "As três irmãs",
+   "artista": "Henri Matisse",
+   "ano": "1917",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Três mulheres muito próximas, e cada uma no seu mundo. Nenhuma olha para a outra.",
+     "foco": null
+    },
+    {
+     "t": 6.29,
+     "texto": "A de verde está com um livro aberto no colo.",
+     "foco": [
+      75,
+      75,
+      2
+     ]
+    },
+    {
+     "t": 9.42,
+     "texto": "A de pé tem a roupa preta com flores rosa. É a parte mais viva da pintura.",
+     "foco": [
+      68,
+      36,
+      2.2
+     ]
+    },
+    {
+     "t": 14.81,
+     "texto": "O fundo é liso, marrom, sem nenhum objeto. Matisse tira o que distrai e deixa as roupas falarem.",
+     "foco": null
+    },
+    {
+     "t": 22.05,
+     "texto": "Ele pintou isto durante a Primeira Guerra. Logo depois, sua pintura ficaria mais suave e cheia de luz.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.1,
+   "imagem": {
+    "l": 675,
+    "a": 850,
+    "arquivo": "obras/as-tres-irmas-da5aabf23c.jpg",
+    "bytes": 149319
+   },
+   "audio": {
+    "arquivo": "audio/as-tres-irmas-5398e0c7fe.mp3",
+    "bytes": 233682
+   },
+   "cor": "#6B5B47"
+  },
+  {
+   "id": "arlequim-e-pierro",
+   "area": "colecao",
+   "titulo": "Arlequim e Pierrô",
+   "artista": "André Derain",
+   "ano": "1924",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Dois músicos do teatro popular italiano dançam em um chão deserto. Arlequim usa losangos coloridos; Pierrô, branco.",
+     "foco": null
+    },
+    {
+     "t": 9.44,
+     "texto": "Olhe os rostos. É uma cena de festa, mas ninguém sorri.",
+     "foco": [
+      46,
+      10,
+      2.4
+     ]
+    },
+    {
+     "t": 13.56,
+     "texto": "O rosto de Pierrô é o de Paul Guillaume, o dono da coleção. Foi ele quem encomendou o quadro.",
+     "foco": [
+      62,
+      12,
+      3
+     ]
+    },
+    {
+     "t": 20.6,
+     "texto": "Agora procure as cordas do violão. Elas não existem: esta música é muda.",
+     "foco": [
+      68,
+      38,
+      2.8
+     ]
+    },
+    {
+     "t": 25.87,
+     "texto": "Vinte anos antes, Derain pintava com cores explosivas, ao lado de Matisse. Aqui ele prefere a ordem dos pintores antigos.",
+     "foco": null
+    }
+   ],
+   "duracao": 35.7,
+   "imagem": {
+    "l": 752,
+    "a": 754,
+    "arquivo": "obras/arlequim-e-pierro-828fdece85.jpg",
+    "bytes": 249946
+   },
+   "audio": {
+    "arquivo": "audio/arlequim-e-pierro-ae87b8a5ba.mp3",
+    "bytes": 285927
+   },
+   "cor": "#917D67"
+  },
+  {
+   "id": "retrato-de-chanel",
+   "area": "colecao",
+   "titulo": "Retrato da senhorita Chanel",
+   "artista": "Marie Laurencin",
+   "ano": "1923",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Procure um retrato de tons suaves, azul, preto e rosa. A mulher com o ombro à mostra é Coco Chanel.",
+     "foco": null
+    },
+    {
+     "t": 6.88,
+     "texto": "Em 1923, Chanel já era rica e famosa, e encomendou o retrato a Marie Laurencin.",
+     "foco": null
+    },
+    {
+     "t": 13.95,
+     "texto": "As duas trabalhavam para os Balés Russos, a companhia de dança mais comentada de Paris.",
+     "foco": null
+    },
+    {
+     "t": 19.67,
+     "texto": "Chanel não gostou do resultado e não quis pagar. Laurencin ficou furiosa.",
+     "foco": null
+    },
+    {
+     "t": 24.65,
+     "texto": "Ela se recusou a pintar outro e guardou o quadro. Foi assim que ele veio parar aqui, e não na casa de Chanel.",
+     "foco": null
+    }
+   ],
+   "duracao": 31.1,
+   "audio": {
+    "arquivo": "audio/retrato-de-chanel-97ecf94feb.mp3",
+    "bytes": 249564
+   }
+  },
+  {
+   "id": "o-pequeno-confeiteiro",
+   "area": "colecao",
+   "titulo": "O pequeno confeiteiro",
+   "artista": "Chaïm Soutine",
+   "ano": "1922 a 1923",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Um rapaz de uniforme branco olha para nós, meio desconfiado. O chapéu parece grande demais.",
+     "foco": null
+    },
+    {
+     "t": 6.04,
+     "texto": "Aproxime o olhar: o branco é cheio de azul, amarelo, verde e vermelho.",
+     "foco": [
+      40,
+      62,
+      2.4
+     ]
+    },
+    {
+     "t": 11.57,
+     "texto": "No centro, as mãos apertam um pano vermelho. É a cor mais forte da tela.",
+     "foco": [
+      53,
+      82,
+      2.6
+     ]
+    },
+    {
+     "t": 16.4,
+     "texto": "Soutine veio de uma aldeia pobre, no que hoje é a Bielorrússia, e passou anos na miséria em Paris.",
+     "foco": null
+    },
+    {
+     "t": 23.4,
+     "texto": "A sorte virou no começo dos anos 1920. O americano Albert Barnes viu as pinturas dele com Paul Guillaume e comprou dezenas de uma vez.",
+     "foco": null
+    },
+    {
+     "t": 33.7,
+     "texto": "Soutine retratou cozinheiros, garçons e mensageiros com o respeito que antes se dava aos reis.",
+     "foco": null
+    }
+   ],
+   "duracao": 39.5,
+   "imagem": {
+    "l": 593,
+    "a": 800,
+    "arquivo": "obras/o-pequeno-confeiteiro-a83af577f5.jpg",
+    "bytes": 97265
+   },
+   "audio": {
+    "arquivo": "audio/o-pequeno-confeiteiro-0fe0eaa810.mp3",
+    "bytes": 316856
+   },
+   "cor": "#9B8E78"
+  }
+ ],
+ "areas": [
+  {
+   "id": "sala1",
+   "nome": "Nenúfares, sala 1",
+   "resumo": "A história do lugar e quatro telas de Monet"
+  },
+  {
+   "id": "sala2",
+   "nome": "Nenúfares, sala 2",
+   "resumo": "Os salgueiros de Giverny"
+  },
+  {
+   "id": "colecao",
+   "nome": "Subsolo",
+   "resumo": "Renoir, Cézanne, Matisse, Modigliani e outros"
+  }
+ ],
+ "desenho": "M8 112h304M30 112V62h260v50M22 62h276M32 62l16-16h224l16 16M46 112V76h22v36M80 112V76h22v36M114 112V76h22v36M184 112V76h22v36M218 112V76h22v36M252 112V76h22v36M148 112V80c0-14 24-14 24 0v32M57 76v36M91 76v36M125 76v36M195 76v36M229 76v36M263 76v36",
+ "formato": 1
+}
