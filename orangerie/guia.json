@@ -1,7 +1,7 @@
 {
- "versao": 2,
+ "versao": 3,
  "id": "orangerie",
- "creditos": "Guia independente, sem vínculo com o museu. Pinturas em domínio público e fotos via Wikimedia Commons. As telas dos Nenúfares aparecem em recorte. Fotos: fachada, xiquinhosilva, CC BY 2.0; sala dos Nenúfares, Brady Brenot, CC BY-SA 4.0; Meninas ao piano, Siren-Com, CC BY-SA 3.0; Arlequim e Pierrô, Ninara, CC BY 2.0 (recortada); Paisagem, Paul Gauguin, CC BY 2.0; navio-na-tempestade, Henri Rousseau, CC BY-SA 3.0; Os pescadores, Sailko, CC BY 3.0 (recortada); Menino de coro, Sailko, CC BY-SA 3.0 (recortada).",
+ "creditos": "Guia independente, sem vínculo com o museu. Pinturas em domínio público e fotos via Wikimedia Commons. As telas dos Nenúfares aparecem em recorte. Fotos: fachada, xiquinhosilva, CC BY 2.0; sala dos Nenúfares, Brady Brenot, CC BY-SA 4.0; Meninas ao piano, Siren-Com, CC BY-SA 3.0; Arlequim e Pierrô, Ninara, CC BY 2.0 (recortada); Paisagem, Paul Gauguin, CC BY 2.0; O navio na tempestade, Henri Rousseau, CC BY-SA 3.0; Os pescadores, Sailko, CC BY 3.0 (recortada); Menino de coro, Sailko, CC BY-SA 3.0 (recortada).",
  "museu": "Museu de l'Orangerie",
  "cidade": "Paris",
  "obras": [
@@ -473,6 +473,375 @@
     "bytes": 270253
    },
    "cor": "#7A7A80"
+  },
+  {
+   "id": "pintar-o-tempo",
+   "area": "expo",
+   "titulo": "Trem no campo",
+   "artista": "Claude Monet",
+   "ano": "Por volta de 1870",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Esta exposição reúne cerca de 40 pinturas em torno de uma pergunta: como se pinta o tempo que passa?",
+     "foco": null
+    },
+    {
+     "t": 7.66,
+     "texto": "Ela começa com a velocidade. Neste passeio tranquilo no campo, um trem corre atrás das árvores.",
+     "foco": [
+      12,
+      36,
+      2.6
+     ]
+    },
+    {
+     "t": 14.71,
+     "texto": "Você quase não vê a locomotiva, só a fumaça.",
+     "foco": [
+      60,
+      29,
+      2.8
+     ]
+    },
+    {
+     "t": 18.25,
+     "texto": "No tempo de Monet, o trem encurtou as distâncias e fez todo mundo começar a viver pelo relógio.",
+     "foco": null
+    },
+    {
+     "t": 24.04,
+     "texto": "É desse mundo com pressa que ele parte para aprender a olhar devagar.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.1,
+   "imagem": {
+    "l": 1280,
+    "a": 953,
+    "arquivo": "obras/pintar-o-tempo-82aa16fce7.jpg",
+    "bytes": 378444
+   },
+   "audio": {
+    "arquivo": "audio/pintar-o-tempo-20058611eb.mp3",
+    "bytes": 225114
+   },
+   "cor": "#807D54"
+  },
+  {
+   "id": "gare-saint-lazare",
+   "area": "expo",
+   "titulo": "A estação Saint-Lazare",
+   "artista": "Claude Monet",
+   "ano": "1877",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Uma estação de trem cheia de fumaça. Em 1877, muita gente achava que isso não era assunto para pintura.",
+     "foco": null
+    },
+    {
+     "t": 8.56,
+     "texto": "O vapor azul e branco é o verdadeiro personagem. Ele muda a cada segundo.",
+     "foco": [
+      48,
+      35,
+      2.2
+     ]
+    },
+    {
+     "t": 13.89,
+     "texto": "A locomotiva é só uma mancha escura que chega no meio da nuvem.",
+     "foco": [
+      48,
+      74,
+      2.8
+     ]
+    },
+    {
+     "t": 17.8,
+     "texto": "O teto de ferro e vidro deixa a luz entrar, como em uma catedral moderna.",
+     "foco": [
+      50,
+      12,
+      2
+     ]
+    },
+    {
+     "t": 23.05,
+     "texto": "Monet pintou a estação várias vezes. Já é o começo da ideia que vai guiar o resto da vida dele: repetir o lugar e mudar a luz.",
+     "foco": null
+    }
+   ],
+   "duracao": 31.8,
+   "imagem": {
+    "l": 1280,
+    "a": 952,
+    "arquivo": "obras/gare-saint-lazare-eaefbbddff.jpg",
+    "bytes": 502837
+   },
+   "audio": {
+    "arquivo": "audio/gare-saint-lazare-6920ff599d.mp3",
+    "bytes": 254998
+   },
+   "cor": "#6E6A66"
+  },
+  {
+   "id": "meules",
+   "area": "expo",
+   "titulo": "As Meules, montes de trigo",
+   "artista": "Claude Monet",
+   "ano": "1890 a 1891",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "São montes de trigo colhido, em um campo ao lado da casa de Monet, em Giverny. O assunto não podia ser mais simples.",
+     "foco": null
+    },
+    {
+     "t": 8.83,
+     "texto": "O que muda de um quadro para o outro é a hora, a estação do ano e o tempo lá fora.",
+     "foco": null
+    },
+    {
+     "t": 14.53,
+     "texto": "Ele trabalhava em várias telas ao mesmo tempo. Quando a luz mudava, trocava de tela.",
+     "foco": null
+    },
+    {
+     "t": 20.13,
+     "texto": "Em 1890, Monet escreveu a um amigo que estava ficando tão lento que se desesperava. Pintar um instante dava muito trabalho.",
+     "foco": null
+    },
+    {
+     "t": 28.96,
+     "texto": "Em maio de 1891 ele mostrou 15 destes quadros juntos em Paris. Olhe os que estão aqui lado a lado: é a comparação que faz o tempo andar.",
+     "foco": null
+    }
+   ],
+   "duracao": 40.3,
+   "imagem": {
+    "l": 701,
+    "a": 425,
+    "arquivo": "obras/meules-23af5c980f.jpg",
+    "bytes": 41930
+   },
+   "audio": {
+    "arquivo": "audio/meules-c541d4071d.mp3",
+    "bytes": 322916
+   },
+   "cor": "#BB9A76"
+  },
+  {
+   "id": "alamos",
+   "area": "expo",
+   "titulo": "Os álamos, efeito de vento",
+   "artista": "Claude Monet",
+   "ano": "1891",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Estas árvores ficavam na beira do rio Epte, perto de Giverny.",
+     "foco": null
+    },
+    {
+     "t": 4.87,
+     "texto": "Três troncos cortam a tela de cima a baixo. Você não vê o topo, como se estivesse em um barco, bem perto.",
+     "foco": [
+      35,
+      35,
+      1.8
+     ]
+    },
+    {
+     "t": 11.93,
+     "texto": "Lá atrás, a fila de árvores faz uma curva e some.",
+     "foco": [
+      60,
+      75,
+      2.2
+     ]
+    },
+    {
+     "t": 15.89,
+     "texto": "O vento passa pelas folhas em pinceladas inclinadas. Dá quase para ouvir.",
+     "foco": null
+    },
+    {
+     "t": 21.24,
+     "texto": "Enquanto Monet pintava, a vila resolveu vender as árvores como madeira. Ele pagou ao comprador para que ficassem de pé até terminar a série.",
+     "foco": null
+    }
+   ],
+   "duracao": 30.5,
+   "imagem": {
+    "l": 925,
+    "a": 1280,
+    "arquivo": "obras/alamos-799dd946d7.jpg",
+    "bytes": 393653
+   },
+   "audio": {
+    "arquivo": "audio/alamos-4ac1b19f21.mp3",
+    "bytes": 244758
+   },
+   "cor": "#A1A5AD"
+  },
+  {
+   "id": "catedral-de-rouen",
+   "area": "expo",
+   "titulo": "A catedral de Rouen",
+   "artista": "Claude Monet",
+   "ano": "1892 a 1894",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "A pedra não se mexe há séculos. Mas aqui a mesma fachada fica azul, dourada, cinza ou rosa.",
+     "foco": null
+    },
+    {
+     "t": 7.33,
+     "texto": "Monet trabalhou em Rouen nos invernos de 1892 e 1893, de janelas em frente à igreja. Depois terminou tudo no ateliê.",
+     "foco": null
+    },
+    {
+     "t": 17.89,
+     "texto": "Foram cerca de 30 pinturas. Em 1895, ele mostrou 20 delas de uma vez.",
+     "foco": null
+    },
+    {
+     "t": 25.14,
+     "texto": "Chegue perto, se der: a tinta é grossa e áspera, como um muro. De longe, ela vira luz.",
+     "foco": null
+    },
+    {
+     "t": 31.94,
+     "texto": "Compare as versões da sala e escolha a sua hora preferida. Uma delas ficou inacabada, e mostra como ele começava.",
+     "foco": null
+    }
+   ],
+   "duracao": 39.6,
+   "imagem": {
+    "l": 855,
+    "a": 1280,
+    "arquivo": "obras/catedral-de-rouen-69eca60c14.jpg",
+    "bytes": 280895
+   },
+   "audio": {
+    "arquivo": "audio/catedral-de-rouen-eb983611df.mp3",
+    "bytes": 317065
+   },
+   "cor": "#7E8677"
+  },
+  {
+   "id": "parlamento-de-londres",
+   "area": "expo",
+   "titulo": "O Parlamento de Londres",
+   "artista": "Claude Monet",
+   "ano": "1904",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Londres quase desaparece. O Parlamento é só uma sombra azul dentro da neblina.",
+     "foco": null
+    },
+    {
+     "t": 5.72,
+     "texto": "No alto, o sol abre um buraco na névoa.",
+     "foco": [
+      45,
+      5,
+      2.4
+     ]
+    },
+    {
+     "t": 9.11,
+     "texto": "E o fogo dele cai na água, em pinceladas de laranja e rosa.",
+     "foco": [
+      45,
+      82,
+      2.2
+     ]
+    },
+    {
+     "t": 13.69,
+     "texto": "Monet adorava a neblina de Londres. Parte dela era fumaça de carvão das fábricas e das casas.",
+     "foco": null
+    },
+    {
+     "t": 21.03,
+     "texto": "Ele começou esta série na beira do Tâmisa e passou anos retocando as telas em Giverny. O instante, para ele, podia levar anos.",
+     "foco": null
+    }
+   ],
+   "duracao": 30.1,
+   "imagem": {
+    "l": 1024,
+    "a": 889,
+    "arquivo": "obras/parlamento-de-londres-3bd977d52c.jpg",
+    "bytes": 158880
+   },
+   "audio": {
+    "arquivo": "audio/parlamento-de-londres-e15aeb9ff4.mp3",
+    "bytes": 240996
+   },
+   "cor": "#A38887"
+  },
+  {
+   "id": "ponte-japonesa",
+   "area": "expo",
+   "titulo": "A ponte japonesa",
+   "artista": "Claude Monet",
+   "ano": "1918 a 1924",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "É a mesma ponte do cartaz lá fora, no jardim de Giverny. Só que aqui você precisa procurar por ela.",
+     "foco": null
+    },
+    {
+     "t": 6.65,
+     "texto": "Ela atravessa a tela em arco, coberta de plantas e de pinceladas.",
+     "foco": [
+      50,
+      40,
+      1.8
+     ]
+    },
+    {
+     "t": 11.12,
+     "texto": "Monet já tinha quase 80 anos e enxergava mal, por causa da catarata. Em 1923, ele foi operado.",
+     "foco": null
+    },
+    {
+     "t": 19.85,
+     "texto": "As cores ficaram quentes e fortes, e a tinta corre solta. Ninguém sabe quanto disso vem da doença e quanto vem da vontade dele.",
+     "foco": null
+    },
+    {
+     "t": 28.87,
+     "texto": "Ele pintava estas telas na mesma época dos grandes Nenúfares. Se puder, volte às salas ovais antes de ir embora.",
+     "foco": null
+    }
+   ],
+   "duracao": 35.9,
+   "imagem": {
+    "l": 1280,
+    "a": 980,
+    "arquivo": "obras/ponte-japonesa-8fabf992af.jpg",
+    "bytes": 517630
+   },
+   "audio": {
+    "arquivo": "audio/ponte-japonesa-54c79920ec.mp3",
+    "bytes": 287389
+   },
+   "cor": "#756C62"
   },
   {
    "id": "novo-pilota",
@@ -1842,6 +2211,11 @@
    "id": "sala2",
    "nome": "Nenúfares, sala 2",
    "resumo": "Os salgueiros de Giverny"
+  },
+  {
+   "id": "expo",
+   "nome": "Exposição Monet",
+   "resumo": "Monet, pintar o tempo. Até 25 de janeiro"
   },
   {
    "id": "colecao",

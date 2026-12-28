@@ -15,3 +15,5 @@ Torre Eiffel e arredores: Fotos via Wikimedia Commons, em domínio público ou C
 ## Museu de l'Orangerie
 
 Guia independente, sem vínculo com o museu. Pinturas em domínio público e fotos via Wikimedia Commons. As telas dos Nenúfares aparecem em recorte. Fotos: fachada, xiquinhosilva, CC BY 2.0; sala dos Nenúfares, Brady Brenot, CC BY-SA 4.0; Meninas ao piano, Siren-Com, CC BY-SA 3.0; Arlequim e Pierrô, Ninara, CC BY 2.0 (recortada).
+
+Orangerie, obras acrescentadas: Paisagem, Paul Gauguin, CC BY 2.0; O navio na tempestade, Henri Rousseau, CC BY-SA 3.0; Os pescadores, Sailko, CC BY 3.0 (recortada); Menino de coro, Sailko, CC BY-SA 3.0 (recortada). As demais são de domínio público.
