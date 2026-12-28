@@ -1,7 +1,7 @@
 {
- "versao": 1,
+ "versao": 2,
  "id": "orangerie",
- "creditos": "Guia independente, sem vínculo com o museu. Pinturas em domínio público e fotos via Wikimedia Commons. As telas dos Nenúfares aparecem em recorte. Fotos: fachada, xiquinhosilva, CC BY 2.0; sala dos Nenúfares, Brady Brenot, CC BY-SA 4.0; Meninas ao piano, Siren-Com, CC BY-SA 3.0; Arlequim e Pierrô, Ninara, CC BY 2.0 (recortada).",
+ "creditos": "Guia independente, sem vínculo com o museu. Pinturas em domínio público e fotos via Wikimedia Commons. As telas dos Nenúfares aparecem em recorte. Fotos: fachada, xiquinhosilva, CC BY 2.0; sala dos Nenúfares, Brady Brenot, CC BY-SA 4.0; Meninas ao piano, Siren-Com, CC BY-SA 3.0; Arlequim e Pierrô, Ninara, CC BY 2.0 (recortada); Paisagem, Paul Gauguin, CC BY 2.0; navio-na-tempestade, Henri Rousseau, CC BY-SA 3.0; Os pescadores, Sailko, CC BY 3.0 (recortada); Menino de coro, Sailko, CC BY-SA 3.0 (recortada).",
  "museu": "Museu de l'Orangerie",
  "cidade": "Paris",
  "obras": [
@@ -535,6 +535,226 @@
    "cor": "#50392C"
   },
   {
+   "id": "retrato-de-domenica",
+   "area": "colecao",
+   "titulo": "Retrato de madame Paul Guillaume com chapéu grande",
+   "artista": "André Derain",
+   "ano": "1928 a 1929",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Esta é Domenica, a mulher que decidiu o que você está vendo neste andar.",
+     "foco": null
+    },
+    {
+     "t": 5.12,
+     "texto": "Ela nasceu Juliette, em uma família modesta do interior. Trabalhava na chapelaria de uma boate quando conheceu Paul Guillaume.",
+     "foco": null
+    },
+    {
+     "t": 13.36,
+     "texto": "Olhe os olhos. Um toque de branco em cada um deixa o olhar mais vivo, e um pouco duro.",
+     "foco": [
+      47,
+      25,
+      2.8
+     ]
+    },
+    {
+     "t": 19.49,
+     "texto": "O chapéu enorme funciona como uma moldura para o rosto.",
+     "foco": [
+      47,
+      16,
+      2
+     ]
+    },
+    {
+     "t": 23.24,
+     "texto": "Depois que Guillaume morreu, ela se casou com o arquiteto Jean Walter, vendeu as obras mais ousadas e comprou outras, mais clássicas.",
+     "foco": null
+    },
+    {
+     "t": 31.71,
+     "texto": "A vida dela teve brigas, processos e muita fofoca. A coleção, porém, ficou para todos nós.",
+     "foco": null
+    }
+   ],
+   "duracao": 37.9,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/retrato-de-domenica-82cb20adbf.jpg",
+    "bytes": 211277
+   },
+   "audio": {
+    "arquivo": "audio/retrato-de-domenica-abb6af42e2.mp3",
+    "bytes": 303899
+   },
+   "cor": "#8F7465"
+  },
+  {
+   "id": "argenteuil",
+   "area": "colecao",
+   "titulo": "Argenteuil",
+   "artista": "Claude Monet",
+   "ano": "1875",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Este é Monet quase quarenta anos antes dos Nenúfares lá de cima. E a água já é o assunto principal.",
+     "foco": null
+    },
+    {
+     "t": 7.66,
+     "texto": "Dois barcos vermelhos chamam o olhar para o meio da cena.",
+     "foco": [
+      50,
+      63,
+      2.2
+     ]
+    },
+    {
+     "t": 11.62,
+     "texto": "Olhe o reflexo deles. São pinceladas soltas de laranja no meio do azul e do verde.",
+     "foco": [
+      55,
+      78,
+      2.6
+     ]
+    },
+    {
+     "t": 17.46,
+     "texto": "Argenteuil fica à beira do Sena, perto de Paris. Monet morou lá e montou um ateliê dentro de um barco, para pintar a água de perto.",
+     "foco": null
+    },
+    {
+     "t": 27.04,
+     "texto": "A viúva de Paul Guillaume comprou este quadro nos anos 1950. Foi uma das últimas escolhas dela.",
+     "foco": null
+    }
+   ],
+   "duracao": 33.8,
+   "imagem": {
+    "l": 1280,
+    "a": 1073,
+    "arquivo": "obras/argenteuil-78abec9d71.jpg",
+    "bytes": 400258
+   },
+   "audio": {
+    "arquivo": "audio/argenteuil-26d4f4fc57.mp3",
+    "bytes": 271089
+   },
+   "cor": "#ADA89B"
+  },
+  {
+   "id": "caminho-de-montbuisson",
+   "area": "colecao",
+   "titulo": "O caminho de Montbuisson em Louveciennes",
+   "artista": "Alfred Sisley",
+   "ano": "1875",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Comece pelo céu. Ele ocupa mais da metade da pintura.",
+     "foco": null
+    },
+    {
+     "t": 4.44,
+     "texto": "As nuvens são feitas de toques curtos, brancos e azulados. Dá para sentir que elas andam.",
+     "foco": [
+      50,
+      25,
+      2
+     ]
+    },
+    {
+     "t": 10.59,
+     "texto": "As pessoas no caminho são só uns risquinhos de tinta. E bastam.",
+     "foco": [
+      62,
+      73,
+      3
+     ]
+    },
+    {
+     "t": 15.63,
+     "texto": "Sisley era amigo de Monet e de Renoir, e passou a vida pintando paisagens como esta, perto de Paris.",
+     "foco": null
+    },
+    {
+     "t": 23.1,
+     "texto": "Ele não ficou rico com isso. Morreu em 1899, e o sucesso dos quadros veio depois.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.7,
+   "imagem": {
+    "l": 1280,
+    "a": 967,
+    "arquivo": "obras/caminho-de-montbuisson-78a18938a4.jpg",
+    "bytes": 176729
+   },
+   "audio": {
+    "arquivo": "audio/caminho-de-montbuisson-119a1cec5d.mp3",
+    "bytes": 238279
+   },
+   "cor": "#B7BEBE"
+  },
+  {
+   "id": "paisagem-gauguin",
+   "area": "colecao",
+   "titulo": "Paisagem",
+   "artista": "Paul Gauguin",
+   "ano": "1901",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "O verde e o amarelo daqui não são de Paris. Gauguin pintou isto do outro lado do mundo, na Polinésia.",
+     "foco": null
+    },
+    {
+     "t": 6.74,
+     "texto": "As duas árvores amarelas parecem chamas no meio da mata.",
+     "foco": [
+      35,
+      43,
+      2.2
+     ]
+    },
+    {
+     "t": 10.65,
+     "texto": "Procure as figuras no campo. São minúsculas perto da natureza em volta.",
+     "foco": [
+      54,
+      72,
+      3
+     ]
+    },
+    {
+     "t": 15.73,
+     "texto": "Em 1901 ele deixou o Taiti e foi viver nas ilhas Marquesas, ainda mais longe. Morreu lá dois anos depois.",
+     "foco": null
+    }
+   ],
+   "duracao": 23.3,
+   "imagem": {
+    "l": 887,
+    "a": 1024,
+    "arquivo": "obras/paisagem-gauguin-e6efadb139.jpg",
+    "bytes": 277147
+   },
+   "audio": {
+    "arquivo": "audio/paisagem-gauguin-8c7daf1c88.mp3",
+    "bytes": 187288
+   },
+   "cor": "#6F7E56"
+  },
+  {
    "id": "meninas-ao-piano",
    "area": "colecao",
    "titulo": "Meninas ao piano",
@@ -588,6 +808,234 @@
     "bytes": 242250
    },
    "cor": "#A28761"
+  },
+  {
+   "id": "gabrielle-e-jean",
+   "area": "colecao",
+   "titulo": "Gabrielle e Jean",
+   "artista": "Auguste Renoir",
+   "ano": "1895 a 1896",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "O bebê é Jean, filho de Renoir. Quem brinca com ele é Gabrielle, prima da mãe, que cuidava das crianças.",
+     "foco": null
+    },
+    {
+     "t": 8.06,
+     "texto": "Repare nas mãos e nos brinquedos. Os dois estão muito concentrados.",
+     "foco": [
+      35,
+      72,
+      2.4
+     ]
+    },
+    {
+     "t": 12.82,
+     "texto": "Gabrielle tinha uns 17 anos. Ela viveu muitos anos com a família e virou uma das modelos preferidas do pintor.",
+     "foco": null
+    },
+    {
+     "t": 20.71,
+     "texto": "Foi ela quem levou este menino ao cinema pela primeira vez. Ele cresceu e virou Jean Renoir, um dos maiores diretores da história.",
+     "foco": [
+      68,
+      45,
+      2.4
+     ]
+    },
+    {
+     "t": 29.95,
+     "texto": "Os dois continuaram próximos até o fim da vida dela.",
+     "foco": null
+    }
+   ],
+   "duracao": 33.3,
+   "imagem": {
+    "l": 1064,
+    "a": 1280,
+    "arquivo": "obras/gabrielle-e-jean-f63a23e43d.jpg",
+    "bytes": 297486
+   },
+   "audio": {
+    "arquivo": "audio/gabrielle-e-jean-c636df5b54.mp3",
+    "bytes": 267118
+   },
+   "cor": "#7A6E57"
+  },
+  {
+   "id": "claude-de-palhaco",
+   "area": "colecao",
+   "titulo": "Claude Renoir vestido de palhaço",
+   "artista": "Auguste Renoir",
+   "ano": "1909",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Este é Claude, o filho mais novo de Renoir, com uns 8 anos. E ele não está se divertindo.",
+     "foco": null
+    },
+    {
+     "t": 6.73,
+     "texto": "Olhe o rosto, sério, em cima dessa gola de renda.",
+     "foco": [
+      48,
+      14,
+      2.6
+     ]
+    },
+    {
+     "t": 10.37,
+     "texto": "O problema eram as meias brancas. Claude contou, já adulto, que elas pinicavam e que as sessões não acabavam nunca.",
+     "foco": [
+      48,
+      80,
+      2.4
+     ]
+    },
+    {
+     "t": 18.22,
+     "texto": "Conta-se que ele só aceitou posar em troca de presentes.",
+     "foco": null
+    },
+    {
+     "t": 21.99,
+     "texto": "A coluna de mármore dá ao retrato um ar de rei. Só que o rei é um menino de roupa vermelha.",
+     "foco": [
+      88,
+      40,
+      2
+     ]
+    }
+   ],
+   "duracao": 27.8,
+   "imagem": {
+    "l": 824,
+    "a": 1280,
+    "arquivo": "obras/claude-de-palhaco-1b7b7570eb.jpg",
+    "bytes": 95104
+   },
+   "audio": {
+    "arquivo": "audio/claude-de-palhaco-56ee5c95b6.mp3",
+    "bytes": 222815
+   },
+   "cor": "#785635"
+  },
+  {
+   "id": "macas-e-biscoitos",
+   "area": "colecao",
+   "titulo": "Maçãs e biscoitos",
+   "artista": "Paul Cézanne",
+   "ano": "Por volta de 1880",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Umas maçãs em cima de um baú. Parece simples, mas Cézanne pensou cada lugar.",
+     "foco": null
+    },
+    {
+     "t": 5.62,
+     "texto": "Veja como a cor passa do amarelo ao vermelho. É a cor, e não a sombra, que deixa as frutas redondas.",
+     "foco": [
+      40,
+      45,
+      2.2
+     ]
+    },
+    {
+     "t": 13.21,
+     "texto": "O prato de biscoitos foi cortado pela borda. É como se a mesa continuasse fora do quadro.",
+     "foco": [
+      92,
+      47,
+      2.6
+     ]
+    },
+    {
+     "t": 19.08,
+     "texto": "Embaixo, essa mancha escura é a fechadura do baú.",
+     "foco": [
+      53,
+      82,
+      2.6
+     ]
+    },
+    {
+     "t": 23.11,
+     "texto": "Atribui-se a Cézanne a frase: com uma maçã, quero espantar Paris. Demorou, mas ele conseguiu.",
+     "foco": null
+    }
+   ],
+   "duracao": 30.2,
+   "imagem": {
+    "l": 1280,
+    "a": 1038,
+    "arquivo": "obras/macas-e-biscoitos-680fa29228.jpg",
+    "bytes": 227119
+   },
+   "audio": {
+    "arquivo": "audio/macas-e-biscoitos-fa5653be1a.mp3",
+    "bytes": 242041
+   },
+   "cor": "#A89265"
+  },
+  {
+   "id": "madame-cezanne",
+   "area": "colecao",
+   "titulo": "Retrato de madame Cézanne",
+   "artista": "Paul Cézanne",
+   "ano": "Por volta de 1890",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Ela se chamava Hortense Fiquet e era a mulher de Cézanne. Ele a pintou mais de vinte vezes.",
+     "foco": null
+    },
+    {
+     "t": 7.12,
+     "texto": "O rosto não sorri nem conta nada. Cézanne não estava atrás da emoção dela.",
+     "foco": [
+      50,
+      25,
+      2.4
+     ]
+    },
+    {
+     "t": 12.28,
+     "texto": "Olhe o vestido: o azul é feito de muitos azuis, com verde e branco no meio.",
+     "foco": [
+      48,
+      62,
+      2.2
+     ]
+    },
+    {
+     "t": 17.96,
+     "texto": "Posar para ele era um sofrimento. As sessões eram longas, e ninguém podia se mexer.",
+     "foco": null
+    },
+    {
+     "t": 23.93,
+     "texto": "Conta-se que ele reclamou com um modelo que cochilou: uma maçã por acaso se mexe?",
+     "foco": null
+    }
+   ],
+   "duracao": 29.1,
+   "imagem": {
+    "l": 1020,
+    "a": 1280,
+    "arquivo": "obras/madame-cezanne-89d5a7b19b.jpg",
+    "bytes": 326358
+   },
+   "audio": {
+    "arquivo": "audio/madame-cezanne-f1bafdeb01.mp3",
+    "bytes": 233264
+   },
+   "cor": "#848F88"
   },
   {
    "id": "rochedo-vermelho",
@@ -773,6 +1221,234 @@
    "cor": "#707064"
   },
   {
+   "id": "navio-na-tempestade",
+   "area": "colecao",
+   "titulo": "O navio na tempestade",
+   "artista": "Henri Rousseau",
+   "ano": "Por volta de 1899",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Um navio enorme em um mar furioso. E mesmo assim ele parece um brinquedo na banheira.",
+     "foco": null
+    },
+    {
+     "t": 6.1,
+     "texto": "As ondas têm pontas bem desenhadas, como dobras de pano.",
+     "foco": [
+      60,
+      78,
+      2.2
+     ]
+    },
+    {
+     "t": 9.77,
+     "texto": "A chuva são riscos finos, todos na mesma direção.",
+     "foco": [
+      75,
+      25,
+      2.4
+     ]
+    },
+    {
+     "t": 13.21,
+     "texto": "No alto, as bandeiras francesas voam sem medo.",
+     "foco": [
+      27,
+      42,
+      3
+     ]
+    },
+    {
+     "t": 17.1,
+     "texto": "Não há sinal de que Rousseau tenha viajado pelo mar. Ele costumava partir de fotos, gravuras e imaginação.",
+     "foco": null
+    }
+   ],
+   "duracao": 23.9,
+   "imagem": {
+    "l": 1280,
+    "a": 1017,
+    "arquivo": "obras/navio-na-tempestade-04a4242bdd.jpg",
+    "bytes": 166943
+   },
+   "audio": {
+    "arquivo": "audio/navio-na-tempestade-816ab5b5f5.mp3",
+    "bytes": 191886
+   },
+   "cor": "#6A756E"
+  },
+  {
+   "id": "pescadores",
+   "area": "colecao",
+   "titulo": "Os pescadores",
+   "artista": "Henri Rousseau",
+   "ano": "1908 a 1909",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Uma tarde tranquila, gente pescando, casinhas brancas. Agora olhe para cima.",
+     "foco": null
+    },
+    {
+     "t": 5.57,
+     "texto": "Um avião. Em 1908, isso era a maior novidade do mundo.",
+     "foco": [
+      37,
+      14,
+      3
+     ]
+    },
+    {
+     "t": 10.65,
+     "texto": "Naquele ano, o americano Wilbur Wright voou diante do público em Le Mans, na França, e virou notícia em toda parte.",
+     "foco": null
+    },
+    {
+     "t": 18.89,
+     "texto": "Os pescadores continuam pescando, como se nada estivesse acontecendo.",
+     "foco": [
+      55,
+      72,
+      2.4
+     ]
+    },
+    {
+     "t": 22.85,
+     "texto": "Rousseau adorava as invenções modernas. Aqui ele juntou o progresso e o domingo de folga na mesma tela.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.4,
+   "imagem": {
+    "l": 1248,
+    "a": 1016,
+    "arquivo": "obras/pescadores-ad234281a6.jpg",
+    "bytes": 178861
+   },
+   "audio": {
+    "arquivo": "audio/pescadores-a0cbdb68ab.mp3",
+    "bytes": 235772
+   },
+   "cor": "#73756F"
+  },
+  {
+   "id": "antonia",
+   "area": "colecao",
+   "titulo": "Antonia",
+   "artista": "Amedeo Modigliani",
+   "ano": "Por volta de 1915",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "O nome dela está escrito no alto, à esquerda. Fora isso, sabemos pouco sobre Antonia.",
+     "foco": [
+      14,
+      3,
+      3
+     ]
+    },
+    {
+     "t": 6.24,
+     "texto": "Olhe o rosto com calma. Ele está de frente, mas o nariz está de lado.",
+     "foco": [
+      52,
+      27,
+      2.6
+     ]
+    },
+    {
+     "t": 10.8,
+     "texto": "É uma ideia do cubismo: mostrar dois ângulos ao mesmo tempo. Modigliani usou, sem virar cubista.",
+     "foco": null
+    },
+    {
+     "t": 17.61,
+     "texto": "O pescoço comprido lembra uma coluna. Antes desta fase, ele queria ser escultor.",
+     "foco": [
+      52,
+      43,
+      2.4
+     ]
+    },
+    {
+     "t": 24.14,
+     "texto": "Ele largou a pedra, entre outras razões, porque a poeira fazia mal aos pulmões doentes. E passou a esculpir com tinta.",
+     "foco": null
+    }
+   ],
+   "duracao": 32.7,
+   "imagem": {
+    "l": 717,
+    "a": 1280,
+    "arquivo": "obras/antonia-85690a4b7a.jpg",
+    "bytes": 238904
+   },
+   "audio": {
+    "arquivo": "audio/antonia-0614bf5e79.mp3",
+    "bytes": 261894
+   },
+   "cor": "#463E36"
+  },
+  {
+   "id": "jovem-aprendiz",
+   "area": "colecao",
+   "titulo": "O jovem aprendiz",
+   "artista": "Amedeo Modigliani",
+   "ano": "1918 a 1919",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Um rapaz apoia a cabeça na mão. Pode ser cansaço, pode ser tédio.",
+     "foco": null
+    },
+    {
+     "t": 5.06,
+     "texto": "O rosto tem poucos traços, e os olhos quase não aparecem.",
+     "foco": [
+      58,
+      20,
+      2.6
+     ]
+    },
+    {
+     "t": 9.59,
+     "texto": "Não é um cliente rico. Nesta época, Modigliani pintou crianças e trabalhadores que encontrava, e o título fala só da profissão.",
+     "foco": null
+    },
+    {
+     "t": 18.95,
+     "texto": "As roupas e o fundo são feitos de grandes áreas de cinza, azul e marrom. É uma lição que ele tirou de Cézanne.",
+     "foco": [
+      45,
+      50,
+      2
+     ]
+    },
+    {
+     "t": 26.37,
+     "texto": "Modigliani morreu em janeiro de 1920, aos 35 anos.",
+     "foco": null
+    }
+   ],
+   "duracao": 31.0,
+   "imagem": {
+    "l": 829,
+    "a": 1280,
+    "arquivo": "obras/jovem-aprendiz-f44540b1aa.jpg",
+    "bytes": 218976
+   },
+   "audio": {
+    "arquivo": "audio/jovem-aprendiz-8d2faf9eca.mp3",
+    "bytes": 248728
+   },
+   "cor": "#71645A"
+  },
+  {
    "id": "as-tres-irmas",
    "area": "colecao",
    "titulo": "As três irmãs",
@@ -826,6 +1502,65 @@
     "bytes": 233682
    },
    "cor": "#6B5B47"
+  },
+  {
+   "id": "odalisca-de-calca-vermelha",
+   "area": "colecao",
+   "titulo": "Odalisca de calça vermelha",
+   "artista": "Henri Matisse",
+   "ano": "Por volta de 1925",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Parece um palácio distante. Mas é um apartamento alugado em Nice, no sul da França.",
+     "foco": null
+    },
+    {
+     "t": 5.92,
+     "texto": "Matisse montava o cenário com tecidos, tapetes e móveis, como em um teatro.",
+     "foco": [
+      48,
+      28,
+      2
+     ]
+    },
+    {
+     "t": 11.57,
+     "texto": "A mulher deitada é uma modelo francesa, vestida para a cena.",
+     "foco": [
+      25,
+      45,
+      2.4
+     ]
+    },
+    {
+     "t": 15.8,
+     "texto": "O vermelho da calça segura tudo. Sem ele, as flores da parede tomariam conta.",
+     "foco": [
+      62,
+      78,
+      2.2
+     ]
+    },
+    {
+     "t": 21.59,
+     "texto": "Compare com As três irmãs, de poucos anos antes. Lá o fundo era vazio; aqui ele canta mais alto que a personagem.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.3,
+   "imagem": {
+    "l": 1280,
+    "a": 1017,
+    "arquivo": "obras/odalisca-de-calca-vermelha-77b238f72d.jpg",
+    "bytes": 408343
+   },
+   "audio": {
+    "arquivo": "audio/odalisca-de-calca-vermelha-dcffdd18ba.mp3",
+    "bytes": 234936
+   },
+   "cor": "#97908E"
   },
   {
    "id": "arlequim-e-pierro",
@@ -927,6 +1662,61 @@
    }
   },
   {
+   "id": "casa-de-berlioz",
+   "area": "colecao",
+   "titulo": "A casa de Berlioz",
+   "artista": "Maurice Utrillo",
+   "ano": "1914",
+   "tecnica": "Óleo",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Uma casa branca em uma esquina vazia de Montmartre. Quem morou aqui foi o compositor Hector Berlioz.",
+     "foco": null
+    },
+    {
+     "t": 7.5,
+     "texto": "Olhe a parede. O branco é grosso e áspero. Utrillo chegou a misturar gesso na tinta para imitar muro de verdade.",
+     "foco": [
+      45,
+      60,
+      2.4
+     ]
+    },
+    {
+     "t": 15.73,
+     "texto": "À direita, uma bandeira francesa. O ano é 1914, o do começo da Primeira Guerra.",
+     "foco": [
+      83,
+      33,
+      3
+     ]
+    },
+    {
+     "t": 22.31,
+     "texto": "Utrillo cresceu em Montmartre. Era filho da pintora Suzanne Valadon, que antes tinha sido modelo de Renoir.",
+     "foco": null
+    },
+    {
+     "t": 29.72,
+     "texto": "Ele começou a pintar por incentivo da mãe, enquanto tentava se livrar do álcool.",
+     "foco": null
+    }
+   ],
+   "duracao": 34.9,
+   "imagem": {
+    "l": 1280,
+    "a": 869,
+    "arquivo": "obras/casa-de-berlioz-7854e879e5.jpg",
+    "bytes": 287949
+   },
+   "audio": {
+    "arquivo": "audio/casa-de-berlioz-44b1c6b603.mp3",
+    "bytes": 279866
+   },
+   "cor": "#9B9694"
+  },
+  {
    "id": "o-pequeno-confeiteiro",
    "area": "colecao",
    "titulo": "O pequeno confeiteiro",
@@ -985,6 +1775,61 @@
     "bytes": 316856
    },
    "cor": "#9B8E78"
+  },
+  {
+   "id": "menino-de-coro",
+   "area": "colecao",
+   "titulo": "Menino de coro",
+   "artista": "Chaïm Soutine",
+   "ano": "1927 a 1928",
+   "tecnica": "Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.3,
+     "texto": "Só três cores contam aqui: preto, branco e vermelho.",
+     "foco": null
+    },
+    {
+     "t": 3.98,
+     "texto": "O branco da roupa ferve. Tem azul, rosa e amarelo escondidos nas dobras.",
+     "foco": [
+      45,
+      68,
+      2.4
+     ]
+    },
+    {
+     "t": 10.22,
+     "texto": "O rosto é torto e o olhar é triste. Soutine deforma, mas não debocha.",
+     "foco": [
+      53,
+      20,
+      2.8
+     ]
+    },
+    {
+     "t": 16.5,
+     "texto": "Ele era judeu, e se encantou com o contraste das roupas da igreja católica. Pintou vários meninos como este.",
+     "foco": null
+    },
+    {
+     "t": 24.88,
+     "texto": "Volte ao Pequeno confeiteiro e compare. É outro uniforme, com o mesmo respeito.",
+     "foco": null
+    }
+   ],
+   "duracao": 30.8,
+   "imagem": {
+    "l": 901,
+    "a": 1280,
+    "arquivo": "obras/menino-de-coro-53466c51f4.jpg",
+    "bytes": 127433
+   },
+   "audio": {
+    "arquivo": "audio/menino-de-coro-7095463156.mp3",
+    "bytes": 246847
+   },
+   "cor": "#584233"
   }
  ],
  "areas": [

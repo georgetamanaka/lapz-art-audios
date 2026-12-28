@@ -1,5 +1,5 @@
 {
- "versao": 4,
+ "versao": 5,
  "museus": [
   {
    "id": "veneza",
@@ -32,10 +32,10 @@
    "id": "orangerie",
    "museu": "Museu de l'Orangerie",
    "cidade": "Paris",
-   "versao": 1,
-   "obras": 18,
-   "duracao": 628,
-   "bytes": 8819153
+   "versao": 2,
+   "obras": 33,
+   "duracao": 1085,
+   "bytes": 16123762
   }
  ],
  "formato": 1
