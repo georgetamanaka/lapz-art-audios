@@ -1,7 +1,7 @@
 {
- "versao": 1,
+ "versao": 2,
  "id": "sainte-chapelle",
- "creditos": "Guia independente, sem vínculo com o museu. Fotos: Diego Delso (CC BY-SA 4.0), Uoaei1 (CC BY-SA 4.0), via Wikimedia Commons.",
+ "creditos": "Guia independente, sem vínculo com o museu. Fotos: 0x010C (CC BY-SA 4.0), Calvin Kramer (CC BY-SA 3.0), Conxa Roda (CC BY-SA 3.0), Diego Delso (CC BY-SA 4.0), Pierre Poschadel (CC BY-SA 3.0), Uoaei1 (CC BY-SA 4.0), via Wikimedia Commons.",
  "museu": "Sainte-Chapelle",
  "cidade": "Paris",
  "obras": [
@@ -264,10 +264,17 @@
     }
    ],
    "duracao": 39.5,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/apostolos-f3b6b0d3e2.jpg",
+    "bytes": 342263
+   },
    "audio": {
     "arquivo": "audio/apostolos-5556ee7efc.mp3",
     "bytes": 316438
-   }
+   },
+   "cor": "#615648"
   },
   {
    "id": "escada-de-pedra",
@@ -380,10 +387,17 @@
     }
    ],
    "duracao": 29.3,
+   "imagem": {
+    "l": 1280,
+    "a": 853,
+    "arquivo": "obras/altar-relicario-74833fa4c0.jpg",
+    "bytes": 371033
+   },
    "audio": {
     "arquivo": "audio/altar-relicario-c2e4797162.mp3",
     "bytes": 234727
-   }
+   },
+   "cor": "#5D4726"
   },
   {
    "id": "cores-originais",
@@ -414,10 +428,17 @@
     }
    ],
    "duracao": 29.2,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/cores-originais-ef6fad00b5.jpg",
+    "bytes": 254347
+   },
    "audio": {
     "arquivo": "audio/cores-originais-a6e933f4d3.mp3",
     "bytes": 233473
-   }
+   },
+   "cor": "#613B23"
   },
   {
    "id": "revolucao-restauracao",
@@ -448,10 +469,17 @@
     }
    ],
    "duracao": 29.8,
+   "imagem": {
+    "l": 878,
+    "a": 1280,
+    "arquivo": "obras/revolucao-restauracao-9398f8680c.jpg",
+    "bytes": 168421
+   },
    "audio": {
     "arquivo": "audio/revolucao-restauracao-5d0878175f.mp3",
     "bytes": 238279
-   }
+   },
+   "cor": "#B1A487"
   },
   {
    "id": "palacio-da-cidade",
@@ -482,10 +510,17 @@
     }
    ],
    "duracao": 30.2,
+   "imagem": {
+    "l": 793,
+    "a": 1280,
+    "arquivo": "obras/palacio-da-cidade-8aee684298.jpg",
+    "bytes": 276284
+   },
    "audio": {
     "arquivo": "audio/palacio-da-cidade-02cee067b1.mp3",
     "bytes": 241832
-   }
+   },
+   "cor": "#7B8794"
   },
   {
    "id": "vitral-genesis",
@@ -557,10 +592,17 @@
     }
    ],
    "duracao": 31.6,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/vitral-exodo-2bfe4ca4fb.jpg",
+    "bytes": 431157
+   },
    "audio": {
     "arquivo": "audio/vitral-exodo-d82f27eb4b.mp3",
     "bytes": 253326
-   }
+   },
+   "cor": "#7C637C"
   },
   {
    "id": "vitral-reis",
@@ -632,10 +674,17 @@
     }
    ],
    "duracao": 26.5,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/vitral-paixao-d6a4503172.jpg",
+    "bytes": 284940
+   },
    "audio": {
     "arquivo": "audio/vitral-paixao-b4b87e895c.mp3",
     "bytes": 212157
-   }
+   },
+   "cor": "#453741"
   },
   {
    "id": "vitral-reliquias",
@@ -666,10 +715,17 @@
     }
    ],
    "duracao": 30.0,
+   "imagem": {
+    "l": 1280,
+    "a": 926,
+    "arquivo": "obras/vitral-reliquias-7d4301c30b.jpg",
+    "bytes": 308598
+   },
    "audio": {
     "arquivo": "audio/vitral-reliquias-e97bb92a39.mp3",
     "bytes": 239951
-   }
+   },
+   "cor": "#4B3C2D"
   },
   {
    "id": "estrutura-vidro",
@@ -741,10 +797,17 @@
     }
    ],
    "duracao": 26.9,
+   "imagem": {
+    "l": 853,
+    "a": 1280,
+    "arquivo": "obras/teto-estrelado-f2ab7935e1.jpg",
+    "bytes": 460399
+   },
    "audio": {
     "arquivo": "audio/teto-estrelado-24f510227e.mp3",
     "bytes": 215292
-   }
+   },
+   "cor": "#6D4E4E"
   },
   {
    "id": "tesouro-perdido",
@@ -775,10 +838,17 @@
     }
    ],
    "duracao": 26.5,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/tesouro-perdido-8e0d863920.jpg",
+    "bytes": 477513
+   },
    "audio": {
     "arquivo": "audio/tesouro-perdido-de2dc3e5e8.mp3",
     "bytes": 212157
-   }
+   },
+   "cor": "#7D663E"
   },
   {
    "id": "sao-luis-justica",
@@ -809,10 +879,17 @@
     }
    ],
    "duracao": 28.9,
+   "imagem": {
+    "l": 879,
+    "a": 1280,
+    "arquivo": "obras/sao-luis-justica-8601f3a65b.jpg",
+    "bytes": 210815
+   },
    "audio": {
     "arquivo": "audio/sao-luis-justica-2749f88db6.mp3",
     "bytes": 231383
-   }
+   },
+   "cor": "#B98B57"
   }
  ],
  "formato": 1
