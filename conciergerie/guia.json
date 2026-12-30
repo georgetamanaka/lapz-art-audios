@@ -1,7 +1,7 @@
 {
- "versao": 1,
+ "versao": 2,
  "id": "conciergerie",
- "creditos": "Guia independente, sem vínculo com o museu. Fotos: Chatsam (CC BY-SA 3.0), via Wikimedia Commons.",
+ "creditos": "Guia independente, sem vínculo com o museu. Fotos: Chatsam (CC BY-SA 3.0), Diego Delso (CC BY-SA 4.0), G.Garitan (CC BY-SA 4.0), Groume (CC BY-SA 2.0), IlonaThoumazet (CC BY-SA 4.0), xiquinhosilva from Cacau (CC BY 2.0), via Wikimedia Commons.",
  "museu": "Conciergerie de Paris",
  "cidade": "Paris",
  "obras": [
@@ -29,10 +29,17 @@
     }
    ],
    "duracao": 26.6,
+   "imagem": {
+    "l": 793,
+    "a": 1280,
+    "arquivo": "obras/palacio-medieval-8aee684298.jpg",
+    "bytes": 276284
+   },
    "audio": {
     "arquivo": "audio/palacio-medieval-4d242fab31.mp3",
     "bytes": 213411
-   }
+   },
+   "cor": "#7B8794"
   },
   {
    "id": "sala-dos-guardas",
@@ -58,10 +65,17 @@
     }
    ],
    "duracao": 26.0,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/sala-dos-guardas-f1b8f4520d.jpg",
+    "bytes": 202649
+   },
    "audio": {
     "arquivo": "audio/sala-dos-guardas-5ee09234db.mp3",
     "bytes": 208186
-   }
+   },
+   "cor": "#786F69"
   },
   {
    "id": "sala-dos-homens-de-armas",
@@ -123,10 +137,17 @@
     }
    ],
    "duracao": 20.4,
+   "imagem": {
+    "l": 1280,
+    "a": 842,
+    "arquivo": "obras/cozinhas-medievais-dcf87f940e.jpg",
+    "bytes": 150240
+   },
    "audio": {
     "arquivo": "audio/cozinhas-medievais-acf40ff584.mp3",
     "bytes": 163674
-   }
+   },
+   "cor": "#4C4A47"
   },
   {
    "id": "torres-medievais",
@@ -152,10 +173,17 @@
     }
    ],
    "duracao": 26.7,
+   "imagem": {
+    "l": 721,
+    "a": 1280,
+    "arquivo": "obras/torres-medievais-25d8064d5b.jpg",
+    "bytes": 187160
+   },
    "audio": {
     "arquivo": "audio/torres-medievais-13c194a6cd.mp3",
     "bytes": 214038
-   }
+   },
+   "cor": "#75777D"
   },
   {
    "id": "relogio-torre",
@@ -181,10 +209,17 @@
     }
    ],
    "duracao": 28.6,
+   "imagem": {
+    "l": 1280,
+    "a": 1280,
+    "arquivo": "obras/relogio-torre-ea1072fcdc.jpg",
+    "bytes": 496055
+   },
    "audio": {
     "arquivo": "audio/relogio-torre-e1ac982781.mp3",
     "bytes": 229293
-   }
+   },
+   "cor": "#6A6966"
   },
   {
    "id": "prisao-revolucao",
@@ -210,10 +245,17 @@
     }
    ],
    "duracao": 26.4,
+   "imagem": {
+    "l": 855,
+    "a": 1280,
+    "arquivo": "obras/prisao-revolucao-e6dba0445f.jpg",
+    "bytes": 191454
+   },
    "audio": {
     "arquivo": "audio/prisao-revolucao-8156390c34.mp3",
     "bytes": 211739
-   }
+   },
+   "cor": "#575A64"
   },
   {
    "id": "cela-maria-antonieta",
@@ -239,10 +281,17 @@
     }
    ],
    "duracao": 31.9,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/cela-maria-antonieta-e4c5661286.jpg",
+    "bytes": 295832
+   },
    "audio": {
     "arquivo": "audio/cela-maria-antonieta-b837ff654d.mp3",
     "bytes": 255207
-   }
+   },
+   "cor": "#695C4F"
   },
   {
    "id": "capela-expiatoria",
@@ -268,10 +317,17 @@
     }
    ],
    "duracao": 25.1,
+   "imagem": {
+    "l": 853,
+    "a": 1280,
+    "arquivo": "obras/capela-expiatoria-eec601cc14.jpg",
+    "bytes": 235609
+   },
    "audio": {
     "arquivo": "audio/capela-expiatoria-b99b7f20ac.mp3",
     "bytes": 201290
-   }
+   },
+   "cor": "#5D574E"
   },
   {
    "id": "cela-robespierre",
@@ -333,10 +389,17 @@
     }
    ],
    "duracao": 27.6,
+   "imagem": {
+    "l": 1280,
+    "a": 852,
+    "arquivo": "obras/danton-9e20f19137.jpg",
+    "bytes": 187485
+   },
    "audio": {
     "arquivo": "audio/danton-500d1a32df.mp3",
     "bytes": 221143
-   }
+   },
+   "cor": "#3E3226"
   },
   {
    "id": "lista-condenados",
@@ -362,10 +425,17 @@
     }
    ],
    "duracao": 24.8,
+   "imagem": {
+    "l": 1280,
+    "a": 744,
+    "arquivo": "obras/lista-condenados-e29f67120e.jpg",
+    "bytes": 181282
+   },
    "audio": {
     "arquivo": "audio/lista-condenados-dc00b37b90.mp3",
     "bytes": 198991
-   }
+   },
+   "cor": "#554E43"
   },
   {
    "id": "pateo-das-mulheres",
@@ -391,10 +461,17 @@
     }
    ],
    "duracao": 26.2,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/pateo-das-mulheres-2b468abe79.jpg",
+    "bytes": 363398
+   },
    "audio": {
     "arquivo": "audio/pateo-das-mulheres-f64fcbf5d8.mp3",
     "bytes": 209858
-   }
+   },
+   "cor": "#7A7664"
   },
   {
    "id": "celas-pagas",
@@ -492,10 +569,17 @@
     }
    ],
    "duracao": 25.1,
+   "imagem": {
+    "l": 1060,
+    "a": 1280,
+    "arquivo": "obras/charlotte-corday-eccfceecfd.jpg",
+    "bytes": 341680
+   },
    "audio": {
     "arquivo": "audio/charlotte-corday-f5b196ac07.mp3",
     "bytes": 200663
-   }
+   },
+   "cor": "#483427"
   },
   {
    "id": "madame-roland",
@@ -521,10 +605,17 @@
     }
    ],
    "duracao": 24.2,
+   "imagem": {
+    "l": 1049,
+    "a": 1280,
+    "arquivo": "obras/madame-roland-f128b265f8.jpg",
+    "bytes": 251825
+   },
    "audio": {
     "arquivo": "audio/madame-roland-b2f304c576.mp3",
     "bytes": 193767
-   }
+   },
+   "cor": "#7D6F5C"
   },
   {
    "id": "ultima-noite",
@@ -550,10 +641,17 @@
     }
    ],
    "duracao": 26.8,
+   "imagem": {
+    "l": 1280,
+    "a": 981,
+    "arquivo": "obras/ultima-noite-4eead3595b.jpg",
+    "bytes": 342945
+   },
    "audio": {
     "arquivo": "audio/ultima-noite-93277b6cbd.mp3",
     "bytes": 214874
-   }
+   },
+   "cor": "#675122"
   },
   {
    "id": "historia-depois",
@@ -615,10 +713,17 @@
     }
    ],
    "duracao": 26.6,
+   "imagem": {
+    "l": 961,
+    "a": 1280,
+    "arquivo": "obras/visita-pratica-24fb389b8e.jpg",
+    "bytes": 163798
+   },
    "audio": {
     "arquivo": "audio/visita-pratica-0ca87620d2.mp3",
     "bytes": 212993
-   }
+   },
+   "cor": "#768293"
   }
  ],
  "formato": 1
