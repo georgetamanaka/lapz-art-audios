@@ -1,5 +1,5 @@
 {
- "versao": 6,
+ "versao": 7,
  "museus": [
   {
    "id": "veneza",
@@ -14,10 +14,10 @@
    "id": "louvre",
    "museu": "Museu do Louvre",
    "cidade": "Paris",
-   "versao": 2,
-   "obras": 13,
-   "duracao": 533,
-   "bytes": 8067003
+   "versao": 3,
+   "obras": 1,
+   "duracao": 47,
+   "bytes": 577202
   },
   {
    "id": "torre-eiffel",
