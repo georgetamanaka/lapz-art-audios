@@ -1,16 +1,1534 @@
 {
- "versao": 3,
+ "versao": 4,
  "id": "louvre",
- "creditos": "Guia independente, sem vínculo com o museu.",
+ "creditos": "Guia independente, sem vínculo com o museu. Fotos: Mbzt (CC BY 3.0), Rama (CC BY-SA 3.0 fr), Wolfgang Moroder (CC BY-SA 3.0), via Wikimedia Commons.",
  "museu": "Museu do Louvre",
  "cidade": "Paris",
  "obras": [
   {
+   "id": "palacio-do-louvre",
+   "area": "sully",
+   "titulo": "O palácio do Louvre",
+   "artista": "Palácio real francês",
+   "ano": "séculos doze a dezenove",
+   "tecnica": "Pedra e vidro",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Antes de ser museu, o Louvre foi palácio de reis por quase setecentos anos.",
+     "foco": null
+    },
+    {
+     "t": 5.66,
+     "texto": "Ele nasceu como fortaleza medieval, no fim do século doze, para defender Paris pelo rio Sena.",
+     "foco": null
+    },
+    {
+     "t": 12.68,
+     "texto": "Reis como Francisco primeiro e Luís quatorze foram ampliando o palácio, ala por ala.",
+     "foco": null
+    },
+    {
+     "t": 19.02,
+     "texto": "Em mil setecentos e noventa e três, na Revolução Francesa, ele abriu como museu para o povo.",
+     "foco": null
+    },
+    {
+     "t": 25.96,
+     "texto": "A pirâmide de vidro, no pátio, só chegou em mil novecentos e oitenta e nove, e causou polêmica na época.",
+     "foco": null
+    },
+    {
+     "t": 33.81,
+     "texto": "Hoje é o museu mais visitado do mundo, com mais de trinta e cinco mil obras expostas.",
+     "foco": null
+    }
+   ],
+   "duracao": 40.2,
+   "imagem": {
+    "l": 1280,
+    "a": 853,
+    "arquivo": "obras/palacio-do-louvre-a7a0c416d6.jpg",
+    "bytes": 136263
+   },
+   "audio": {
+    "arquivo": "audio/palacio-do-louvre-424f27b667.mp3",
+    "bytes": 322080
+   },
+   "cor": "#777B7C"
+  },
+  {
+   "id": "piramide-de-vidro",
+   "area": "sully",
+   "titulo": "A pirâmide de vidro",
+   "artista": "I. M. Pei",
+   "ano": "1989",
+   "tecnica": "Vidro e aço",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A pirâmide de vidro é a entrada principal do Louvre, inaugurada em mil novecentos e oitenta e nove.",
+     "foco": null
+    },
+    {
+     "t": 7.54,
+     "texto": "Ela foi projetada pelo arquiteto chinês-americano I. M. Pei, a pedido do presidente François Mitterrand.",
+     "foco": null
+    },
+    {
+     "t": 15.46,
+     "texto": "Na época, muita gente odiou: diziam que vidro moderno não combinava com palácio antigo.",
+     "foco": null
+    },
+    {
+     "t": 22.08,
+     "texto": "Hoje ela é tão símbolo de Paris quanto o próprio museu, e resolveu as filas de entrada.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.7,
+   "audio": {
+    "arquivo": "audio/piramide-de-vidro-cbaea2ba76.mp3",
+    "bytes": 229920
+   }
+  },
+  {
+   "id": "cour-napoleon",
+   "area": "sully",
+   "titulo": "O pátio Napoleão",
+   "artista": "Palácio do Louvre",
+   "ano": "séculos dezesseis a dezenove",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Você está no pátio Napoleão, o coração do palácio, cercado pelas três alas do museu.",
+     "foco": null
+    },
+    {
+     "t": 6.85,
+     "texto": "À esquerda fica a ala Denon, à direita a Richelieu, e no fundo a Sully, a parte mais antiga.",
+     "foco": null
+    },
+    {
+     "t": 14.35,
+     "texto": "O nome homenageia Napoleão terceiro, que terminou de fechar o palácio no século dezenove.",
+     "foco": null
+    },
+    {
+     "t": 21.61,
+     "texto": "É daqui que se tem a foto clássica: a pirâmide de vidro com as fachadas reais ao fundo.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.7,
+   "audio": {
+    "arquivo": "audio/cour-napoleon-cbaea2ba76.mp3",
+    "bytes": 229920
+   }
+  },
+  {
+   "id": "ala-sully",
+   "area": "sully",
+   "titulo": "A ala Sully",
+   "artista": "Palácio do Louvre",
+   "ano": "1546 a 1578",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A ala Sully é a parte mais antiga do Louvre, construída a partir de mil quinhentos e quarenta e seis.",
+     "foco": null
+    },
+    {
+     "t": 7.56,
+     "texto": "Ela guarda as antiguidades egípcias, gregas e romanas, e a história do próprio palácio.",
+     "foco": null
+    },
+    {
+     "t": 14.08,
+     "texto": "No subsolo dá para ver as fundações da fortaleza medieval original, com o fosso e a torre.",
+     "foco": null
+    },
+    {
+     "t": 20.82,
+     "texto": "É o melhor lugar para entender que o museu nasceu como castelo de defesa de Paris.",
+     "foco": null
+    }
+   ],
+   "duracao": 27.0,
+   "audio": {
+    "arquivo": "audio/ala-sully-d6126676c2.mp3",
+    "bytes": 215918
+   }
+  },
+  {
+   "id": "fortaleza-medieval",
+   "area": "sully",
+   "titulo": "A fortaleza medieval",
+   "artista": "Filipe Augusto",
+   "ano": "1190",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "No subsolo da ala Sully estão as ruínas da fortaleza que deu origem ao Louvre.",
+     "foco": null
+    },
+    {
+     "t": 6.22,
+     "texto": "O rei Filipe Augusto mandou construir o castelo em mil cento e noventa, para defender Paris pelo rio.",
+     "foco": null
+    },
+    {
+     "t": 14.28,
+     "texto": "Você caminha pelo fosso seco, ao lado das muralhas e da base da torre principal.",
+     "foco": null
+    },
+    {
+     "t": 20.66,
+     "texto": "O nome Louvre talvez venha de lobo, porque o lugar era conhecido pelos lobos que rondavam o rio.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.3,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/fortaleza-medieval-aab6ec7db4.jpg",
+    "bytes": 286610
+   },
+   "audio": {
+    "arquivo": "audio/fortaleza-medieval-1810062ec0.mp3",
+    "bytes": 226785
+   },
+   "cor": "#8F8985"
+  },
+  {
+   "id": "escriba-egipcio-cores",
+   "area": "sully",
+   "titulo": "As cores do Egito antigo",
+   "artista": "Artesãos egípcios",
+   "ano": "cerca de 2600 a.C.",
+   "tecnica": "Calcário pintado",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "As esculturas egípcias do Louvre ainda guardam as cores originais de milhares de anos atrás.",
+     "foco": null
+    },
+    {
+     "t": 7.07,
+     "texto": "Os egípcios pintavam a pele dos homens de vermelho escuro e a das mulheres de amarelo claro.",
+     "foco": null
+    },
+    {
+     "t": 14.13,
+     "texto": "Cada cor tinha significado: verde era renascimento, azul era o céu e o Nilo, dourado era a carne dos deuses.",
+     "foco": null
+    },
+    {
+     "t": 22.43,
+     "texto": "Quando você vir uma estátua egípcia colorida, está vendo quase exatamente o que os faraós viam.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.7,
+   "audio": {
+    "arquivo": "audio/escriba-egipcio-cores-5dfd1a8ff8.mp3",
+    "bytes": 238070
+   }
+  },
+  {
+   "id": "mumia-egipcia",
+   "area": "sully",
+   "titulo": "A múmia egípcia",
+   "artista": "Embalsamadores egípcios",
+   "ano": "cerca de 1000 a.C.",
+   "tecnica": "Linho e resina",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "O Louvre guarda múmias egípcias de verdade, preparadas há cerca de três mil anos.",
+     "foco": null
+    },
+    {
+     "t": 6.46,
+     "texto": "O processo levava setenta dias: o corpo era seco com sal, enrolado em linho e protegido com amuletos.",
+     "foco": null
+    },
+    {
+     "t": 14.52,
+     "texto": "Os egípcios acreditavam que o corpo precisava ficar intacto para a alma reconhecer a casa na outra vida.",
+     "foco": null
+    },
+    {
+     "t": 22.81,
+     "texto": "Os sarcófagos pintados contam, em hieróglifos, as orações para proteger o morto na viagem.",
+     "foco": null
+    }
+   ],
+   "duracao": 30.0,
+   "audio": {
+    "arquivo": "audio/mumia-egipcia-f6b2933b1b.mp3",
+    "bytes": 240160
+   }
+  },
+  {
+   "id": "joias-egipcias",
+   "area": "sully",
+   "titulo": "As joias do Egito",
+   "artista": "Ourives egípcios",
+   "ano": "cerca de 1500 a.C.",
+   "tecnica": "Ouro e pedras",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Os ourives egípcios eram mestres do ouro, que eles chamavam de carne dos deuses.",
+     "foco": null
+    },
+    {
+     "t": 5.67,
+     "texto": "Colares largos, brincos e pulseiras misturavam ouro com turquesa, lápis-lazúli e cornalina.",
+     "foco": null
+    },
+    {
+     "t": 12.12,
+     "texto": "As joias não eram só enfeite: cada pedra e cada símbolo protegia quem usava.",
+     "foco": null
+    },
+    {
+     "t": 17.5,
+     "texto": "Muito do que está aqui veio de tumbas, porque os egípcios eram enterrados com os tesouros para a outra vida.",
+     "foco": null
+    }
+   ],
+   "duracao": 25.2,
+   "audio": {
+    "arquivo": "audio/joias-egipcias-a3da86ccba.mp3",
+    "bytes": 201499
+   }
+  },
+  {
+   "id": "deusa-isis",
+   "area": "sully",
+   "titulo": "A deusa Ísis",
+   "artista": "Escultores egípcios",
+   "ano": "cerca de 600 a.C.",
+   "tecnica": "Bronze e ouro",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Ísis era a deusa mãe do Egito, símbolo de proteção, magia e maternidade.",
+     "foco": null
+    },
+    {
+     "t": 5.31,
+     "texto": "A lenda diz que ela juntou os pedaços do marido Osíris, assassinado pelo irmão, e o trouxe de volta à vida.",
+     "foco": null
+    },
+    {
+     "t": 13.21,
+     "texto": "O culto a Ísis se espalhou pelo mundo romano inteiro, e chegou até a Europa.",
+     "foco": null
+    },
+    {
+     "t": 18.81,
+     "texto": "Repare no trono sobre a cabeça dela: é o hieróglifo do nome Ísis, que significa trono.",
+     "foco": null
+    }
+   ],
+   "duracao": 25.2,
+   "imagem": {
+    "l": 672,
+    "a": 896,
+    "arquivo": "obras/deusa-isis-a631f9d12f.jpg",
+    "bytes": 78509
+   },
+   "audio": {
+    "arquivo": "audio/deusa-isis-a3da86ccba.mp3",
+    "bytes": 201499
+   },
+   "cor": "#776245"
+  },
+  {
+   "id": "apartamentos-napoleao",
+   "area": "richelieu",
+   "titulo": "Os apartamentos de Napoleão terceiro",
+   "artista": "Palácio do Louvre",
+   "ano": "1861",
+   "tecnica": "Decoração de luxo",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Estes salões são os apartamentos oficiais de Napoleão terceiro, o último imperador da França.",
+     "foco": null
+    },
+    {
+     "t": 7.16,
+     "texto": "É luxo em estado puro: lustres gigantes, veludo vermelho, ouro em cada centímetro.",
+     "foco": null
+    },
+    {
+     "t": 13.47,
+     "texto": "A sala de jantar recebia dezenas de convidados, com a corte inteira de casaca e vestido de gala.",
+     "foco": null
+    },
+    {
+     "t": 20.86,
+     "texto": "O império caiu em mil oitocentos e setenta, mas os salões ficaram como cápsula do tempo.",
+     "foco": null
+    }
+   ],
+   "duracao": 27.6,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/apartamentos-napoleao-438515926d.jpg",
+    "bytes": 261622
+   },
+   "audio": {
+    "arquivo": "audio/apartamentos-napoleao-98a3edb92d.mp3",
+    "bytes": 221352
+   },
+   "cor": "#7A533F"
+  },
+  {
+   "id": "ala-denon",
+   "area": "denon",
+   "titulo": "A ala Denon",
+   "artista": "Palácio do Louvre",
+   "ano": "séculos dezesseis a dezenove",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A ala Denon, ao longo do rio Sena, guarda as obras mais famosas do Louvre.",
+     "foco": null
+    },
+    {
+     "t": 5.89,
+     "texto": "É aqui que ficam a Mona Lisa, a Vitória de Samotrácia e as grandes pinturas francesas.",
+     "foco": null
+    },
+    {
+     "t": 12.72,
+     "texto": "O nome homenageia Dominique Vivant Denon, o primeiro diretor do museu, nomeado por Napoleão.",
+     "foco": null
+    },
+    {
+     "t": 20.04,
+     "texto": "Se você só tem duas horas, é nesta ala que deve gastar o tempo.",
+     "foco": null
+    }
+   ],
+   "duracao": 25.1,
+   "imagem": {
+    "l": 1280,
+    "a": 605,
+    "arquivo": "obras/ala-denon-a89e2020d6.jpg",
+    "bytes": 164484
+   },
+   "audio": {
+    "arquivo": "audio/ala-denon-60ade9d8c3.mp3",
+    "bytes": 200663
+   },
+   "cor": "#717067"
+  },
+  {
+   "id": "ala-richelieu",
+   "area": "richelieu",
+   "titulo": "A ala Richelieu",
+   "artista": "Palácio do Louvre",
+   "ano": "século dezenove",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A ala Richelieu é a mais nova das três, terminada no século dezenove.",
+     "foco": null
+    },
+    {
+     "t": 5.19,
+     "texto": "Ela guarda as antiguidades do Oriente, a pintura holandesa e os apartamentos de Napoleão terceiro.",
+     "foco": null
+    },
+    {
+     "t": 12.57,
+     "texto": "Até mil novecentos e oitenta e nove, aqui funcionava o Ministério das Finanças da França.",
+     "foco": null
+    },
+    {
+     "t": 19.27,
+     "texto": "Hoje é a ala mais tranquila do museu, ótima para fugir da multidão da Mona Lisa.",
+     "foco": null
+    }
+   ],
+   "duracao": 25.3,
+   "audio": {
+    "arquivo": "audio/ala-richelieu-296be83292.mp3",
+    "bytes": 202544
+   }
+  },
+  {
+   "id": "historia-do-museu",
+   "area": "sully",
+   "titulo": "A história do museu",
+   "artista": "Museu do Louvre",
+   "ano": "1793 até hoje",
+   "tecnica": "História",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "O Louvre abriu como museu em mil setecentos e noventa e três, durante a Revolução Francesa.",
+     "foco": null
+    },
+    {
+     "t": 7.0,
+     "texto": "A ideia era revolucionária: os tesouros dos reis passavam a pertencer ao povo.",
+     "foco": null
+    },
+    {
+     "t": 13.01,
+     "texto": "Napoleão encheu o museu com obras tomadas pela Europa inteira, e muitas tiveram que ser devolvidas depois.",
+     "foco": null
+    },
+    {
+     "t": 21.17,
+     "texto": "Hoje são mais de trinta e cinco mil obras expostas, e o museu recebe milhões de visitantes por ano.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.8,
+   "imagem": {
+    "l": 903,
+    "a": 1280,
+    "arquivo": "obras/historia-do-museu-31f2968400.jpg",
+    "bytes": 127803
+   },
+   "audio": {
+    "arquivo": "audio/historia-do-museu-92f57f0bbb.mp3",
+    "bytes": 230547
+   },
+   "cor": "#856F6D"
+  },
+  {
+   "id": "codigo-de-hamurabi",
+   "area": "richelieu",
+   "titulo": "Código de Hamurabi",
+   "artista": "Escultores da Babilônia",
+   "ano": "cerca de 1750 a.C.",
+   "tecnica": "Sala 227, Basalto negro",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta pedra negra é o Código de Hamurabi, um dos conjuntos de leis mais antigos do mundo.",
+     "foco": null
+    },
+    {
+     "t": 6.91,
+     "texto": "Ela foi gravada há quase três mil e oitocentos anos, na Babilônia, onde hoje fica o Iraque.",
+     "foco": null
+    },
+    {
+     "t": 14.06,
+     "texto": "No topo, o rei Hamurabi recebe as leis do deus do sol, para mostrar que a justiça vinha dos deuses.",
+     "foco": null
+    },
+    {
+     "t": 21.84,
+     "texto": "Abaixo estão duzentas e oitenta e duas leis, escritas em caracteres cuneiformes.",
+     "foco": null
+    },
+    {
+     "t": 28.12,
+     "texto": "É daqui que vem a ideia do olho por olho, dente por dente: a punição na mesma medida do crime.",
+     "foco": null
+    },
+    {
+     "t": 35.51,
+     "texto": "A pedra foi encontrada por arqueólogos franceses em mil novecentos e um, enterrada no atual Irã.",
+     "foco": null
+    }
+   ],
+   "nomes": "Code de Hammurabi",
+   "duracao": 43.0,
+   "imagem": {
+    "l": 778,
+    "a": 1280,
+    "arquivo": "obras/codigo-de-hamurabi-96a8e001a3.jpg",
+    "bytes": 210525
+   },
+   "audio": {
+    "arquivo": "audio/codigo-de-hamurabi-539d99991c.mp3",
+    "bytes": 344650
+   },
+   "cor": "#848183"
+  },
+  {
+   "id": "touro-alado-khorsabad",
+   "area": "richelieu",
+   "titulo": "O touro alado de Khorsabad",
+   "artista": "Escultores assírios",
+   "ano": "cerca de 710 a.C.",
+   "tecnica": "Sala 229, Alabastro",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Este touro gigante com asas e cabeça humana guardava a porta do palácio de um rei assírio.",
+     "foco": null
+    },
+    {
+     "t": 6.8,
+     "texto": "Ele foi esculpido há mais de dois mil e setecentos anos, onde hoje fica o Iraque.",
+     "foco": null
+    },
+    {
+     "t": 12.92,
+     "texto": "Repare: o touro tem cinco patas, para parecer parado de frente e andando de lado.",
+     "foco": null
+    },
+    {
+     "t": 19.04,
+     "texto": "Os assírios acreditavam que esses guardiões afastavam os espíritos maus do palácio.",
+     "foco": null
+    }
+   ],
+   "duracao": 25.3,
+   "imagem": {
+    "l": 768,
+    "a": 562,
+    "arquivo": "obras/touro-alado-khorsabad-d355fe95c3.jpg",
+    "bytes": 68392
+   },
+   "audio": {
+    "arquivo": "audio/touro-alado-khorsabad-200fd3ed92.mp3",
+    "bytes": 202753
+   },
+   "cor": "#8D8C75"
+  },
+  {
+   "id": "friso-arqueiros",
+   "area": "sully",
+   "titulo": "O friso dos arqueiros",
+   "artista": "Artesãos persas",
+   "ano": "cerca de 510 a.C.",
+   "tecnica": "Sala 307, Tijolo esmaltado",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Estes arqueiros de tijolo esmaltado são os guardas do rei Dario, marchando em fila perfeita.",
+     "foco": null
+    },
+    {
+     "t": 7.25,
+     "texto": "Eles eram chamados de os Imortais, porque o exército persa sempre mantinha dez mil deles, repondo quem caía.",
+     "foco": null
+    },
+    {
+     "t": 15.76,
+     "texto": "Repare nas roupas bordadas, nas lanças e nos arcos, tudo desenhado tijolo por tijolo.",
+     "foco": null
+    },
+    {
+     "t": 22.46,
+     "texto": "O friso decorava as paredes do palácio de Susa, uma das capitais do império persa.",
+     "foco": null
+    }
+   ],
+   "nomes": "Frise des archers",
+   "duracao": 28.9,
+   "audio": {
+    "arquivo": "audio/friso-arqueiros-6392ba2ffb.mp3",
+    "bytes": 231592
+   }
+  },
+  {
+   "id": "leoes-de-dario",
+   "area": "sully",
+   "titulo": "Os leões de Dario",
+   "artista": "Artesãos persas",
+   "ano": "cerca de 510 a.C.",
+   "tecnica": "Sala 308, Tijolo esmaltado",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Este painel de azulejos coloridos decorava o palácio do rei Dario, na antiga Pérsia.",
+     "foco": null
+    },
+    {
+     "t": 6.5,
+     "texto": "Os leões caminham em fila, feitos de tijolos esmaltados em azul, amarelo e verde, há dois mil e quinhentos anos.",
+     "foco": null
+    },
+    {
+     "t": 15.16,
+     "texto": "A técnica do esmalte mantinha as cores vivas por milênios, como você está vendo agora.",
+     "foco": null
+    },
+    {
+     "t": 21.81,
+     "texto": "O painel foi escavado por arqueólogos franceses no Irã e trazido para Paris no século dezenove.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.2,
+   "imagem": {
+    "l": 1262,
+    "a": 980,
+    "arquivo": "obras/leoes-de-dario-d5029a72ee.jpg",
+    "bytes": 152358
+   },
+   "audio": {
+    "arquivo": "audio/leoes-de-dario-7fd2f05359.mp3",
+    "bytes": 233473
+   },
+   "cor": "#797C79"
+  },
+  {
+   "id": "deusa-sekhmet",
+   "area": "sully",
+   "titulo": "A deusa Sekhmet",
+   "artista": "Escultores egípcios",
+   "ano": "cerca de 1400 a.C.",
+   "tecnica": "Sala 324, Granito negro",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta mulher com cabeça de leoa é Sekhmet, a deusa egípcia da guerra e da destruição.",
+     "foco": null
+    },
+    {
+     "t": 6.56,
+     "texto": "O faraó Amenhotep terceiro mandou fazer centenas de estátuas dela, uma para cada dia do ano.",
+     "foco": null
+    },
+    {
+     "t": 13.74,
+     "texto": "Os egípcios a temiam e a adoravam ao mesmo tempo: ela podia espalhar pragas ou curar doenças.",
+     "foco": null
+    },
+    {
+     "t": 21.0,
+     "texto": "Repare no granito negro polido e no olhar fixo, feito para intimidar qualquer um.",
+     "foco": null
+    }
+   ],
+   "duracao": 27.3,
+   "audio": {
+    "arquivo": "audio/deusa-sekhmet-86ffa93242.mp3",
+    "bytes": 218844
+   }
+  },
+  {
+   "id": "esfinge-de-tanis",
+   "area": "sully",
+   "titulo": "Grande Esfinge de Tânis",
+   "artista": "Escultor egípcio desconhecido",
+   "ano": "cerca de 2600 a.C.",
+   "tecnica": "Sala 338, Granito rosa",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta é a Grande Esfinge de Tânis, uma das maiores esfinges fora do Egito.",
+     "foco": null
+    },
+    {
+     "t": 5.52,
+     "texto": "Ela tem corpo de leão e cabeça de rei, esculpidos em granito rosa, e pesa cerca de vinte e quatro toneladas.",
+     "foco": null
+    },
+    {
+     "t": 13.68,
+     "texto": "Foi feita há mais de quatro mil e seiscentos anos, e vários faraós gravaram o próprio nome nela ao longo dos séculos.",
+     "foco": null
+    },
+    {
+     "t": 22.52,
+     "texto": "A esfinge foi encontrada em Tânis, antiga capital do Egito, e trazida para a França no século dezenove.",
+     "foco": null
+    },
+    {
+     "t": 30.31,
+     "texto": "Repare nas orelhas enormes de leão e no olhar calmo, feito para guardar um templo por toda a eternidade.",
+     "foco": null
+    }
+   ],
+   "nomes": "Sphinx de Tanis",
+   "duracao": 38.2,
+   "imagem": {
+    "l": 1280,
+    "a": 1131,
+    "arquivo": "obras/esfinge-de-tanis-e216d3247b.jpg",
+    "bytes": 224518
+   },
+   "audio": {
+    "arquivo": "audio/esfinge-de-tanis-fde194e31a.mp3",
+    "bytes": 305571
+   },
+   "cor": "#816C64"
+  },
+  {
+   "id": "venus-de-milo",
+   "area": "sully",
+   "titulo": "Vênus de Milo",
+   "artista": "Escultor grego desconhecido",
+   "ano": "cerca de 150 a.C.",
+   "tecnica": "Sala 345, Mármore de Paros",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Você está diante da Vênus de Milo, a deusa grega do amor e da beleza.",
+     "foco": null
+    },
+    {
+     "t": 5.36,
+     "texto": "Ela foi esculpida por volta de cento e cinquenta antes de Cristo, em mármore branco da ilha de Paros.",
+     "foco": null
+    },
+    {
+     "t": 13.21,
+     "texto": "Um camponês a encontrou em mil oitocentos e vinte, em pedaços, na ilha grega de Milo.",
+     "foco": null
+    },
+    {
+     "t": 19.82,
+     "texto": "Os braços nunca apareceram, e ninguém sabe ao certo o que ela segurava: talvez uma maçã, talvez um espelho.",
+     "foco": null
+    },
+    {
+     "t": 28.13,
+     "texto": "Repare como o tecido escorrega pelo quadril e o corpo gira de leve, num movimento bem natural.",
+     "foco": null
+    },
+    {
+     "t": 35.44,
+     "texto": "Mesmo sem braços, ela virou o padrão de beleza da escultura grega.",
+     "foco": null
+    }
+   ],
+   "nomes": "Vénus de Milo",
+   "duracao": 40.6,
+   "imagem": {
+    "l": 763,
+    "a": 1280,
+    "arquivo": "obras/venus-de-milo-a0cfc11fc1.jpg",
+    "bytes": 150270
+   },
+   "audio": {
+    "arquivo": "audio/venus-de-milo-196c689e47.mp3",
+    "bytes": 324797
+   },
+   "cor": "#8B754C"
+  },
+  {
+   "id": "artemisa-versalhes",
+   "area": "sully",
+   "titulo": "A Ártemis de Versalhes",
+   "artista": "Escultor grego",
+   "ano": "cerca de 100 d.C.",
+   "tecnica": "Sala 348, Mármore",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta é Ártemis, a deusa grega da caça, flagrada no meio da caçada com o cervo ao lado.",
+     "foco": null
+    },
+    {
+     "t": 6.77,
+     "texto": "Ela pega uma flecha da aljava nas costas, com a túnica curta de caçadora, pronta para atirar.",
+     "foco": null
+    },
+    {
+     "t": 14.08,
+     "texto": "A estátua enfeitava os jardins de Versalhes e veio para o Louvre na Revolução.",
+     "foco": null
+    },
+    {
+     "t": 20.22,
+     "texto": "Repare no movimento: o corpo gira, o tecido voa, e o cervo olha para você.",
+     "foco": null
+    }
+   ],
+   "nomes": "Diane de Versailles",
+   "duracao": 26.0,
+   "audio": {
+    "arquivo": "audio/artemisa-versalhes-1f81636fbf.mp3",
+    "bytes": 208604
+   }
+  },
+  {
+   "id": "gladiador-borghese",
+   "area": "sully",
+   "titulo": "O gladiador Borghese",
+   "artista": "Agasias de Éfeso",
+   "ano": "cerca de 100 a.C.",
+   "tecnica": "Sala 348, Mármore",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "O gladiador Borghese é uma das esculturas mais dinâmicas da Antiguidade.",
+     "foco": null
+    },
+    {
+     "t": 6.08,
+     "texto": "O corpo inteiro está em ação, defendendo-se de um inimigo invisível, com cada músculo tenso.",
+     "foco": null
+    },
+    {
+     "t": 13.84,
+     "texto": "O escultor Agasias assinou a obra na base, coisa rara e orgulhosa para a época.",
+     "foco": null
+    },
+    {
+     "t": 20.51,
+     "texto": "Ela fez parte da coleção da família Borghese, em Roma, e Napoleão a trouxe para Paris.",
+     "foco": null
+    }
+   ],
+   "nomes": "Gladiateur Borghèse",
+   "duracao": 27.8,
+   "audio": {
+    "arquivo": "audio/gladiador-borghese-560d247438.mp3",
+    "bytes": 222397
+   }
+  },
+  {
+   "id": "escravo-moribundo",
+   "area": "denon",
+   "titulo": "Escravo moribundo",
+   "artista": "Michelangelo Buonarroti",
+   "ano": "mil quinhentos e treze",
+   "tecnica": "Sala 403, Mármore de Carrara",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Este é o Escravo moribundo, esculpido por Michelangelo em mil quinhentos e treze.",
+     "foco": null
+    },
+    {
+     "t": 6.28,
+     "texto": "Ele fazia parte do túmulo monumental do papa Júlio segundo, que nunca foi terminado como o artista sonhava.",
+     "foco": null
+    },
+    {
+     "t": 14.57,
+     "texto": "O corpo jovem parece desfalecer de olhos fechados, num gesto quase de sono, não de dor.",
+     "foco": null
+    },
+    {
+     "t": 21.31,
+     "texto": "Michelangelo dizia que a escultura já estava dentro do mármore, e ele só tirava o excesso de pedra.",
+     "foco": null
+    },
+    {
+     "t": 28.99,
+     "texto": "Repare nos músculos suaves e na faixa no peito: é o corpo humano ideal, do jeito que o Renascimento imaginava.",
+     "foco": null
+    }
+   ],
+   "nomes": "Esclave mourant",
+   "duracao": 37.5,
+   "imagem": {
+    "l": 925,
+    "a": 1280,
+    "arquivo": "obras/escravo-moribundo-b7cf7411f7.jpg",
+    "bytes": 144003
+   },
+   "audio": {
+    "arquivo": "audio/escravo-moribundo-91f0ce73cf.mp3",
+    "bytes": 300346
+   },
+   "cor": "#353431"
+  },
+  {
+   "id": "psique-canova",
+   "area": "denon",
+   "titulo": "Psiquê reanimada pelo Amor",
+   "artista": "Antonio Canova",
+   "ano": "1793",
+   "tecnica": "Sala 403, Mármore",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta é Psiquê reanimada pelo beijo do Amor, a obra-prima de Antonio Canova.",
+     "foco": null
+    },
+    {
+     "t": 6.23,
+     "texto": "O deus Amor desce voando e acorda Psiquê, que tinha desmaiado ao abrir uma caixa proibida.",
+     "foco": null
+    },
+    {
+     "t": 13.7,
+     "texto": "Canova polia o mármore até parecer pele de verdade, macia e quente.",
+     "foco": null
+    },
+    {
+     "t": 19.26,
+     "texto": "Repare nas asas do Amor e no abraço: é uma das esculturas mais românticas do museu.",
+     "foco": null
+    }
+   ],
+   "nomes": "L'Amour et Psyché à demi couchée",
+   "duracao": 26.1,
+   "imagem": {
+    "l": 1280,
+    "a": 950,
+    "arquivo": "obras/psique-canova-5d6cc9c2e7.jpg",
+    "bytes": 151777
+   },
+   "audio": {
+    "arquivo": "audio/psique-canova-d5da8ebbd4.mp3",
+    "bytes": 209440
+   },
+   "cor": "#C5BCB3"
+  },
+  {
+   "id": "escravo-rebelde",
+   "area": "denon",
+   "titulo": "O Escravo rebelde",
+   "artista": "Michelangelo",
+   "ano": "1513",
+   "tecnica": "Sala 403, Mármore",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "O Escravo rebelde é o par do Escravo moribundo, também de Michelangelo.",
+     "foco": null
+    },
+    {
+     "t": 5.2,
+     "texto": "Enquanto o outro desfalecia, este luta contra as cordas, com o corpo torcido em esforço.",
+     "foco": null
+    },
+    {
+     "t": 11.63,
+     "texto": "Os dois foram feitos para o túmulo do papa Júlio segundo, que nunca ficou pronto como o artista queria.",
+     "foco": null
+    },
+    {
+     "t": 19.17,
+     "texto": "Michelangelo dizia que libertava a figura da pedra, e aqui dá para ver a luta acontecendo.",
+     "foco": null
+    }
+   ],
+   "nomes": "Esclave rebelle",
+   "duracao": 25.8,
+   "audio": {
+    "arquivo": "audio/escravo-rebelde-0c57592fb1.mp3",
+    "bytes": 206305
+   }
+  },
+  {
+   "id": "escriba-sentado",
+   "area": "sully",
+   "titulo": "Escriba sentado",
+   "artista": "Escultor egípcio desconhecido",
+   "ano": "cerca de 2600 a.C.",
+   "tecnica": "Sala 635, Calcário pintado",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Este é o Escriba sentado, uma das esculturas mais famosas do Egito antigo.",
+     "foco": null
+    },
+    {
+     "t": 5.63,
+     "texto": "Ele foi feito há cerca de quatro mil e seiscentos anos, em calcário pintado, e ainda guarda as cores originais.",
+     "foco": null
+    },
+    {
+     "t": 14.08,
+     "texto": "Os olhos são de cristal e cobre, e parecem seguir você quando anda pela sala.",
+     "foco": null
+    },
+    {
+     "t": 19.93,
+     "texto": "O escriba era quem sabia ler e escrever, um cargo de muito prestígio no Egito dos faraós.",
+     "foco": null
+    },
+    {
+     "t": 26.71,
+     "texto": "Ele está sentado de pernas cruzadas, com um rolo de papiro no colo, pronto para anotar o que o chefe ditar.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le scribe accroupi",
+   "duracao": 34.8,
+   "imagem": {
+    "l": 1280,
+    "a": 1280,
+    "arquivo": "obras/escriba-sentado-3ee06174e8.jpg",
+    "bytes": 150332
+   },
+   "audio": {
+    "arquivo": "audio/escriba-sentado-84942c474d.mp3",
+    "bytes": 279030
+   },
+   "cor": "#463E3C"
+  },
+  {
+   "id": "farao-akhenaton",
+   "area": "sully",
+   "titulo": "O faraó Akhenaton",
+   "artista": "Escultores egípcios",
+   "ano": "cerca de 1350 a.C.",
+   "tecnica": "Sala 638, Calcário",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Akhenaton foi o faraó rebelde que tentou mudar a religião do Egito inteiro.",
+     "foco": null
+    },
+    {
+     "t": 6.2,
+     "texto": "Ele abandonou os deuses antigos e passou a adorar um só deus, o disco do sol, chamado Aton.",
+     "foco": null
+    },
+    {
+     "t": 13.73,
+     "texto": "A arte do tempo dele é diferente: corpos alongados, barrigas e rostos estranhos, quase modernos.",
+     "foco": null
+    },
+    {
+     "t": 21.67,
+     "texto": "Depois da morte dele, os sacerdotes apagaram o nome dele da história, e o filho Tutancâmon voltou aos deuses antigos.",
+     "foco": null
+    }
+   ],
+   "nomes": "Buste d'Akhénaton",
+   "duracao": 31.3,
+   "audio": {
+    "arquivo": "audio/farao-akhenaton-e1b6b8bd84.mp3",
+    "bytes": 251027
+   }
+  },
+  {
+   "id": "deus-horus",
+   "area": "sully",
+   "titulo": "O deus Hórus",
+   "artista": "Escultores egípcios",
+   "ano": "cerca de 600 a.C.",
+   "tecnica": "Sala 643, Bronze",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Hórus, o deus com cabeça de falcão, era o protetor dos faraós e do céu do Egito.",
+     "foco": null
+    },
+    {
+     "t": 6.47,
+     "texto": "Todo faraó vivo era considerado a encarnação de Hórus na terra.",
+     "foco": null
+    },
+    {
+     "t": 11.56,
+     "texto": "O olho de Hórus, que você vê em amuletos até hoje, era símbolo de proteção e de cura.",
+     "foco": null
+    },
+    {
+     "t": 18.44,
+     "texto": "A lenda conta que ele perdeu um olho lutando contra o tio Set, e o olho foi restaurado por magia.",
+     "foco": null
+    }
+   ],
+   "nomes": "Statue de l'Horus Posno",
+   "duracao": 26.3,
+   "audio": {
+    "arquivo": "audio/deus-horus-cac4acebd9.mp3",
+    "bytes": 210485
+   }
+  },
+  {
+   "id": "balsa-da-medusa",
+   "area": "denon",
+   "titulo": "A balsa da Medusa",
+   "artista": "Théodore Géricault",
+   "ano": "mil oitocentos e dezenove",
+   "tecnica": "Sala 700, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta é A balsa da Medusa, de Théodore Géricault, um dos quadros mais chocantes do Louvre.",
+     "foco": null
+    },
+    {
+     "t": 6.69,
+     "texto": "Ela conta um naufrágio real: em mil oitocentos e dezesseis, um navio francês afundou na costa da África.",
+     "foco": null
+    },
+    {
+     "t": 14.51,
+     "texto": "Cento e quarenta e sete pessoas foram deixadas numa balsa improvisada, e só quinze sobreviveram, depois de treze dias.",
+     "foco": null
+    },
+    {
+     "t": 23.38,
+     "texto": "Géricault entrevistou sobreviventes e estudou corpos de verdade para pintar a cena com esse realismo.",
+     "foco": null
+    },
+    {
+     "t": 30.97,
+     "texto": "Repare na pirâmide de corpos: embaixo, os mortos; no topo, um homem acenando para o navio que pode salvá-los.",
+     "foco": null
+    },
+    {
+     "t": 39.16,
+     "texto": "O quadro virou um escândalo político, porque denunciava a incompetência do governo francês.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le radeau de la Méduse",
+   "duracao": 46.0,
+   "imagem": {
+    "l": 1280,
+    "a": 874,
+    "arquivo": "obras/balsa-da-medusa-69e7cf912d.jpg",
+    "bytes": 329092
+   },
+   "audio": {
+    "arquivo": "audio/balsa-da-medusa-a1291a2f0c.mp3",
+    "bytes": 368265
+   },
+   "cor": "#4E3D30"
+  },
+  {
+   "id": "liberdade-guiando-o-povo",
+   "area": "denon",
+   "titulo": "A Liberdade guiando o povo",
+   "artista": "Eugène Delacroix",
+   "ano": "mil oitocentos e trinta",
+   "tecnica": "Sala 700, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta é A Liberdade guiando o povo, de Eugène Delacroix, o símbolo mais famoso da França.",
+     "foco": null
+    },
+    {
+     "t": 6.76,
+     "texto": "Ela foi pintada em mil oitocentos e trinta, depois de uma revolução de três dias nas ruas de Paris.",
+     "foco": null
+    },
+    {
+     "t": 14.36,
+     "texto": "A mulher de vestido escorregando não é uma pessoa real: é a Liberdade em forma de deusa, com a bandeira tricolor na mão.",
+     "foco": null
+    },
+    {
+     "t": 23.58,
+     "texto": "Ao lado dela marcham um burguês de cartola, um operário e um menino com pistolas, o povo inteiro junto.",
+     "foco": null
+    },
+    {
+     "t": 31.49,
+     "texto": "Repare que ela anda descalça sobre os corpos dos mortos, olhando para trás, chamando quem vem atrás.",
+     "foco": null
+    },
+    {
+     "t": 39.16,
+     "texto": "É essa imagem que aparece nos selos, nas moedas e na imaginação de todo mundo quando pensa em revolução.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le 28 juillet 1830. La Liberté guidant le peuple",
+   "duracao": 47.2,
+   "imagem": {
+    "l": 1280,
+    "a": 1013,
+    "arquivo": "obras/liberdade-guiando-o-povo-3ac97c3a08.jpg",
+    "bytes": 387795
+   },
+   "audio": {
+    "arquivo": "audio/liberdade-guiando-o-povo-453f355491.mp3",
+    "bytes": 377460
+   },
+   "cor": "#4D4239"
+  },
+  {
+   "id": "gericault-oficial",
+   "area": "denon",
+   "titulo": "Oficial dos caçadores a cavalo",
+   "artista": "Théodore Géricault",
+   "ano": "1812",
+   "tecnica": "Sala 700, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Géricault pintou este oficial de cavalaria de Napoleão com uma energia explosiva.",
+     "foco": null
+    },
+    {
+     "t": 6.35,
+     "texto": "O cavalo empina, o oficial se vira na sela, e tudo parece prestes a sair da tela.",
+     "foco": null
+    },
+    {
+     "t": 12.7,
+     "texto": "Ele tinha só vinte anos e já era o nome mais quente da pintura francesa.",
+     "foco": null
+    },
+    {
+     "t": 18.34,
+     "texto": "Anos depois, o mesmo Géricault pintaria a Balsa da Medusa, que você já viu neste passeio.",
+     "foco": null
+    }
+   ],
+   "nomes": "Officier de chasseurs à cheval de la Garde impériale, charge",
+   "duracao": 25.3,
+   "audio": {
+    "arquivo": "audio/gericault-oficial-14a7944986.mp3",
+    "bytes": 202753
+   }
+  },
+  {
+   "id": "delacroix-sardanapalo",
+   "area": "denon",
+   "titulo": "A morte de Sardanapalo",
+   "artista": "Eugène Delacroix",
+   "ano": "1827",
+   "tecnica": "Sala 700, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "O rei Sardanapalo, derrotado, manda matar suas mulheres, cavalos e tesouros antes de morrer.",
+     "foco": null
+    },
+    {
+     "t": 7.3,
+     "texto": "Delacroix pintou o caos com cores de fogo: vermelhos, dourados e corpos em movimento.",
+     "foco": null
+    },
+    {
+     "t": 14.05,
+     "texto": "Na época, o quadro escandalizou Paris pela violência e pela bagunça compositiva.",
+     "foco": null
+    },
+    {
+     "t": 20.4,
+     "texto": "Hoje ele é considerado uma das obras mais intensas do romantismo francês.",
+     "foco": null
+    }
+   ],
+   "nomes": "Mort de Sardanapale",
+   "duracao": 26.2,
+   "imagem": {
+    "l": 1280,
+    "a": 1005,
+    "arquivo": "obras/delacroix-sardanapalo-35d22f9a40.jpg",
+    "bytes": 320037
+   },
+   "audio": {
+    "arquivo": "audio/delacroix-sardanapalo-2512c6e47f.mp3",
+    "bytes": 209858
+   },
+   "cor": "#3B3531"
+  },
+  {
+   "id": "delacroix-mulheres-argel",
+   "area": "denon",
+   "titulo": "Mulheres de Argel",
+   "artista": "Eugène Delacroix",
+   "ano": "1834",
+   "tecnica": "Sala 700, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Delacroix viajou ao norte da África e voltou fascinado pelas cores e pela luz de lá.",
+     "foco": null
+    },
+    {
+     "t": 6.6,
+     "texto": "Ele conseguiu entrar num harém em Argel e desenhar as mulheres, coisa raríssima para um europeu.",
+     "foco": null
+    },
+    {
+     "t": 14.15,
+     "texto": "O quadro mistura observação real com imaginação romântica do Oriente.",
+     "foco": null
+    },
+    {
+     "t": 19.57,
+     "texto": "Picasso, um século depois, refez esta pintura em quinze versões, de tanto que a admirava.",
+     "foco": null
+    }
+   ],
+   "nomes": "Femmes d'Alger dans leur appartement",
+   "duracao": 26.6,
+   "audio": {
+    "arquivo": "audio/delacroix-mulheres-argel-00b32df6f2.mp3",
+    "bytes": 212784
+   }
+  },
+  {
+   "id": "coroacao-de-napoleao",
+   "area": "denon",
+   "titulo": "A coroação de Napoleão",
+   "artista": "Jacques-Louis David",
+   "ano": "mil oitocentos e oito",
+   "tecnica": "Sala 702, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta tela enorme mostra a coroação de Napoleão, pintada por Jacques-Louis David.",
+     "foco": null
+    },
+    {
+     "t": 6.05,
+     "texto": "A cerimônia aconteceu em mil oitocentos e quatro, na catedral de Notre-Dame, com o papa presente.",
+     "foco": null
+    },
+    {
+     "t": 13.39,
+     "texto": "Mas repare: quem coloca a coroa é o próprio Napoleão, coroando a esposa Josefina, ajoelhada diante dele.",
+     "foco": null
+    },
+    {
+     "t": 21.26,
+     "texto": "Ele quis mostrar que o poder vinha dele mesmo, e não da Igreja nem dos reis antigos.",
+     "foco": null
+    },
+    {
+     "t": 27.61,
+     "texto": "David colocou a mãe de Napoleão na tribuna, mesmo ela não tendo ido à cerimônia, só para agradar o imperador.",
+     "foco": null
+    },
+    {
+     "t": 35.86,
+     "texto": "O quadro tem quase dez metros de largura, e David aparece se desenhando no meio da multidão, de caderno na mão.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le Couronnement de l'empereur Napoléon Ier et de l'impératri",
+   "duracao": 44.3,
+   "imagem": {
+    "l": 1280,
+    "a": 805,
+    "arquivo": "obras/coroacao-de-napoleao-30062bf46b.jpg",
+    "bytes": 345677
+   },
+   "audio": {
+    "arquivo": "audio/coroacao-de-napoleao-bef62bc0d5.mp3",
+    "bytes": 354263
+   },
+   "cor": "#665329"
+  },
+  {
+   "id": "david-horacios",
+   "area": "denon",
+   "titulo": "O juramento dos Horácios",
+   "artista": "Jacques-Louis David",
+   "ano": "1785",
+   "tecnica": "Sala 702, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Três irmãos romanos juram lutar até a morte pela pátria, diante do pai que segura as espadas.",
+     "foco": null
+    },
+    {
+     "t": 7.27,
+     "texto": "David pintou a cena como um manifesto: virtude, sacrifício e linhas retas, contra a frivolidade da corte.",
+     "foco": null
+    },
+    {
+     "t": 15.48,
+     "texto": "Quatro anos depois, a Revolução Francesa adotou este quadro como imagem oficial dos seus valores.",
+     "foco": null
+    },
+    {
+     "t": 23.06,
+     "texto": "Repare nas mulheres chorando ao lado: elas são da família inimiga, e o amor perde para o dever.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le serment des Horaces, entre les mains de leur père",
+   "duracao": 30.5,
+   "audio": {
+    "arquivo": "audio/david-horacios-5198b3adfe.mp3",
+    "bytes": 244131
+   }
+  },
+  {
+   "id": "david-marat",
+   "area": "denon",
+   "titulo": "A morte de Marat",
+   "artista": "Jacques-Louis David",
+   "ano": "1793",
+   "tecnica": "Sala 702, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "David pintou o amigo Marat assassinado na banheira, onde ele trabalhava por causa de uma doença de pele.",
+     "foco": null
+    },
+    {
+     "t": 7.64,
+     "texto": "A cena é simples e monumental: o corpo caído, a carta na mão, a faca no chão.",
+     "foco": null
+    },
+    {
+     "t": 13.3,
+     "texto": "Marat era um líder revolucionário radical, morto por Charlotte Corday, que aparece na carta.",
+     "foco": null
+    },
+    {
+     "t": 20.06,
+     "texto": "O quadro virou o ícone da Revolução, quase uma imagem de santo mártir.",
+     "foco": null
+    }
+   ],
+   "nomes": "Marat assassiné, le 13 juillet 1793",
+   "duracao": 25.2,
+   "audio": {
+    "arquivo": "audio/david-marat-3d6409e3bf.mp3",
+    "bytes": 201917
+   }
+  },
+  {
+   "id": "ingres-grande-odalisca",
+   "area": "denon",
+   "titulo": "A grande odalisca",
+   "artista": "Jean-Auguste Ingres",
+   "ano": "1814",
+   "tecnica": "Sala 702, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A grande odalisca, de Ingres, é uma mulher de harém pintada com pele de porcelana.",
+     "foco": null
+    },
+    {
+     "t": 6.21,
+     "texto": "Repare nas costas dela: são longas demais, com vértebras a mais, de propósito, pela elegância da linha.",
+     "foco": null
+    },
+    {
+     "t": 14.01,
+     "texto": "Ingres era o rival de Delacroix: ele defendia o desenho perfeito, o outro defendia a cor.",
+     "foco": null
+    },
+    {
+     "t": 20.75,
+     "texto": "A pintura virou símbolo do orientalismo francês, o fascínio europeu pelo mundo árabe.",
+     "foco": null
+    }
+   ],
+   "nomes": "Une odalisque, dite La grande odalisque",
+   "duracao": 27.2,
+   "audio": {
+    "arquivo": "audio/ingres-grande-odalisca-82f1a75113.mp3",
+    "bytes": 217799
+   }
+  },
+  {
    "id": "vitoria-de-samotracia",
+   "area": "denon",
    "titulo": "Vitória de Samotrácia",
    "artista": "Escultor grego desconhecido",
    "ano": "cerca de 190 a.C.",
-   "tecnica": "Mármore de Paros",
+   "tecnica": "Sala 703, Mármore de Paros",
    "falas": [
     {
      "t": 0.0,
@@ -18,32 +1536,33 @@
      "foco": null
     },
     {
-     "t": 8.31,
+     "t": 7.99,
      "texto": "Ela foi esculpida por volta de cento e noventa antes de Cristo, em mármore branco da ilha de Paros.",
      "foco": null
     },
     {
-     "t": 16.0,
+     "t": 15.39,
      "texto": "Repare como o tecido molhado gruda no corpo e esvoaça para trás, como se o vento do mar batesse nela agora.",
      "foco": null
     },
     {
-     "t": 24.31,
+     "t": 23.38,
      "texto": "A estátua foi encontrada em mil oitocentos e sessenta e três, em pedaços, na ilha de Samotrácia, no mar Egeu.",
      "foco": null
     },
     {
-     "t": 32.78,
-     "texto": "A cabeça e os braços nunca foram achados, e mesmo assim ela virou um dos símbolos do Louvre.",
+     "t": 31.52,
+     "texto": "A cabeça nunca foi achada, e dos braços só apareceu a mão direita, encontrada em mil novecentos e cinquenta.",
      "foco": null
     },
     {
-     "t": 39.92,
+     "t": 39.59,
      "texto": "Olhe de baixo, da escada: é assim que ela foi feita para ser vista, chegando sobre você.",
      "foco": null
     }
    ],
-   "duracao": 46.8,
+   "nomes": "Victoire de Samothrace",
+   "duracao": 46.2,
    "imagem": {
     "l": 1168,
     "a": 1280,
@@ -51,10 +1570,1350 @@
     "bytes": 202877
    },
    "audio": {
-    "arquivo": "audio/vitoria-de-samotracia-7c94d2b066.mp3",
-    "bytes": 374325
+    "arquivo": "audio/vitoria-de-samotracia-b16e6bbe03.mp3",
+    "bytes": 369518
    },
    "cor": "#A59E94"
+  },
+  {
+   "id": "escadaria-daru",
+   "area": "denon",
+   "titulo": "A escadaria Daru",
+   "artista": "Palácio do Louvre",
+   "ano": "1883",
+   "tecnica": "Sala 703, Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A escadaria Daru é a escada monumental que leva às pinturas italianas e à Mona Lisa.",
+     "foco": null
+    },
+    {
+     "t": 6.55,
+     "texto": "No topo dela, sobre a proa de navio, pousa a Vitória de Samotrácia, recebendo quem sobe.",
+     "foco": null
+    },
+    {
+     "t": 13.41,
+     "texto": "A escada foi desenhada para criar esse efeito de teatro: você sobe e a deusa aparece.",
+     "foco": null
+    },
+    {
+     "t": 20.04,
+     "texto": "É um dos lugares mais fotografados do museu, então prepare-se para a multidão.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.1,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/escadaria-daru-65cc64a8a7.jpg",
+    "bytes": 252387
+   },
+   "audio": {
+    "arquivo": "audio/escadaria-daru-e6bd6a6e49.mp3",
+    "bytes": 209231
+   },
+   "cor": "#978359"
+  },
+  {
+   "id": "galeria-apolo",
+   "area": "denon",
+   "titulo": "A Galeria de Apolo",
+   "artista": "Charles Le Brun",
+   "ano": "1663",
+   "tecnica": "Sala 705, Ouro e pintura",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A Galeria de Apolo é a sala mais dourada do Louvre, feita para o rei Luís quatorze.",
+     "foco": null
+    },
+    {
+     "t": 6.22,
+     "texto": "O teto conta a história de Apolo, o deus do sol, que era o símbolo do próprio rei.",
+     "foco": null
+    },
+    {
+     "t": 12.37,
+     "texto": "Aqui ficavam as joias da coroa da França, roubadas num assalto famoso em outubro de dois mil e vinte e cinco.",
+     "foco": null
+    },
+    {
+     "t": 20.54,
+     "texto": "Mesmo sem as joias, a sala vale pela arquitetura: ela foi o modelo para a Galeria dos Espelhos de Versalhes.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.6,
+   "audio": {
+    "arquivo": "audio/galeria-apolo-f57addaf68.mp3",
+    "bytes": 229293
+   }
+  },
+  {
+   "id": "fra-angelico-coroacao",
+   "area": "denon",
+   "titulo": "A coroação da Virgem",
+   "artista": "Fra Angelico",
+   "ano": "1435",
+   "tecnica": "Sala 708, Têmpera sobre madeira",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Fra Angelico era um monge que pintava como quem reza: tudo dourado, calmo e luminoso.",
+     "foco": null
+    },
+    {
+     "t": 6.91,
+     "texto": "A coroação da Virgem mostra o céu inteiro em festa, com anjos músicos ao redor.",
+     "foco": null
+    },
+    {
+     "t": 13.33,
+     "texto": "Ele pintava afrescos nas celas dos monges, para eles meditarem diante das imagens.",
+     "foco": null
+    },
+    {
+     "t": 20.0,
+     "texto": "O papa o declarou beato, e ele é o padroeiro dos artistas.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le Couronnement de la Vierge",
+   "duracao": 24.7,
+   "audio": {
+    "arquivo": "audio/fra-angelico-coroacao-9a799d726d.mp3",
+    "bytes": 197946
+   }
+  },
+  {
+   "id": "grande-galeria",
+   "area": "denon",
+   "titulo": "A Grande Galeria",
+   "artista": "Palácio do Louvre",
+   "ano": "1595",
+   "tecnica": "Sala 710, Pintura italiana",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A Grande Galeria é o corredor infinito do Louvre, com mais de quatrocentos metros de pintura.",
+     "foco": null
+    },
+    {
+     "t": 7.15,
+     "texto": "Ela foi construída para ligar o Louvre ao palácio das Tulherias, ao longo do rio Sena.",
+     "foco": null
+    },
+    {
+     "t": 13.76,
+     "texto": "Aqui estão os mestres italianos: Leonardo, Rafael, Ticiano e Caravaggio, um atrás do outro.",
+     "foco": null
+    },
+    {
+     "t": 20.75,
+     "texto": "Andar por ela inteira é como atravessar trezentos anos de pintura europeia.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.5,
+   "imagem": {
+    "l": 1280,
+    "a": 873,
+    "arquivo": "obras/grande-galeria-c463a24071.jpg",
+    "bytes": 534036
+   },
+   "audio": {
+    "arquivo": "audio/grande-galeria-6e8a8b661e.mp3",
+    "bytes": 212366
+   },
+   "cor": "#9E9B95"
+  },
+  {
+   "id": "sao-joao-leonardo",
+   "area": "denon",
+   "titulo": "São João Batista",
+   "artista": "Leonardo da Vinci",
+   "ano": "1516",
+   "tecnica": "Sala 710, Óleo sobre madeira",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Este São João Batista é uma das últimas pinturas de Leonardo da Vinci.",
+     "foco": null
+    },
+    {
+     "t": 5.36,
+     "texto": "O santo aponta para o céu com um sorriso misterioso, o mesmo sorriso da Mona Lisa.",
+     "foco": null
+    },
+    {
+     "t": 11.64,
+     "texto": "Leonardo pintou a pele com camadas finíssimas de tinta, sem nenhuma linha dura, técnica chamada sfumato.",
+     "foco": null
+    },
+    {
+     "t": 19.61,
+     "texto": "Ele levou este quadro para a França e o guardou até morrer, como um tesouro pessoal.",
+     "foco": null
+    }
+   ],
+   "nomes": "Saint Jean Baptiste",
+   "duracao": 26.0,
+   "audio": {
+    "arquivo": "audio/sao-joao-leonardo-b1e80634b7.mp3",
+    "bytes": 208604
+   }
+  },
+  {
+   "id": "virgem-rochedos",
+   "area": "denon",
+   "titulo": "A Virgem dos Rochedos",
+   "artista": "Leonardo da Vinci",
+   "ano": "1486",
+   "tecnica": "Sala 710, Óleo sobre madeira",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A Virgem dos Rochedos mostra Maria com o menino Jesus e João Batista numa gruta escura.",
+     "foco": null
+    },
+    {
+     "t": 6.82,
+     "texto": "Leonardo pintou duas versões: esta, do Louvre, e outra que está em Londres.",
+     "foco": null
+    },
+    {
+     "t": 12.7,
+     "texto": "A luz entra de lado e modela os rostos com uma suavidade que ninguém tinha feito antes.",
+     "foco": null
+    },
+    {
+     "t": 19.51,
+     "texto": "Repare nas plantas pintadas com precisão de cientista: Leonardo estudava botânica de verdade.",
+     "foco": null
+    }
+   ],
+   "nomes": "La Vierge, l'Enfant Jésus, saint Jean Baptiste et un ange, d",
+   "duracao": 26.8,
+   "audio": {
+    "arquivo": "audio/virgem-rochedos-fb04366fb3.mp3",
+    "bytes": 214665
+   }
+  },
+  {
+   "id": "santa-ana-leonardo",
+   "area": "denon",
+   "titulo": "Santa Ana, a Virgem e o Menino",
+   "artista": "Leonardo da Vinci",
+   "ano": "1519",
+   "tecnica": "Sala 710, Óleo sobre madeira",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Santa Ana é a pintura que Leonardo passou os últimos anos da vida aperfeiçoando.",
+     "foco": null
+    },
+    {
+     "t": 6.26,
+     "texto": "Três gerações se encaixam como uma escultura: Ana, Maria e o menino Jesus brincando com um cordeiro.",
+     "foco": null
+    },
+    {
+     "t": 14.09,
+     "texto": "O fundo é uma paisagem azul e nebulosa, típica do Leonardo, quase um sonho.",
+     "foco": null
+    },
+    {
+     "t": 19.96,
+     "texto": "Ele nunca entregou o quadro a quem encomendou, e o levou com ele até a morte.",
+     "foco": null
+    }
+   ],
+   "nomes": "La Vierge, l'Enfant Jésus et sainte Anne, dit La Sainte Anne",
+   "duracao": 26.0,
+   "audio": {
+    "arquivo": "audio/santa-ana-leonardo-6d58e4f7a1.mp3",
+    "bytes": 208186
+   }
+  },
+  {
+   "id": "rafael-bela-jardineira",
+   "area": "denon",
+   "titulo": "A Bela Jardineira",
+   "artista": "Rafael Sanzio",
+   "ano": "1508",
+   "tecnica": "Sala 710, Óleo sobre madeira",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A Bela Jardineira, de Rafael, mostra a Virgem Maria com Jesus e João Batista num jardim.",
+     "foco": null
+    },
+    {
+     "t": 6.71,
+     "texto": "Rafael tinha só vinte e cinco anos e já pintava com uma harmonia perfeita, quase musical.",
+     "foco": null
+    },
+    {
+     "t": 13.49,
+     "texto": "As três figuras formam uma pirâmide calma, com a paisagem azul ao fundo.",
+     "foco": null
+    },
+    {
+     "t": 18.98,
+     "texto": "O quadro foi levado para a França ainda no século dezesseis e virou tesouro real.",
+     "foco": null
+    }
+   ],
+   "nomes": "La Vierge à l'Enfant avec le petit saint Jean Baptiste",
+   "duracao": 25.2,
+   "audio": {
+    "arquivo": "audio/rafael-bela-jardineira-963b829e80.mp3",
+    "bytes": 201499
+   }
+  },
+  {
+   "id": "rafael-sao-miguel",
+   "area": "denon",
+   "titulo": "São Miguel vencendo o demônio",
+   "artista": "Rafael Sanzio",
+   "ano": "1518",
+   "tecnica": "Sala 710, Óleo sobre madeira",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "São Miguel, o arcanjo guerreiro, pisa no demônio com a lança pronta para o golpe final.",
+     "foco": null
+    },
+    {
+     "t": 6.53,
+     "texto": "Rafael pintou a cena com movimento de dança: o manto voa, as asas se abrem, tudo gira.",
+     "foco": null
+    },
+    {
+     "t": 12.99,
+     "texto": "O quadro foi um presente do papa para o rei da França, diplomacia em forma de pintura.",
+     "foco": null
+    },
+    {
+     "t": 19.45,
+     "texto": "Repare na armadura dourada, pintada com reflexos que parecem metal de verdade.",
+     "foco": null
+    }
+   ],
+   "nomes": "Saint Michel terrassant le démon, dit Le Grand Saint Michel",
+   "duracao": 25.3,
+   "audio": {
+    "arquivo": "audio/rafael-sao-miguel-2a673b75b7.mp3",
+    "bytes": 202753
+   }
+  },
+  {
+   "id": "mantegna-sao-sebastiao",
+   "area": "denon",
+   "titulo": "São Sebastião",
+   "artista": "Andrea Mantegna",
+   "ano": "1480",
+   "tecnica": "Sala 710, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Mantegna pintou São Sebastião amarrado a uma coluna antiga, crivado de flechas.",
+     "foco": null
+    },
+    {
+     "t": 6.14,
+     "texto": "Ele era obcecado pela Antiguidade romana e enchia os quadros de ruínas e esculturas.",
+     "foco": null
+    },
+    {
+     "t": 12.68,
+     "texto": "O corpo do santo é pintado como uma estátua, com anatomia perfeita e luz dura.",
+     "foco": null
+    },
+    {
+     "t": 18.75,
+     "texto": "Mantegna foi um dos primeiros a usar a perspectiva com rigor matemático.",
+     "foco": null
+    }
+   ],
+   "nomes": "Saint Sébastien",
+   "duracao": 24.3,
+   "imagem": {
+    "l": 688,
+    "a": 1280,
+    "arquivo": "obras/mantegna-sao-sebastiao-bf7fecabbe.jpg",
+    "bytes": 149295
+   },
+   "audio": {
+    "arquivo": "audio/mantegna-sao-sebastiao-fa676abbf0.mp3",
+    "bytes": 195020
+   },
+   "cor": "#3D3E3F"
+  },
+  {
+   "id": "mona-lisa",
+   "area": "denon",
+   "titulo": "Mona Lisa",
+   "artista": "Leonardo da Vinci",
+   "ano": "1503 a 1519",
+   "tecnica": "Sala 711, Óleo sobre madeira de álamo",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Você está diante da Mona Lisa, o quadro mais famoso do mundo, pintado por Leonardo da Vinci.",
+     "foco": null
+    },
+    {
+     "t": 6.53,
+     "texto": "Ela é menor do que muita gente imagina: setenta e sete centímetros de altura, em madeira de álamo.",
+     "foco": null
+    },
+    {
+     "t": 13.48,
+     "texto": "Leonardo começou a pintar em mil quinhentos e três, em Florença, e levou o quadro com ele até morrer, na França.",
+     "foco": null
+    },
+    {
+     "t": 21.42,
+     "texto": "O sorriso muda conforme o ângulo: olhando nos olhos, ela parece séria; olhando a boca, ela sorri.",
+     "foco": null
+    },
+    {
+     "t": 28.3,
+     "texto": "Em mil novecentos e onze, um funcionário roubou o quadro, e foi esse roubo que a transformou em celebridade mundial.",
+     "foco": null
+    },
+    {
+     "t": 36.53,
+     "texto": "Hoje ela fica atrás de vidro à prova de bala, recebendo milhões de visitantes por ano.",
+     "foco": null
+    }
+   ],
+   "nomes": "Portrait de Lisa Gherardini, épouse de Francesco del Giocond",
+   "duracao": 42.6,
+   "imagem": {
+    "l": 858,
+    "a": 1280,
+    "arquivo": "obras/mona-lisa-985fdca5cd.jpg",
+    "bytes": 334083
+   },
+   "audio": {
+    "arquivo": "audio/mona-lisa-5326fcdbb7.mp3",
+    "bytes": 341306
+   },
+   "cor": "#594934"
+  },
+  {
+   "id": "bodas-de-cana",
+   "area": "denon",
+   "titulo": "As bodas de Caná",
+   "artista": "Paolo Veronese",
+   "ano": "1563",
+   "tecnica": "Sala 711, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Vire de costas para a Mona Lisa: esta é As bodas de Caná, a maior pintura do Louvre.",
+     "foco": null
+    },
+    {
+     "t": 6.46,
+     "texto": "Paolo Veronese pintou esta festa gigante em mil quinhentos e sessenta e três, para o refeitório de um mosteiro em Veneza.",
+     "foco": null
+    },
+    {
+     "t": 15.77,
+     "texto": "São mais de cento e trinta personagens num banquete, e no meio da mesa está Jesus, transformando água em vinho.",
+     "foco": null
+    },
+    {
+     "t": 24.31,
+     "texto": "Repare nos músicos na frente: o de branco, tocando viola, é o próprio Veronese, com outros pintores ao redor.",
+     "foco": null
+    },
+    {
+     "t": 32.7,
+     "texto": "O quadro foi levado para Paris pelas tropas de Napoleão, e nunca mais voltou para Veneza.",
+     "foco": null
+    }
+   ],
+   "nomes": "Les Noces de Cana",
+   "duracao": 39.5,
+   "imagem": {
+    "l": 1280,
+    "a": 857,
+    "arquivo": "obras/bodas-de-cana-9e09ec94a5.jpg",
+    "bytes": 345734
+   },
+   "audio": {
+    "arquivo": "audio/bodas-de-cana-c14dc599df.mp3",
+    "bytes": 316647
+   },
+   "cor": "#757460"
+  },
+  {
+   "id": "sala-mona-lisa",
+   "area": "denon",
+   "titulo": "A sala da Mona Lisa",
+   "artista": "Palácio do Louvre",
+   "ano": "hoje",
+   "tecnica": "Sala 711, Pintura",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A Mona Lisa fica numa sala própria, atrás de vidro à prova de bala e de uma multidão permanente.",
+     "foco": null
+    },
+    {
+     "t": 7.38,
+     "texto": "Ela já sofreu ataques com ácido, pedra e bolo, por isso a proteção máxima.",
+     "foco": null
+    },
+    {
+     "t": 13.07,
+     "texto": "O truque é chegar no fim da tarde ou na noite de quarta e sexta, quando o museu fica aberto até mais tarde.",
+     "foco": null
+    },
+    {
+     "t": 21.3,
+     "texto": "De costas para ela está a maior pintura do museu, As bodas de Caná, quase sem ninguém olhando.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.5,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/sala-mona-lisa-aafcc240b7.jpg",
+    "bytes": 181104
+   },
+   "audio": {
+    "arquivo": "audio/sala-mona-lisa-9d8dbd338a.mp3",
+    "bytes": 228457
+   },
+   "cor": "#867C70"
+  },
+  {
+   "id": "tiziano-homem-luva",
+   "area": "denon",
+   "titulo": "O homem com a luva",
+   "artista": "Ticiano",
+   "ano": "1523",
+   "tecnica": "Sala 711, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Ticiano, o maior pintor de Veneza, retratou este jovem nobre com uma luva na mão.",
+     "foco": null
+    },
+    {
+     "t": 6.39,
+     "texto": "O olhar é direto e confiante, e a pintura é solta, quase moderna, feita de manchas de cor.",
+     "foco": null
+    },
+    {
+     "t": 13.5,
+     "texto": "Ticiano pintou reis e imperadores da Europa inteira, e ficou rico como poucos artistas.",
+     "foco": null
+    },
+    {
+     "t": 20.36,
+     "texto": "Ele trabalhou até os oitenta e poucos anos, e morreu na peste de Veneza.",
+     "foco": null
+    }
+   ],
+   "nomes": "Portrait d'homme, dit L'Homme au gant",
+   "duracao": 26.0,
+   "audio": {
+    "arquivo": "audio/tiziano-homem-luva-2f0236d846.mp3",
+    "bytes": 208604
+   }
+  },
+  {
+   "id": "veronese-bodas-detalhe",
+   "area": "denon",
+   "titulo": "Os detalhes das Bodas de Caná",
+   "artista": "Paolo Veronese",
+   "ano": "1563",
+   "tecnica": "Sala 711, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Nas Bodas de Caná, cada canto tem uma história: músicos, servos, cachorros e um relógio de areia.",
+     "foco": null
+    },
+    {
+     "t": 7.65,
+     "texto": "Veronese pintou a si mesmo tocando viola, cercado por outros pintores famosos de Veneza.",
+     "foco": null
+    },
+    {
+     "t": 14.59,
+     "texto": "O banquete mistura a Bíblia com a Veneza rica do século dezesseis, roupas de seda e arquitetura clássica.",
+     "foco": null
+    },
+    {
+     "t": 22.87,
+     "texto": "O quadro tem quase setenta metros quadrados: é uma parede inteira de festa.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.8,
+   "audio": {
+    "arquivo": "audio/veronese-bodas-detalhe-7338164438.mp3",
+    "bytes": 230547
+   }
+  },
+  {
+   "id": "caravaggio-morte-virgem",
+   "area": "denon",
+   "titulo": "A morte da Virgem",
+   "artista": "Caravaggio",
+   "ano": "1606",
+   "tecnica": "Sala 712, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Caravaggio pintou a morte da Virgem Maria como uma cena real, sem nenhum glamour.",
+     "foco": null
+    },
+    {
+     "t": 6.19,
+     "texto": "O corpo está inchado, os pés descalços aparecem, e os apóstolos choram ao redor, gente comum.",
+     "foco": null
+    },
+    {
+     "t": 13.29,
+     "texto": "A igreja que encomendou recusou o quadro, achando desrespeitoso demais.",
+     "foco": null
+    },
+    {
+     "t": 18.71,
+     "texto": "Caravaggio usava modelos da rua e luz de teatro: um feixe forte saindo da escuridão.",
+     "foco": null
+    }
+   ],
+   "nomes": "La Mort de la Vierge",
+   "duracao": 25.1,
+   "audio": {
+    "arquivo": "audio/caravaggio-morte-virgem-538830a389.mp3",
+    "bytes": 201290
+   }
+  },
+  {
+   "id": "caravaggio-cartomante",
+   "area": "denon",
+   "titulo": "A cartomante",
+   "artista": "Caravaggio",
+   "ano": "1595",
+   "tecnica": "Sala 712, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Nesta cena de Caravaggio, uma cigana lê a mão de um jovem rico e distraído.",
+     "foco": null
+    },
+    {
+     "t": 5.45,
+     "texto": "Enquanto ele sorri, ela desliza o anel do dedo dele, roubando na cara dura.",
+     "foco": null
+    },
+    {
+     "t": 10.9,
+     "texto": "É uma pintura sobre engano: quem acha que está vendo o futuro, está sendo roubado no presente.",
+     "foco": null
+    },
+    {
+     "t": 17.72,
+     "texto": "Caravaggio pintava gente de verdade, com sujeira nas unhas e tudo.",
+     "foco": null
+    }
+   ],
+   "nomes": "La diseuse de bonne aventure",
+   "duracao": 22.5,
+   "imagem": {
+    "l": 1280,
+    "a": 966,
+    "arquivo": "obras/caravaggio-cartomante-3e18a9d5ba.jpg",
+    "bytes": 233578
+   },
+   "audio": {
+    "arquivo": "audio/caravaggio-cartomante-3de61772ec.mp3",
+    "bytes": 180392
+   },
+   "cor": "#554035"
+  },
+  {
+   "id": "turner-paisagem",
+   "area": "denon",
+   "titulo": "Paisagens de Turner",
+   "artista": "J. M. W. Turner",
+   "ano": "1820",
+   "tecnica": "Sala 713, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Turner, o maior paisagista inglês, pintava tempestades, neblina e luz como ninguém.",
+     "foco": null
+    },
+    {
+     "t": 6.6,
+     "texto": "Ele amarrava-se ao mastro de navios para sentir a tempestade de verdade antes de pintar.",
+     "foco": null
+    },
+    {
+     "t": 13.6,
+     "texto": "As obras dele antecipam o impressionismo e até a arte abstrata, de tanta luz dissolvendo as formas.",
+     "foco": null
+    },
+    {
+     "t": 21.47,
+     "texto": "No Louvre, as paisagens dele mostram o romantismo inglês em estado puro.",
+     "foco": null
+    }
+   ],
+   "nomes": "Paysage avec une rivière et une baie dans le lointain ou Con",
+   "duracao": 27.2,
+   "audio": {
+    "arquivo": "audio/turner-paisagem-b63845b921.mp3",
+    "bytes": 217799
+   }
+  },
+  {
+   "id": "constable-paisagem",
+   "area": "denon",
+   "titulo": "Paisagens de Constable",
+   "artista": "John Constable",
+   "ano": "1824",
+   "tecnica": "Sala 713, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Constable pintava o campo inglês com nuvens, rios e carroças de feno, sem idealizar nada.",
+     "foco": null
+    },
+    {
+     "t": 6.82,
+     "texto": "Ele estudava o céu como um cientista, anotando hora, vento e tipo de nuvem em cada estudo.",
+     "foco": null
+    },
+    {
+     "t": 13.72,
+     "texto": "Os franceses ficaram fascinados e aprenderam com ele a pintar a natureza ao ar livre.",
+     "foco": null
+    },
+    {
+     "t": 20.24,
+     "texto": "Delacroix, depois de ver um Constable, repintou parte de um quadro famoso.",
+     "foco": null
+    }
+   ],
+   "nomes": "La baie de Weymouth à l'approche de l'orage",
+   "duracao": 25.9,
+   "audio": {
+    "arquivo": "audio/constable-paisagem-579fa57021.mp3",
+    "bytes": 207559
+   }
+  },
+  {
+   "id": "el-greco-cristo",
+   "area": "denon",
+   "titulo": "Cristo na cruz",
+   "artista": "El Greco",
+   "ano": "1590",
+   "tecnica": "Sala 718, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "El Greco, o grego que fez carreira na Espanha, pintava corpos alongados e céus em chamas.",
+     "foco": null
+    },
+    {
+     "t": 7.28,
+     "texto": "Na época, acharam o estilo dele estranho demais; séculos depois, os modernos o redescobriram.",
+     "foco": null
+    },
+    {
+     "t": 14.89,
+     "texto": "As cores são frias e elétricas: azuis, cinzas e amarelos que parecem luz de outro mundo.",
+     "foco": null
+    },
+    {
+     "t": 22.09,
+     "texto": "Ele assinava os quadros em grego, orgulhoso da origem, mesmo morando em Toledo.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le Christ en croix adoré par deux donateurs",
+   "duracao": 28.6,
+   "audio": {
+    "arquivo": "audio/el-greco-cristo-63da128314.mp3",
+    "bytes": 228666
+   }
+  },
+  {
+   "id": "murillo-mendigo",
+   "area": "denon",
+   "titulo": "O jovem mendigo",
+   "artista": "Bartolomé Murillo",
+   "ano": "1650",
+   "tecnica": "Sala 718, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Murillo pintou um menino pobre de Sevilha catando piolhos, com uma ternura rara.",
+     "foco": null
+    },
+    {
+     "t": 6.74,
+     "texto": "Na Espanha do século dezessete, a pobreza era imensa, e Murillo pintava as crianças da rua com dignidade.",
+     "foco": null
+    },
+    {
+     "t": 15.58,
+     "texto": "A luz suave e os tons quentes são a marca dele, o pintor mais popular da Espanha barroca.",
+     "foco": null
+    },
+    {
+     "t": 23.07,
+     "texto": "O quadro emociona até hoje porque não tem pena nem teatro: só verdade.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le Jeune mendiant",
+   "duracao": 29.0,
+   "audio": {
+    "arquivo": "audio/murillo-mendigo-ee05d75cb6.mp3",
+    "bytes": 232010
+   }
+  },
+  {
+   "id": "ribera-pe-torto",
+   "area": "denon",
+   "titulo": "O menino do pé torto",
+   "artista": "Jusepe de Ribera",
+   "ano": "1642",
+   "tecnica": "Sala 718, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Ribera pintou um menino mendigo com o pé deformado, sorrindo para o espectador.",
+     "foco": null
+    },
+    {
+     "t": 6.33,
+     "texto": "Ele segura um papel pedindo esmola, e o sorriso dele desarma qualquer um.",
+     "foco": null
+    },
+    {
+     "t": 12.18,
+     "texto": "Ribera trabalhava em Nápoles, sob influência de Caravaggio: luz forte, fundo escuro, verdade crua.",
+     "foco": null
+    },
+    {
+     "t": 20.03,
+     "texto": "É um dos retratos mais humanos do século dezessete.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le Pied-Bot",
+   "duracao": 24.1,
+   "imagem": {
+    "l": 717,
+    "a": 1280,
+    "arquivo": "obras/ribera-pe-torto-671b5cd9fe.jpg",
+    "bytes": 140746
+   },
+   "audio": {
+    "arquivo": "audio/ribera-pe-torto-485a16c215.mp3",
+    "bytes": 193140
+   },
+   "cor": "#9F8274"
+  },
+  {
+   "id": "rubens-maria-medici",
+   "area": "richelieu",
+   "titulo": "O ciclo de Maria de Médici",
+   "artista": "Peter Paul Rubens",
+   "ano": "1625",
+   "tecnica": "Sala 801, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta sala gigante guarda vinte e quatro quadros enormes de Rubens sobre a rainha Maria de Médici.",
+     "foco": null
+    },
+    {
+     "t": 7.65,
+     "texto": "Ela encomendou a série para contar a própria vida como uma história de deuses e heróis.",
+     "foco": null
+    },
+    {
+     "t": 14.51,
+     "texto": "Rubens pintava corpos carnudos, cores quentes e movimento em tudo: é o barroco em festa.",
+     "foco": null
+    },
+    {
+     "t": 21.45,
+     "texto": "A rainha acabou exilada pelo próprio filho, mas os quadros ficaram como propaganda eterna.",
+     "foco": null
+    }
+   ],
+   "nomes": "Les Épousailles de la reine",
+   "duracao": 28.6,
+   "audio": {
+    "arquivo": "audio/rubens-maria-medici-565e81bf82.mp3",
+    "bytes": 228666
+   }
+  },
+  {
+   "id": "holbein-erasmo",
+   "area": "richelieu",
+   "titulo": "Erasmo de Roterdã",
+   "artista": "Hans Holbein",
+   "ano": "1523",
+   "tecnica": "Sala 809, Óleo sobre madeira",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Holbein pintou Erasmo, o maior intelectual da Europa renascentista, escrevendo em seu estudo.",
+     "foco": null
+    },
+    {
+     "t": 7.03,
+     "texto": "Cada detalhe importa: o anel, o livro, a pena, o rosto concentrado de quem pensa.",
+     "foco": null
+    },
+    {
+     "t": 13.15,
+     "texto": "Erasmo defendia a razão e a tolerância numa época de guerras religiosas.",
+     "foco": null
+    },
+    {
+     "t": 18.59,
+     "texto": "Holbein virou o retratista da corte inglesa e pintou o famoso rei Henrique oitavo.",
+     "foco": null
+    }
+   ],
+   "nomes": "Portrait d'Érasme (1467-1536) écrivant",
+   "duracao": 24.8,
+   "audio": {
+    "arquivo": "audio/holbein-erasmo-fb4f5f1b8a.mp3",
+    "bytes": 198573
+   }
+  },
+  {
+   "id": "poussin-arcadia",
+   "area": "richelieu",
+   "titulo": "Os pastores da Arcádia",
+   "artista": "Nicolas Poussin",
+   "ano": "1640",
+   "tecnica": "Sala 825, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Pastores encontram um túmulo na Arcádia, o paraíso dos poetas, com a inscrição: até aqui, eu, a morte, estou presente.",
+     "foco": null
+    },
+    {
+     "t": 9.68,
+     "texto": "Poussin pintava com ordem e calma clássica, cada gesto pensado como uma escultura.",
+     "foco": null
+    },
+    {
+     "t": 16.4,
+     "texto": "O quadro virou um enigma famoso, com teorias de tesouro escondido e sociedades secretas.",
+     "foco": null
+    },
+    {
+     "t": 23.61,
+     "texto": "A mensagem é simples e profunda: nem no paraíso a gente escapa da morte.",
+     "foco": null
+    }
+   ],
+   "nomes": "Les Bergers d'Arcadie",
+   "duracao": 29.5,
+   "imagem": {
+    "l": 1280,
+    "a": 913,
+    "arquivo": "obras/poussin-arcadia-eaa6980277.jpg",
+    "bytes": 356518
+   },
+   "audio": {
+    "arquivo": "audio/poussin-arcadia-35af7a10e3.mp3",
+    "bytes": 236398
+   },
+   "cor": "#5B503A"
+  },
+  {
+   "id": "a-rendeira",
+   "area": "richelieu",
+   "titulo": "A rendeira",
+   "artista": "Johannes Vermeer",
+   "ano": "cerca de 1669",
+   "tecnica": "Sala 837, Óleo sobre tela colada em madeira",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Esta é A rendeira, do pintor holandês Johannes Vermeer, um dos quadros mais delicados do Louvre.",
+     "foco": null
+    },
+    {
+     "t": 7.12,
+     "texto": "É uma tela bem pequena, de menos de vinte e cinco centímetros, pintada por volta de mil seiscentos e sessenta e nove.",
+     "foco": null
+    },
+    {
+     "t": 15.79,
+     "texto": "Uma moça se concentra em fazer renda com bilros, sem perceber que está sendo observada.",
+     "foco": null
+    },
+    {
+     "t": 22.24,
+     "texto": "Repare na luz que entra pela esquerda e nas cores: o amarelo do vestido, o azul da almofada, o vermelho dos fios.",
+     "foco": null
+    },
+    {
+     "t": 30.61,
+     "texto": "Vermeer pintou pouquíssimos quadros na vida, uns trinta e cinco, e cada um virou tesouro de museu.",
+     "foco": null
+    }
+   ],
+   "nomes": "La Dentellière",
+   "duracao": 37.9,
+   "imagem": {
+    "l": 1139,
+    "a": 1280,
+    "arquivo": "obras/a-rendeira-608863e373.jpg",
+    "bytes": 484259
+   },
+   "audio": {
+    "arquivo": "audio/a-rendeira-8fe5f73ea1.mp3",
+    "bytes": 303272
+   },
+   "cor": "#70754E"
+  },
+  {
+   "id": "vermeer-astronomo",
+   "area": "richelieu",
+   "titulo": "O astrônomo",
+   "artista": "Johannes Vermeer",
+   "ano": "1668",
+   "tecnica": "Sala 837, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "O astrônomo, de Vermeer, é o par da rendeira que você já viu neste passeio.",
+     "foco": null
+    },
+    {
+     "t": 6.04,
+     "texto": "Um sábio estuda um globo celeste, com a luz da janela banhando o quarto em silêncio.",
+     "foco": null
+    },
+    {
+     "t": 12.8,
+     "texto": "Vermeer pintava a luz como ninguém: cada objeto brilha no lugar certo.",
+     "foco": null
+    },
+    {
+     "t": 18.44,
+     "texto": "Na Holanda do século dezessete, ciência e pintura andavam juntas, e Vermeer era amigo de cientistas.",
+     "foco": null
+    }
+   ],
+   "nomes": "L'Astronome",
+   "duracao": 26.5,
+   "audio": {
+    "arquivo": "audio/vermeer-astronomo-134e2956df.mp3",
+    "bytes": 212157
+   }
+  },
+  {
+   "id": "rembrandt-betsabe",
+   "area": "richelieu",
+   "titulo": "Betsabé no banho",
+   "artista": "Rembrandt",
+   "ano": "1654",
+   "tecnica": "Sala 844, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Rembrandt pintou Betsabé, a mulher do rei Davi, recebendo a carta que mudaria a vida dela.",
+     "foco": null
+    },
+    {
+     "t": 6.85,
+     "texto": "O rosto dela mistura tristeza e resignação, sem nenhum teatro: é psicologia pura em pintura.",
+     "foco": null
+    },
+    {
+     "t": 13.85,
+     "texto": "A modelo foi provavelmente a companheira de Rembrandt, Hendrickje, pintada com ternura.",
+     "foco": null
+    },
+    {
+     "t": 20.47,
+     "texto": "A luz dourada sobre a pele, contra o fundo escuro, é a marca registrada dele.",
+     "foco": null
+    }
+   ],
+   "nomes": "Bethsabée au bain tenant la lettre du roi David",
+   "duracao": 26.3,
+   "audio": {
+    "arquivo": "audio/rembrandt-betsabe-9e9b9493ab.mp3",
+    "bytes": 210903
+   }
+  },
+  {
+   "id": "rembrandt-autorretrato",
+   "area": "richelieu",
+   "titulo": "Autorretrato no cavalete",
+   "artista": "Rembrandt",
+   "ano": "1660",
+   "tecnica": "Sala 844, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Rembrandt pintou a si mesmo a vida inteira, mais de quarenta autorretratos.",
+     "foco": null
+    },
+    {
+     "t": 5.98,
+     "texto": "Neste, já velho e falido, ele se olha no espelho com honestidade brutal, sem vaidade.",
+     "foco": null
+    },
+    {
+     "t": 12.76,
+     "texto": "A tinta é grossa, quase esculpida, e o rosto emerge da sombra como uma escultura.",
+     "foco": null
+    },
+    {
+     "t": 19.21,
+     "texto": "É um dos retratos mais humanos da história da pintura: um homem se encarando sem medo.",
+     "foco": null
+    }
+   ],
+   "nomes": "Autoportrait au chevalet et à l'appuie-main de peintre",
+   "duracao": 26.1,
+   "audio": {
+    "arquivo": "audio/rembrandt-autorretrato-3371f95282.mp3",
+    "bytes": 208813
+   }
+  },
+  {
+   "id": "la-tour-madalena",
+   "area": "sully",
+   "titulo": "Madalena arrependida",
+   "artista": "Georges de La Tour",
+   "ano": "1640",
+   "tecnica": "Sala 912, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "La Tour pintava cenas noturnas iluminadas só por uma vela, com um silêncio impressionante.",
+     "foco": null
+    },
+    {
+     "t": 6.88,
+     "texto": "Maria Madalena medita diante de uma caveira, símbolo de que a beleza e a vida passam.",
+     "foco": null
+    },
+    {
+     "t": 13.37,
+     "texto": "A luz da vela atravessa os dedos dela, pintada com um realismo de fotografia.",
+     "foco": null
+    },
+    {
+     "t": 19.25,
+     "texto": "La Tour foi esquecido por séculos e redescoberto no século vinte como um gênio.",
+     "foco": null
+    }
+   ],
+   "nomes": "La Madeleine à la veilleuse dite La Madeleine Terff",
+   "duracao": 25.3,
+   "imagem": {
+    "l": 914,
+    "a": 1280,
+    "arquivo": "obras/la-tour-madalena-63f45dd21f.jpg",
+    "bytes": 133975
+   },
+   "audio": {
+    "arquivo": "audio/la-tour-madalena-97d260c485.mp3",
+    "bytes": 202544
+   },
+   "cor": "#383546"
+  },
+  {
+   "id": "watteau-embarque",
+   "area": "sully",
+   "titulo": "O embarque para Citera",
+   "artista": "Antoine Watteau",
+   "ano": "1717",
+   "tecnica": "Sala 917, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Watteau inventou um tipo de pintura: festas galantes de nobres em jardins de sonho.",
+     "foco": null
+    },
+    {
+     "t": 6.42,
+     "texto": "Casais apaixonados embarcam para Citera, a ilha da deusa do amor, numa luz dourada de fim de tarde.",
+     "foco": null
+    },
+    {
+     "t": 14.08,
+     "texto": "Ninguém sabe se eles estão chegando ou partindo da ilha do amor, e esse é o charme do quadro.",
+     "foco": null
+    },
+    {
+     "t": 21.27,
+     "texto": "É a França elegante e melancólica do século dezoito, antes da Revolução varrer tudo.",
+     "foco": null
+    }
+   ],
+   "nomes": "Pèlerinage à l'île de Cythère",
+   "duracao": 27.8,
+   "audio": {
+    "arquivo": "audio/watteau-embarque-077e6268fd.mp3",
+    "bytes": 222397
+   }
+  },
+  {
+   "id": "chardin-natureza-morta",
+   "area": "sully",
+   "titulo": "Natureza-morta com cachimbo",
+   "artista": "Jean-Baptiste Chardin",
+   "ano": "1737",
+   "tecnica": "Sala 920, Óleo sobre madeira",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Chardin pintava coisas simples: um cachimbo, um copo, frutas sobre uma mesa.",
+     "foco": null
+    },
+    {
+     "t": 5.97,
+     "texto": "Ele transformava objetos comuns em poesia, com cores quentes e luz de cozinha.",
+     "foco": null
+    },
+    {
+     "t": 12.09,
+     "texto": "Os filósofos do Iluminismo adoravam Chardin, porque ele pintava a vida real, sem deuses nem reis.",
+     "foco": null
+    },
+    {
+     "t": 19.71,
+     "texto": "Cézanne, pai da arte moderna, estudou as naturezas-mortas dele a vida inteira.",
+     "foco": null
+    }
+   ],
+   "nomes": "Pipes et vase à boire, dit aussi La Tabagie",
+   "duracao": 25.8,
+   "audio": {
+    "arquivo": "audio/chardin-natureza-morta-29de47e902.mp3",
+    "bytes": 206932
+   }
+  },
+  {
+   "id": "fragonard-ferrolho",
+   "area": "sully",
+   "titulo": "O ferrolho",
+   "artista": "Jean-Honoré Fragonard",
+   "ano": "1777",
+   "tecnica": "Sala 929, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "O ferrolho, de Fragonard, é uma cena de sedução pintada com energia de cinema.",
+     "foco": null
+    },
+    {
+     "t": 6.11,
+     "texto": "Um jovem tenta trancar a porta do quarto enquanto a moça resiste, ou finge resistir.",
+     "foco": null
+    },
+    {
+     "t": 12.7,
+     "texto": "As cores são quentes, as roupas voam, e a cama desfeita conta o resto da história.",
+     "foco": null
+    },
+    {
+     "t": 19.12,
+     "texto": "Fragonard era o pintor do prazer da corte francesa, pouco antes da Revolução acabar com a festa.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le Verrou",
+   "duracao": 26.6,
+   "audio": {
+    "arquivo": "audio/fragonard-ferrolho-2bdc96ccc3.mp3",
+    "bytes": 213411
+   }
+  },
+  {
+   "id": "ingres-banho-turco",
+   "area": "sully",
+   "titulo": "O banho turco",
+   "artista": "Jean-Auguste Ingres",
+   "ano": "1863",
+   "tecnica": "Sala 940, Óleo sobre tela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Ingres pintou O banho turco aos oitenta e dois anos, uma sala cheia de mulheres nuas se banhando.",
+     "foco": null
+    },
+    {
+     "t": 7.15,
+     "texto": "O quadro é redondo, como se você estivesse espiando por um buraco na parede do harém.",
+     "foco": null
+    },
+    {
+     "t": 13.42,
+     "texto": "Ele nunca esteve num banho turco: imaginou tudo a partir de desenhos e modelos de Paris.",
+     "foco": null
+    },
+    {
+     "t": 19.91,
+     "texto": "É a despedida de um mestre do desenho, pintando o corpo feminino como paisagem.",
+     "foco": null
+    }
+   ],
+   "nomes": "Le bain turc",
+   "duracao": 25.7,
+   "imagem": {
+    "l": 1280,
+    "a": 1274,
+    "arquivo": "obras/ingres-banho-turco-637c72489e.jpg",
+    "bytes": 267852
+   },
+   "audio": {
+    "arquivo": "audio/ingres-banho-turco-f579f89006.mp3",
+    "bytes": 206096
+   },
+   "cor": "#9A8F73"
+  }
+ ],
+ "areas": [
+  {
+   "id": "denon",
+   "nome": "Ala Denon",
+   "resumo": "Mona Lisa, Vitória de Samotrácia e Delacroix"
+  },
+  {
+   "id": "sully",
+   "nome": "Ala Sully",
+   "resumo": "Vênus de Milo, Egito e pintura francesa"
+  },
+  {
+   "id": "richelieu",
+   "nome": "Ala Richelieu",
+   "resumo": "Hamurabi, Vermeer, Rembrandt e Rubens"
   }
  ],
  "desenho": "M120 50l40-26 40 26M118 50h84v62h-84zM130 112V66M146 112V66M174 112V66M190 112V66M150 50l10-12 10 12M20 70h98M202 70h98M20 70v42M300 70v42M20 62l12-10h86M300 62l-12-10h-86M34 112V84M54 112V84M74 112V84M94 112V84M226 112V84M246 112V84M266 112V84M286 112V84M8 112h304M152 112v-18c0-8 16-8 16 0v18",
