@@ -1,7 +1,7 @@
 {
- "versao": 4,
+ "versao": 5,
  "id": "louvre",
- "creditos": "Guia independente, sem vínculo com o museu. Fotos: Mbzt (CC BY 3.0), Rama (CC BY-SA 3.0 fr), Wolfgang Moroder (CC BY-SA 3.0), via Wikimedia Commons.",
+ "creditos": "Guia independente, sem vínculo com o museu. Fotos: DiscoA340 (CC BY-SA 4.0), Françoise Foliot (CC BY-SA 4.0), Jean-Pol GRANDMONT (CC BY 4.0), John Martinez Pavliga from San Pablo, USA (CC BY 2.0), Jörg Bittner Unna (CC BY-SA 3.0), Kabusa16 (CC BY-SA 4.0), Mbzt (CC BY 3.0), Rama (CC BY-SA 3.0 fr), Ryan Baumann (CC BY 2.0), Wolfgang Moroder (CC BY-SA 3.0), via Wikimedia Commons.",
  "museu": "Museu do Louvre",
  "cidade": "Paris",
  "obras": [
@@ -87,10 +87,17 @@
     }
    ],
    "duracao": 28.7,
+   "imagem": {
+    "l": 1280,
+    "a": 855,
+    "arquivo": "obras/piramide-de-vidro-933b4d860d.jpg",
+    "bytes": 152811
+   },
    "audio": {
     "arquivo": "audio/piramide-de-vidro-cbaea2ba76.mp3",
     "bytes": 229920
-   }
+   },
+   "cor": "#746D7C"
   },
   {
    "id": "cour-napoleon",
@@ -122,10 +129,17 @@
     }
    ],
    "duracao": 28.7,
+   "imagem": {
+    "l": 1280,
+    "a": 853,
+    "arquivo": "obras/cour-napoleon-2243e77ae1.jpg",
+    "bytes": 271161
+   },
    "audio": {
     "arquivo": "audio/cour-napoleon-cbaea2ba76.mp3",
     "bytes": 229920
-   }
+   },
+   "cor": "#7F8792"
   },
   {
    "id": "ala-sully",
@@ -157,10 +171,17 @@
     }
    ],
    "duracao": 27.0,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/ala-sully-3be5fd75c3.jpg",
+    "bytes": 214983
+   },
    "audio": {
     "arquivo": "audio/ala-sully-d6126676c2.mp3",
     "bytes": 215918
-   }
+   },
+   "cor": "#819FBD"
   },
   {
    "id": "fortaleza-medieval",
@@ -234,10 +255,17 @@
     }
    ],
    "duracao": 29.7,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/escriba-egipcio-cores-23767d5db7.jpg",
+    "bytes": 235379
+   },
    "audio": {
     "arquivo": "audio/escriba-egipcio-cores-5dfd1a8ff8.mp3",
     "bytes": 238070
-   }
+   },
+   "cor": "#8C806A"
   },
   {
    "id": "mumia-egipcia",
@@ -269,10 +297,17 @@
     }
    ],
    "duracao": 30.0,
+   "imagem": {
+    "l": 1280,
+    "a": 790,
+    "arquivo": "obras/mumia-egipcia-8c596466c9.jpg",
+    "bytes": 211840
+   },
    "audio": {
     "arquivo": "audio/mumia-egipcia-f6b2933b1b.mp3",
     "bytes": 240160
-   }
+   },
+   "cor": "#665949"
   },
   {
    "id": "joias-egipcias",
@@ -304,10 +339,17 @@
     }
    ],
    "duracao": 25.2,
+   "imagem": {
+    "l": 783,
+    "a": 1280,
+    "arquivo": "obras/joias-egipcias-8af24e17e5.jpg",
+    "bytes": 315782
+   },
    "audio": {
     "arquivo": "audio/joias-egipcias-a3da86ccba.mp3",
     "bytes": 201499
-   }
+   },
+   "cor": "#716445"
   },
   {
    "id": "deusa-isis",
@@ -465,10 +507,17 @@
     }
    ],
    "duracao": 25.3,
+   "imagem": {
+    "l": 1280,
+    "a": 807,
+    "arquivo": "obras/ala-richelieu-9056083131.jpg",
+    "bytes": 302999
+   },
    "audio": {
     "arquivo": "audio/ala-richelieu-296be83292.mp3",
     "bytes": 202544
-   }
+   },
+   "cor": "#849099"
   },
   {
    "id": "historia-do-museu",
@@ -638,10 +687,17 @@
    ],
    "nomes": "Frise des archers",
    "duracao": 28.9,
+   "imagem": {
+    "l": 1038,
+    "a": 1280,
+    "arquivo": "obras/friso-arqueiros-eb41ae1e4b.jpg",
+    "bytes": 550153
+   },
    "audio": {
     "arquivo": "audio/friso-arqueiros-6392ba2ffb.mp3",
     "bytes": 231592
-   }
+   },
+   "cor": "#8C8984"
   },
   {
    "id": "leoes-de-dario",
@@ -715,10 +771,17 @@
     }
    ],
    "duracao": 27.3,
+   "imagem": {
+    "l": 1280,
+    "a": 1280,
+    "arquivo": "obras/deusa-sekhmet-090713c063.jpg",
+    "bytes": 115691
+   },
    "audio": {
     "arquivo": "audio/deusa-sekhmet-86ffa93242.mp3",
     "bytes": 218844
-   }
+   },
+   "cor": "#2B2A29"
   },
   {
    "id": "esfinge-de-tanis",
@@ -852,10 +915,17 @@
    ],
    "nomes": "Diane de Versailles",
    "duracao": 26.0,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/artemisa-versalhes-ae9fdd425e.jpg",
+    "bytes": 324084
+   },
    "audio": {
     "arquivo": "audio/artemisa-versalhes-1f81636fbf.mp3",
     "bytes": 208604
-   }
+   },
+   "cor": "#857B6E"
   },
   {
    "id": "gladiador-borghese",
@@ -888,10 +958,17 @@
    ],
    "nomes": "Gladiateur Borghèse",
    "duracao": 27.8,
+   "imagem": {
+    "l": 929,
+    "a": 1280,
+    "arquivo": "obras/gladiador-borghese-4225dfe9f9.jpg",
+    "bytes": 90154
+   },
    "audio": {
     "arquivo": "audio/gladiador-borghese-560d247438.mp3",
     "bytes": 222397
-   }
+   },
+   "cor": "#27221C"
   },
   {
    "id": "escravo-moribundo",
@@ -1015,10 +1092,17 @@
    ],
    "nomes": "Esclave rebelle",
    "duracao": 25.8,
+   "imagem": {
+    "l": 853,
+    "a": 1280,
+    "arquivo": "obras/escravo-rebelde-5dc06c9b91.jpg",
+    "bytes": 109914
+   },
    "audio": {
     "arquivo": "audio/escravo-rebelde-0c57592fb1.mp3",
     "bytes": 206305
-   }
+   },
+   "cor": "#4F3B2A"
   },
   {
    "id": "escriba-sentado",
@@ -1099,10 +1183,17 @@
    ],
    "nomes": "Buste d'Akhénaton",
    "duracao": 31.3,
+   "imagem": {
+    "l": 972,
+    "a": 1280,
+    "arquivo": "obras/farao-akhenaton-fdc916e68e.jpg",
+    "bytes": 124753
+   },
    "audio": {
     "arquivo": "audio/farao-akhenaton-e1b6b8bd84.mp3",
     "bytes": 251027
-   }
+   },
+   "cor": "#BD8664"
   },
   {
    "id": "deus-horus",
@@ -1135,10 +1226,17 @@
    ],
    "nomes": "Statue de l'Horus Posno",
    "duracao": 26.3,
+   "imagem": {
+    "l": 1280,
+    "a": 1280,
+    "arquivo": "obras/deus-horus-2fd06fc1bf.jpg",
+    "bytes": 103718
+   },
    "audio": {
     "arquivo": "audio/deus-horus-cac4acebd9.mp3",
     "bytes": 210485
-   }
+   },
+   "cor": "#2A2A2A"
   },
   {
    "id": "balsa-da-medusa",
@@ -1277,10 +1375,17 @@
    ],
    "nomes": "Officier de chasseurs à cheval de la Garde impériale, charge",
    "duracao": 25.3,
+   "imagem": {
+    "l": 859,
+    "a": 1280,
+    "arquivo": "obras/gericault-oficial-d74bac8e10.jpg",
+    "bytes": 232444
+   },
    "audio": {
     "arquivo": "audio/gericault-oficial-14a7944986.mp3",
     "bytes": 202753
-   }
+   },
+   "cor": "#3D382C"
   },
   {
    "id": "delacroix-sardanapalo",
@@ -1356,10 +1461,17 @@
    ],
    "nomes": "Femmes d'Alger dans leur appartement",
    "duracao": 26.6,
+   "imagem": {
+    "l": 1280,
+    "a": 995,
+    "arquivo": "obras/delacroix-mulheres-argel-7b5d493120.jpg",
+    "bytes": 295191
+   },
    "audio": {
     "arquivo": "audio/delacroix-mulheres-argel-00b32df6f2.mp3",
     "bytes": 212784
-   }
+   },
+   "cor": "#494340"
   },
   {
    "id": "coroacao-de-napoleao",
@@ -1445,10 +1557,17 @@
    ],
    "nomes": "Le serment des Horaces, entre les mains de leur père",
    "duracao": 30.5,
+   "imagem": {
+    "l": 1280,
+    "a": 993,
+    "arquivo": "obras/david-horacios-b3b147ecbb.jpg",
+    "bytes": 248699
+   },
    "audio": {
     "arquivo": "audio/david-horacios-5198b3adfe.mp3",
     "bytes": 244131
-   }
+   },
+   "cor": "#4D4235"
   },
   {
    "id": "david-marat",
@@ -1481,10 +1600,17 @@
    ],
    "nomes": "Marat assassiné, le 13 juillet 1793",
    "duracao": 25.2,
+   "imagem": {
+    "l": 964,
+    "a": 1280,
+    "arquivo": "obras/david-marat-bc7bca7b41.jpg",
+    "bytes": 232682
+   },
    "audio": {
     "arquivo": "audio/david-marat-3d6409e3bf.mp3",
     "bytes": 201917
-   }
+   },
+   "cor": "#4F473F"
   },
   {
    "id": "ingres-grande-odalisca",
@@ -1517,10 +1643,17 @@
    ],
    "nomes": "Une odalisque, dite La grande odalisque",
    "duracao": 27.2,
+   "imagem": {
+    "l": 1280,
+    "a": 714,
+    "arquivo": "obras/ingres-grande-odalisca-1aa74bdfbb.jpg",
+    "bytes": 180661
+   },
    "audio": {
     "arquivo": "audio/ingres-grande-odalisca-82f1a75113.mp3",
     "bytes": 217799
-   }
+   },
+   "cor": "#6D6865"
   },
   {
    "id": "vitoria-de-samotracia",
@@ -1647,10 +1780,17 @@
     }
    ],
    "duracao": 28.6,
+   "imagem": {
+    "l": 796,
+    "a": 1280,
+    "arquivo": "obras/galeria-apolo-e7212d4f30.jpg",
+    "bytes": 468507
+   },
    "audio": {
     "arquivo": "audio/galeria-apolo-f57addaf68.mp3",
     "bytes": 229293
-   }
+   },
+   "cor": "#8B755C"
   },
   {
    "id": "fra-angelico-coroacao",
@@ -1683,10 +1823,17 @@
    ],
    "nomes": "Le Couronnement de la Vierge",
    "duracao": 24.7,
+   "imagem": {
+    "l": 1132,
+    "a": 1280,
+    "arquivo": "obras/fra-angelico-coroacao-acbe082bce.jpg",
+    "bytes": 446112
+   },
    "audio": {
     "arquivo": "audio/fra-angelico-coroacao-9a799d726d.mp3",
     "bytes": 197946
-   }
+   },
+   "cor": "#786D5D"
   },
   {
    "id": "grande-galeria",
@@ -1761,10 +1908,17 @@
    ],
    "nomes": "Saint Jean Baptiste",
    "duracao": 26.0,
+   "imagem": {
+    "l": 989,
+    "a": 1280,
+    "arquivo": "obras/sao-joao-leonardo-c9abcd8615.jpg",
+    "bytes": 146061
+   },
    "audio": {
     "arquivo": "audio/sao-joao-leonardo-b1e80634b7.mp3",
     "bytes": 208604
-   }
+   },
+   "cor": "#322A0F"
   },
   {
    "id": "virgem-rochedos",
@@ -1797,10 +1951,17 @@
    ],
    "nomes": "La Vierge, l'Enfant Jésus, saint Jean Baptiste et un ange, d",
    "duracao": 26.8,
+   "imagem": {
+    "l": 807,
+    "a": 1280,
+    "arquivo": "obras/virgem-rochedos-a8ca1a7701.jpg",
+    "bytes": 257805
+   },
    "audio": {
     "arquivo": "audio/virgem-rochedos-fb04366fb3.mp3",
     "bytes": 214665
-   }
+   },
+   "cor": "#514739"
   },
   {
    "id": "santa-ana-leonardo",
@@ -1833,10 +1994,17 @@
    ],
    "nomes": "La Vierge, l'Enfant Jésus et sainte Anne, dit La Sainte Anne",
    "duracao": 26.0,
+   "imagem": {
+    "l": 968,
+    "a": 1280,
+    "arquivo": "obras/santa-ana-leonardo-71bb08879c.jpg",
+    "bytes": 226497
+   },
    "audio": {
     "arquivo": "audio/santa-ana-leonardo-6d58e4f7a1.mp3",
     "bytes": 208186
-   }
+   },
+   "cor": "#5F594C"
   },
   {
    "id": "rafael-bela-jardineira",
@@ -1869,10 +2037,17 @@
    ],
    "nomes": "La Vierge à l'Enfant avec le petit saint Jean Baptiste",
    "duracao": 25.2,
+   "imagem": {
+    "l": 823,
+    "a": 1280,
+    "arquivo": "obras/rafael-bela-jardineira-1518be9d8e.jpg",
+    "bytes": 220308
+   },
    "audio": {
     "arquivo": "audio/rafael-bela-jardineira-963b829e80.mp3",
     "bytes": 201499
-   }
+   },
+   "cor": "#756D63"
   },
   {
    "id": "rafael-sao-miguel",
@@ -1905,10 +2080,17 @@
    ],
    "nomes": "Saint Michel terrassant le démon, dit Le Grand Saint Michel",
    "duracao": 25.3,
+   "imagem": {
+    "l": 757,
+    "a": 1280,
+    "arquivo": "obras/rafael-sao-miguel-51333fe8de.jpg",
+    "bytes": 195418
+   },
    "audio": {
     "arquivo": "audio/rafael-sao-miguel-2a673b75b7.mp3",
     "bytes": 202753
-   }
+   },
+   "cor": "#4A3F2E"
   },
   {
    "id": "mantegna-sao-sebastiao",
@@ -2127,10 +2309,17 @@
    ],
    "nomes": "Portrait d'homme, dit L'Homme au gant",
    "duracao": 26.0,
+   "imagem": {
+    "l": 1141,
+    "a": 1280,
+    "arquivo": "obras/tiziano-homem-luva-49a3b33f05.jpg",
+    "bytes": 337770
+   },
    "audio": {
     "arquivo": "audio/tiziano-homem-luva-2f0236d846.mp3",
     "bytes": 208604
-   }
+   },
+   "cor": "#191318"
   },
   {
    "id": "veronese-bodas-detalhe",
@@ -2162,10 +2351,17 @@
     }
    ],
    "duracao": 28.8,
+   "imagem": {
+    "l": 1280,
+    "a": 857,
+    "arquivo": "obras/veronese-bodas-detalhe-9e09ec94a5.jpg",
+    "bytes": 345734
+   },
    "audio": {
     "arquivo": "audio/veronese-bodas-detalhe-7338164438.mp3",
     "bytes": 230547
-   }
+   },
+   "cor": "#757460"
   },
   {
    "id": "caravaggio-morte-virgem",
@@ -2198,10 +2394,17 @@
    ],
    "nomes": "La Mort de la Vierge",
    "duracao": 25.1,
+   "imagem": {
+    "l": 848,
+    "a": 1280,
+    "arquivo": "obras/caravaggio-morte-virgem-33c493b83f.jpg",
+    "bytes": 183763
+   },
    "audio": {
     "arquivo": "audio/caravaggio-morte-virgem-538830a389.mp3",
     "bytes": 201290
-   }
+   },
+   "cor": "#43261F"
   },
   {
    "id": "caravaggio-cartomante",
@@ -2236,15 +2439,15 @@
    "duracao": 22.5,
    "imagem": {
     "l": 1280,
-    "a": 966,
-    "arquivo": "obras/caravaggio-cartomante-3e18a9d5ba.jpg",
-    "bytes": 233578
+    "a": 967,
+    "arquivo": "obras/caravaggio-cartomante-f8aba492aa.jpg",
+    "bytes": 371711
    },
    "audio": {
     "arquivo": "audio/caravaggio-cartomante-3de61772ec.mp3",
     "bytes": 180392
    },
-   "cor": "#554035"
+   "cor": "#654A31"
   },
   {
    "id": "turner-paisagem",
@@ -2277,10 +2480,17 @@
    ],
    "nomes": "Paysage avec une rivière et une baie dans le lointain ou Con",
    "duracao": 27.2,
+   "imagem": {
+    "l": 1280,
+    "a": 952,
+    "arquivo": "obras/turner-paisagem-607b933eb7.jpg",
+    "bytes": 171852
+   },
    "audio": {
     "arquivo": "audio/turner-paisagem-b63845b921.mp3",
     "bytes": 217799
-   }
+   },
+   "cor": "#B6B4BB"
   },
   {
    "id": "constable-paisagem",
@@ -2313,10 +2523,17 @@
    ],
    "nomes": "La baie de Weymouth à l'approche de l'orage",
    "duracao": 25.9,
+   "imagem": {
+    "l": 1280,
+    "a": 993,
+    "arquivo": "obras/constable-paisagem-a1fead5716.jpg",
+    "bytes": 209196
+   },
    "audio": {
     "arquivo": "audio/constable-paisagem-579fa57021.mp3",
     "bytes": 207559
-   }
+   },
+   "cor": "#988572"
   },
   {
    "id": "el-greco-cristo",
@@ -2349,10 +2566,17 @@
    ],
    "nomes": "Le Christ en croix adoré par deux donateurs",
    "duracao": 28.6,
+   "imagem": {
+    "l": 835,
+    "a": 1280,
+    "arquivo": "obras/el-greco-cristo-e69c3e85a3.jpg",
+    "bytes": 118353
+   },
    "audio": {
     "arquivo": "audio/el-greco-cristo-63da128314.mp3",
     "bytes": 228666
-   }
+   },
+   "cor": "#5C636E"
   },
   {
    "id": "murillo-mendigo",
@@ -2385,10 +2609,17 @@
    ],
    "nomes": "Le Jeune mendiant",
    "duracao": 29.0,
+   "imagem": {
+    "l": 1055,
+    "a": 1280,
+    "arquivo": "obras/murillo-mendigo-ea8c40221f.jpg",
+    "bytes": 256244
+   },
    "audio": {
     "arquivo": "audio/murillo-mendigo-ee05d75cb6.mp3",
     "bytes": 232010
-   }
+   },
+   "cor": "#50442F"
   },
   {
    "id": "ribera-pe-torto",
@@ -2464,10 +2695,17 @@
    ],
    "nomes": "Les Épousailles de la reine",
    "duracao": 28.6,
+   "imagem": {
+    "l": 962,
+    "a": 1280,
+    "arquivo": "obras/rubens-maria-medici-52cec03316.jpg",
+    "bytes": 233566
+   },
    "audio": {
     "arquivo": "audio/rubens-maria-medici-565e81bf82.mp3",
     "bytes": 228666
-   }
+   },
+   "cor": "#56482E"
   },
   {
    "id": "holbein-erasmo",
@@ -2500,10 +2738,17 @@
    ],
    "nomes": "Portrait d'Érasme (1467-1536) écrivant",
    "duracao": 24.8,
+   "imagem": {
+    "l": 967,
+    "a": 1280,
+    "arquivo": "obras/holbein-erasmo-b9b248db91.jpg",
+    "bytes": 189917
+   },
    "audio": {
     "arquivo": "audio/holbein-erasmo-fb4f5f1b8a.mp3",
     "bytes": 198573
-   }
+   },
+   "cor": "#3D2923"
   },
   {
    "id": "poussin-arcadia",
@@ -2627,10 +2872,17 @@
    ],
    "nomes": "L'Astronome",
    "duracao": 26.5,
+   "imagem": {
+    "l": 1127,
+    "a": 1280,
+    "arquivo": "obras/vermeer-astronomo-e30d48cd39.jpg",
+    "bytes": 256043
+   },
    "audio": {
     "arquivo": "audio/vermeer-astronomo-134e2956df.mp3",
     "bytes": 212157
-   }
+   },
+   "cor": "#2B2817"
   },
   {
    "id": "rembrandt-betsabe",
@@ -2663,10 +2915,17 @@
    ],
    "nomes": "Bethsabée au bain tenant la lettre du roi David",
    "duracao": 26.3,
+   "imagem": {
+    "l": 1273,
+    "a": 1280,
+    "arquivo": "obras/rembrandt-betsabe-38d46bfa7c.jpg",
+    "bytes": 255350
+   },
    "audio": {
     "arquivo": "audio/rembrandt-betsabe-9e9b9493ab.mp3",
     "bytes": 210903
-   }
+   },
+   "cor": "#4A4133"
   },
   {
    "id": "rembrandt-autorretrato",
@@ -2699,10 +2958,17 @@
    ],
    "nomes": "Autoportrait au chevalet et à l'appuie-main de peintre",
    "duracao": 26.1,
+   "imagem": {
+    "l": 1030,
+    "a": 1280,
+    "arquivo": "obras/rembrandt-autorretrato-f92e103f74.jpg",
+    "bytes": 277695
+   },
    "audio": {
     "arquivo": "audio/rembrandt-autorretrato-3371f95282.mp3",
     "bytes": 208813
-   }
+   },
+   "cor": "#2E2320"
   },
   {
    "id": "la-tour-madalena",
@@ -2778,10 +3044,17 @@
    ],
    "nomes": "Pèlerinage à l'île de Cythère",
    "duracao": 27.8,
+   "imagem": {
+    "l": 1280,
+    "a": 839,
+    "arquivo": "obras/watteau-embarque-e374640fcb.jpg",
+    "bytes": 330670
+   },
    "audio": {
     "arquivo": "audio/watteau-embarque-077e6268fd.mp3",
     "bytes": 222397
-   }
+   },
+   "cor": "#887D62"
   },
   {
    "id": "chardin-natureza-morta",
@@ -2814,10 +3087,17 @@
    ],
    "nomes": "Pipes et vase à boire, dit aussi La Tabagie",
    "duracao": 25.8,
+   "imagem": {
+    "l": 1280,
+    "a": 1142,
+    "arquivo": "obras/chardin-natureza-morta-6b63c9dd05.jpg",
+    "bytes": 383942
+   },
    "audio": {
     "arquivo": "audio/chardin-natureza-morta-29de47e902.mp3",
     "bytes": 206932
-   }
+   },
+   "cor": "#705F40"
   },
   {
    "id": "fragonard-ferrolho",
@@ -2850,10 +3130,17 @@
    ],
    "nomes": "Le Verrou",
    "duracao": 26.6,
+   "imagem": {
+    "l": 1280,
+    "a": 1000,
+    "arquivo": "obras/fragonard-ferrolho-662fa5fc57.jpg",
+    "bytes": 210491
+   },
    "audio": {
     "arquivo": "audio/fragonard-ferrolho-2bdc96ccc3.mp3",
     "bytes": 213411
-   }
+   },
+   "cor": "#483E30"
   },
   {
    "id": "ingres-banho-turco",
