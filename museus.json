@@ -1,5 +1,5 @@
 {
- "versao": 11,
+ "versao": 12,
  "museus": [
   {
    "id": "veneza",
@@ -45,6 +45,15 @@
    "obras": 21,
    "duracao": 668,
    "bytes": 12968481
+  },
+  {
+   "id": "conciergerie",
+   "museu": "Conciergerie de Paris",
+   "cidade": "Paris",
+   "versao": 1,
+   "obras": 20,
+   "duracao": 525,
+   "bytes": 5354669
   }
  ],
  "formato": 1

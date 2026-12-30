@@ -1,0 +1,625 @@
+{
+ "versao": 1,
+ "id": "conciergerie",
+ "creditos": "Guia independente, sem vínculo com o museu. Fotos: Chatsam (CC BY-SA 3.0), via Wikimedia Commons.",
+ "museu": "Conciergerie de Paris",
+ "cidade": "Paris",
+ "obras": [
+  {
+   "id": "palacio-medieval",
+   "titulo": "O palácio medieval dos reis",
+   "artista": "Reis da França",
+   "ano": "Séculos X a XIV",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A Conciergerie é o pedaço mais antigo do palácio dos reis da França, na ponta da Île de la Cité.",
+     "foco": null
+    },
+    {
+     "t": 7.44,
+     "texto": "Aqui moraram os reis por séculos, ao lado da Sainte-Chapelle, até o século quatorze, quando a corte se mudou para o Louvre.",
+     "foco": null
+    },
+    {
+     "t": 16.96,
+     "texto": "O nome vem do concierge, o zelador do palácio, que também era juiz e carcereiro: quem cuidava das chaves, cuidava dos presos.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.6,
+   "audio": {
+    "arquivo": "audio/palacio-medieval-4d242fab31.mp3",
+    "bytes": 213411
+   }
+  },
+  {
+   "id": "sala-dos-guardas",
+   "titulo": "A Sala dos Guardas",
+   "artista": "Arquitetos do rei Filipe, o Belo",
+   "ano": "1302",
+   "tecnica": "Pedra abóbada",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Você está na Sala dos Guardas, construída por volta de mil trezentos e dois, uma das maiores salas medievais da Europa.",
+     "foco": null
+    },
+    {
+     "t": 9.07,
+     "texto": "Repare no teto: abóbadas de pedra sustentadas por colunas com capitéis esculpidos, cada um diferente.",
+     "foco": null
+    },
+    {
+     "t": 16.77,
+     "texto": "Aqui ficavam os guardas do rei, e aqui os presos da Revolução esperavam, misturados, ricos e pobres, antes do julgamento.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.0,
+   "audio": {
+    "arquivo": "audio/sala-dos-guardas-5ee09234db.mp3",
+    "bytes": 208186
+   }
+  },
+  {
+   "id": "sala-dos-homens-de-armas",
+   "titulo": "A Sala dos Homens de Armas",
+   "artista": "Rei Filipe, o Belo",
+   "ano": "Século XIV",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A Sala dos Homens de Armas é ainda maior: quatro naves de abóbadas, do tamanho de uma catedral deitada.",
+     "foco": null
+    },
+    {
+     "t": 8.03,
+     "texto": "Ela servia de refeitório para os funcionários do palácio, milhares de pessoas comendo ao mesmo tempo.",
+     "foco": null
+    },
+    {
+     "t": 15.9,
+     "texto": "Durante a Revolução, virou prisão coletiva: os condenados dormiam aqui no chão, esperando a carroça da guilhotina.",
+     "foco": null
+    }
+   ],
+   "duracao": 24.8,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/sala-dos-homens-de-armas-f7d9025d2d.jpg",
+    "bytes": 353603
+   },
+   "audio": {
+    "arquivo": "audio/sala-dos-homens-de-armas-1e1ab2a660.mp3",
+    "bytes": 198573
+   },
+   "cor": "#AF6D29"
+  },
+  {
+   "id": "cozinhas-medievais",
+   "titulo": "As cozinhas medievais",
+   "artista": "Palácio real",
+   "ano": "1353",
+   "tecnica": "Pedra e lareiras",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "As cozinhas medievais têm quatro lareiras gigantes, cada uma com chaminé própria.",
+     "foco": null
+    },
+    {
+     "t": 5.89,
+     "texto": "Aqui se preparavam banquetes para milhares de convidados do rei, com espetos de boi inteiro girando no fogo.",
+     "foco": null
+    },
+    {
+     "t": 13.74,
+     "texto": "Repare na altura do teto, feito para a fumaça e o calor subirem sem cozinhar os cozinheiros.",
+     "foco": null
+    }
+   ],
+   "duracao": 20.4,
+   "audio": {
+    "arquivo": "audio/cozinhas-medievais-acf40ff584.mp3",
+    "bytes": 163674
+   }
+  },
+  {
+   "id": "torres-medievais",
+   "titulo": "As torres medievais",
+   "artista": "Palácio real",
+   "ano": "Séculos XIII e XIV",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Da margem do Sena, você vê as três torres medievais da Conciergerie: a torre de César, a torre de Prata e a torre Bonbec.",
+     "foco": null
+    },
+    {
+     "t": 9.48,
+     "texto": "A torre Bonbec, a do meio, era a de tortura: bonbec quer dizer boa conversa, ironia dos carcereiros, porque lá dentro todo mundo falava.",
+     "foco": null
+    },
+    {
+     "t": 20.14,
+     "texto": "Essas torres são o retrato mais antigo de Paris: já estavam aqui há setecentos anos.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.7,
+   "audio": {
+    "arquivo": "audio/torres-medievais-13c194a6cd.mp3",
+    "bytes": 214038
+   }
+  },
+  {
+   "id": "relogio-torre",
+   "titulo": "O relógio da torre",
+   "artista": "Henri de Vic",
+   "ano": "1370",
+   "tecnica": "Relógio público",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Na torre da esquina fica o relógio público mais antigo de Paris, instalado em mil trezentos e setenta.",
+     "foco": null
+    },
+    {
+     "t": 7.85,
+     "texto": "Antes dele, só os sinos das igrejas marcavam as horas. O rei colocou o relógio para a cidade inteira ver e ouvir.",
+     "foco": null
+    },
+    {
+     "t": 16.55,
+     "texto": "O mostrador azul e dourado que você vê hoje é do século dezesseis, restaurado várias vezes, mas o relógio continua no mesmo lugar há mais de seiscentos anos.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.6,
+   "audio": {
+    "arquivo": "audio/relogio-torre-e1ac982781.mp3",
+    "bytes": 229293
+   }
+  },
+  {
+   "id": "prisao-revolucao",
+   "titulo": "A prisão da Revolução",
+   "artista": "Tribunal Revolucionário",
+   "ano": "1793 a 1794",
+   "tecnica": "Prisão",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Em mil setecentos e noventa e três, a Conciergerie virou a prisão mais temida da França: a antecâmara da guilhotina.",
+     "foco": null
+    },
+    {
+     "t": 8.57,
+     "texto": "Ao lado ficava o Tribunal Revolucionário, que julgava em minutos. Quem era condenado voltava para a cela só para esperar a carroça.",
+     "foco": null
+    },
+    {
+     "t": 18.24,
+     "texto": "Em menos de um ano, mais de duas mil e setecentas pessoas saíram daqui para a guilhotina, incluindo uma rainha.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.4,
+   "audio": {
+    "arquivo": "audio/prisao-revolucao-8156390c34.mp3",
+    "bytes": 211739
+   }
+  },
+  {
+   "id": "cela-maria-antonieta",
+   "titulo": "A cela de Maria Antonieta",
+   "artista": "Maria Antonieta",
+   "ano": "1793",
+   "tecnica": "Cela reconstruída",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Aqui ficou presa Maria Antonieta, a rainha da França, nos últimos setenta e seis dias de vida, em mil setecentos e noventa e três.",
+     "foco": null
+    },
+    {
+     "t": 9.61,
+     "texto": "A cela foi reconstruída: cama simples, uma mesa, uma cadeira e uma divisória para os guardas que a vigiavam dia e noite, sem privacidade nenhuma.",
+     "foco": null
+    },
+    {
+     "t": 20.33,
+     "texto": "Ela foi julgada numa madrugada, condenada, e às quatro da manhã escreveu a última carta para a cunhada. Ao meio-dia, foi guilhotinada na praça da Concórdia.",
+     "foco": null
+    }
+   ],
+   "duracao": 31.9,
+   "audio": {
+    "arquivo": "audio/cela-maria-antonieta-b837ff654d.mp3",
+    "bytes": 255207
+   }
+  },
+  {
+   "id": "capela-expiatoria",
+   "titulo": "A capela expiatória",
+   "artista": "Luís dezoito",
+   "ano": "1815",
+   "tecnica": "Capela memorial",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Depois da Revolução, o rei Luís dezoito, irmão do rei executado, transformou a cela de Maria Antonieta numa capela memorial.",
+     "foco": null
+    },
+    {
+     "t": 9.33,
+     "texto": "O altar fica exatamente onde ficava a cama dela. Os vitrais mostram a rainha na prisão, recebendo a comunhão.",
+     "foco": null
+    },
+    {
+     "t": 17.53,
+     "texto": "É um lugar de luto oficial: a monarquia restaurada quis transformar a prisão da rainha num santuário.",
+     "foco": null
+    }
+   ],
+   "duracao": 25.1,
+   "audio": {
+    "arquivo": "audio/capela-expiatoria-b99b7f20ac.mp3",
+    "bytes": 201290
+   }
+  },
+  {
+   "id": "cela-robespierre",
+   "titulo": "Robespierre preso",
+   "artista": "Maximilien Robespierre",
+   "ano": "1794",
+   "tecnica": "Cela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A Revolução devorou os próprios filhos: em julho de mil setecentos e noventa e quatro, Robespierre, o homem do Terror, foi preso e trazido para cá.",
+     "foco": null
+    },
+    {
+     "t": 10.49,
+     "texto": "Ele chegou com a mandíbula quebrada por um tiro, e passou a noite numa mesa, sangrando, na sala ao lado.",
+     "foco": null
+    },
+    {
+     "t": 17.91,
+     "texto": "No dia seguinte, foi guilhotinado sem julgamento, do mesmo jeito que ele tinha mandado tantos outros. Com a morte dele, o Terror acabou.",
+     "foco": null
+    }
+   ],
+   "duracao": 27.6,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/cela-robespierre-babc5adda0.jpg",
+    "bytes": 203140
+   },
+   "audio": {
+    "arquivo": "audio/cela-robespierre-1ae1c89d83.mp3",
+    "bytes": 221143
+   },
+   "cor": "#A58F69"
+  },
+  {
+   "id": "danton",
+   "titulo": "Danton e os girondinos",
+   "artista": "Georges Danton",
+   "ano": "1794",
+   "tecnica": "Cela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Danton, o grande orador da Revolução, também passou pela Conciergerie, condenado pelo próprio tribunal que ele ajudou a criar.",
+     "foco": null
+    },
+    {
+     "t": 9.28,
+     "texto": "Conta-se que, a caminho da guilhotina, ele gritou para o carrasco mostrar a cabeça dele ao povo, porque valia a pena vê-la.",
+     "foco": null
+    },
+    {
+     "t": 18.33,
+     "texto": "Aqui também ficaram os girondinos, deputados moderados que passaram a última noite cantando e jantando juntos antes de morrer.",
+     "foco": null
+    }
+   ],
+   "duracao": 27.6,
+   "audio": {
+    "arquivo": "audio/danton-500d1a32df.mp3",
+    "bytes": 221143
+   }
+  },
+  {
+   "id": "lista-condenados",
+   "titulo": "A lista dos condenados",
+   "artista": "Tribunal Revolucionário",
+   "ano": "1793 a 1794",
+   "tecnica": "Documento",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Na parede, os nomes dos condenados que saíram da Conciergerie para a guilhotina, dia após dia.",
+     "foco": null
+    },
+    {
+     "t": 7.08,
+     "texto": "São milhares de nomes: nobres, padres, camponeses, costureiras, adolescentes. A guilhotina não escolhia classe social.",
+     "foco": null
+    },
+    {
+     "t": 15.96,
+     "texto": "Procure os nomes famosos: Maria Antonieta, Madame Roland, Charlotte Corday, a mulher que assassinou Marat na banheira.",
+     "foco": null
+    }
+   ],
+   "duracao": 24.8,
+   "audio": {
+    "arquivo": "audio/lista-condenados-dc00b37b90.mp3",
+    "bytes": 198991
+   }
+  },
+  {
+   "id": "pateo-das-mulheres",
+   "titulo": "O pátio das mulheres",
+   "artista": "Prisão da Conciergerie",
+   "ano": "1793",
+   "tecnica": "Pátio interno",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "O pátio das mulheres era onde as presas podiam tomar ar e lavar roupa, sob vigilância.",
+     "foco": null
+    },
+    {
+     "t": 6.93,
+     "texto": "Maria Antonieta atravessava este pátio para ir ao julgamento, e foi aqui que ela viu o sol pela última vez antes da cela.",
+     "foco": null
+    },
+    {
+     "t": 16.69,
+     "texto": "Repare nas janelas gradeadas em volta: cada uma era uma cela, algumas pagas, com cama e mesa, outras só palha no chão.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.2,
+   "audio": {
+    "arquivo": "audio/pateo-das-mulheres-f64fcbf5d8.mp3",
+    "bytes": 209858
+   }
+  },
+  {
+   "id": "celas-pagas",
+   "titulo": "Celas pagas e celas de palha",
+   "artista": "Prisão da Conciergerie",
+   "ano": "Século XVIII",
+   "tecnica": "Celas",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Na prisão, dinheiro comprava conforto: quem pagava tinha cela individual, cama, mesa e comida de fora.",
+     "foco": null
+    },
+    {
+     "t": 7.89,
+     "texto": "Quem não tinha nada dormia na palha, nas celas coletivas chamadas de pailleux, os de palha, com ratos e doenças.",
+     "foco": null
+    },
+    {
+     "t": 16.55,
+     "texto": "A igualdade da Revolução parava na porta da prisão: até para esperar a morte, havia primeira e segunda classe.",
+     "foco": null
+    }
+   ],
+   "duracao": 25.1,
+   "imagem": {
+    "l": 960,
+    "a": 1280,
+    "arquivo": "obras/celas-pagas-2725ef48c4.jpg",
+    "bytes": 185623
+   },
+   "audio": {
+    "arquivo": "audio/celas-pagas-f737f027f5.mp3",
+    "bytes": 200663
+   },
+   "cor": "#80705D"
+  },
+  {
+   "id": "sala-do-tribunal",
+   "titulo": "O Tribunal Revolucionário",
+   "artista": "Palácio de Justiça",
+   "ano": "1793",
+   "tecnica": "Tribunal",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "No prédio ao lado, hoje Palácio de Justiça, funcionava o Tribunal Revolucionário.",
+     "foco": null
+    },
+    {
+     "t": 5.85,
+     "texto": "Os julgamentos eram rápidos e sem defesa de verdade: em alguns meses, quase todos os acusados saíam condenados à morte.",
+     "foco": null
+    },
+    {
+     "t": 14.45,
+     "texto": "A lei do vinte e dois de prairial tirou até o direito a testemunhas. Foi o auge do Terror, em junho e julho de mil setecentos e noventa e quatro.",
+     "foco": null
+    }
+   ],
+   "duracao": 24.9,
+   "imagem": {
+    "l": 909,
+    "a": 1280,
+    "arquivo": "obras/sala-do-tribunal-8da4b35e17.jpg",
+    "bytes": 269475
+   },
+   "audio": {
+    "arquivo": "audio/sala-do-tribunal-b63fd1a792.mp3",
+    "bytes": 199618
+   },
+   "cor": "#8E8C7F"
+  },
+  {
+   "id": "charlotte-corday",
+   "titulo": "Charlotte Corday",
+   "artista": "Charlotte Corday",
+   "ano": "1793",
+   "tecnica": "Cela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Charlotte Corday, uma jovem de vinte e quatro anos, assassinou Marat na banheira e foi trazida para a Conciergerie.",
+     "foco": null
+    },
+    {
+     "t": 8.28,
+     "texto": "Ela pediu para pintarem o retrato dela na cela, para a posteridade saber como ela era. O pintor fez o retrato em poucas horas.",
+     "foco": null
+    },
+    {
+     "t": 17.35,
+     "texto": "Foi guilhotinada quatro dias depois do crime, calma, dizendo que tinha matado um homem para salvar cem mil.",
+     "foco": null
+    }
+   ],
+   "duracao": 25.1,
+   "audio": {
+    "arquivo": "audio/charlotte-corday-f5b196ac07.mp3",
+    "bytes": 200663
+   }
+  },
+  {
+   "id": "madame-roland",
+   "titulo": "Madame Roland",
+   "artista": "Manon Roland",
+   "ano": "1793",
+   "tecnica": "Cela",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Madame Roland, a alma intelectual dos girondinos, escreveu as memórias dela presa aqui, em poucas semanas.",
+     "foco": null
+    },
+    {
+     "t": 7.96,
+     "texto": "A caminho da guilhotina, ela teria dito a frase famosa: ó Liberdade, quantos crimes se cometem em teu nome.",
+     "foco": null
+    },
+    {
+     "t": 16.0,
+     "texto": "Ela pediu papel e tinta na cela e escreveu até a véspera da morte, convencida de que a história a absolveria.",
+     "foco": null
+    }
+   ],
+   "duracao": 24.2,
+   "audio": {
+    "arquivo": "audio/madame-roland-b2f304c576.mp3",
+    "bytes": 193767
+   }
+  },
+  {
+   "id": "ultima-noite",
+   "titulo": "A última noite dos condenados",
+   "artista": "Prisão da Conciergerie",
+   "ano": "1794",
+   "tecnica": "Ritual da prisão",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Na noite da condenação, os presos recebiam a visita do carrasco, que cortava o cabelo da nuca para a lâmina passar limpa.",
+     "foco": null
+    },
+    {
+     "t": 9.27,
+     "texto": "Depois, escreviam cartas, dividiam os poucos bens e esperavam a chamada, um por um, para a carroça.",
+     "foco": null
+    },
+    {
+     "t": 16.86,
+     "texto": "A carroça saía daqui, atravessava Paris por quase uma hora, até a praça da Concórdia, com o povo assistindo dos dois lados da rua.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.8,
+   "audio": {
+    "arquivo": "audio/ultima-noite-93277b6cbd.mp3",
+    "bytes": 214874
+   }
+  },
+  {
+   "id": "historia-depois",
+   "titulo": "A Conciergerie depois da Revolução",
+   "artista": "Palácio de Justiça",
+   "ano": "Séculos XIX e XX",
+   "tecnica": "Monumento histórico",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Depois da Revolução, a Conciergerie continuou prisão por mais de um século, recebendo presos famosos como Napoleão terceiro, antes de ser imperador.",
+     "foco": null
+    },
+    {
+     "t": 10.79,
+     "texto": "Hoje, o prédio é parte do Palácio de Justiça, e a parte medieval virou museu, administrado pelo Centre des monuments nationaux.",
+     "foco": null
+    },
+    {
+     "t": 20.04,
+     "texto": "Você visitou, num prédio só, o palácio dos reis medievais e a prisão mais famosa da Revolução: mil anos de história de Paris.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.2,
+   "imagem": {
+    "l": 913,
+    "a": 1280,
+    "arquivo": "obras/historia-depois-a42b206245.jpg",
+    "bytes": 140231
+   },
+   "audio": {
+    "arquivo": "audio/historia-depois-2de6ecd683.mp3",
+    "bytes": 233473
+   },
+   "cor": "#BEA27C"
+  },
+  {
+   "id": "visita-pratica",
+   "titulo": "Dicas da visita",
+   "artista": "Conciergerie",
+   "ano": "Hoje",
+   "tecnica": "Visita",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Para entrar, use o mesmo ingresso combinado da Sainte-Chapelle, na entrada do número dois, Boulevard du Palais.",
+     "foco": null
+    },
+    {
+     "t": 8.34,
+     "texto": "A visita leva de quarenta minutos a uma hora. Não perca a Sala dos Guardas, a cela de Maria Antonieta e o pátio das mulheres.",
+     "foco": null
+    },
+    {
+     "t": 17.73,
+     "texto": "Saindo, atravesse a ponte para a margem esquerda: em cinco minutos você está no Quartier Latin, perfeito para almoçar.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.6,
+   "audio": {
+    "arquivo": "audio/visita-pratica-0ca87620d2.mp3",
+    "bytes": 212993
+   }
+  }
+ ],
+ "formato": 1
+}
