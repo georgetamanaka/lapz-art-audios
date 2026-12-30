@@ -1,5 +1,5 @@
 {
- "versao": 8,
+ "versao": 9,
  "museus": [
   {
    "id": "veneza",
@@ -36,6 +36,15 @@
    "obras": 40,
    "duracao": 1321,
    "bytes": 20291267
+  },
+  {
+   "id": "sainte-chapelle",
+   "museu": "Sainte-Chapelle",
+   "cidade": "Paris",
+   "versao": 1,
+   "obras": 21,
+   "duracao": 668,
+   "bytes": 9382711
   }
  ],
  "formato": 1

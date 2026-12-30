@@ -1,0 +1,819 @@
+{
+ "versao": 1,
+ "id": "sainte-chapelle",
+ "creditos": "Guia independente, sem vínculo com o museu. Fotos: Diego Delso (CC BY-SA 4.0), Uoaei1 (CC BY-SA 4.0), via Wikimedia Commons.",
+ "museu": "Sainte-Chapelle",
+ "cidade": "Paris",
+ "obras": [
+  {
+   "id": "capela-baixa",
+   "titulo": "A capela baixa",
+   "artista": "Arquitetos do rei Luís nono",
+   "ano": "1248",
+   "tecnica": "Pedra e vitral",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Você começa pela capela baixa da Sainte-Chapelle, a igreja dos funcionários do palácio.",
+     "foco": null
+    },
+    {
+     "t": 6.95,
+     "texto": "Ela foi construída em apenas seis anos e inaugurada em mil duzentos e quarenta e oito, pelo rei Luís nono, o São Luís.",
+     "foco": null
+    },
+    {
+     "t": 16.37,
+     "texto": "Repare no teto baixo e nas colunas pintadas de vermelho, azul e dourado, com flores de lis, o símbolo dos reis da França.",
+     "foco": null
+    },
+    {
+     "t": 26.03,
+     "texto": "A capela de cima, a do rei, fica logo acima da sua cabeça. É para lá que você sobe agora, pela escada estreita de pedra.",
+     "foco": null
+    }
+   ],
+   "duracao": 35.6,
+   "imagem": {
+    "l": 1280,
+    "a": 935,
+    "arquivo": "obras/capela-baixa-2ef20f41c0.jpg",
+    "bytes": 469560
+   },
+   "audio": {
+    "arquivo": "audio/capela-baixa-554b1d198d.mp3",
+    "bytes": 285091
+   },
+   "cor": "#75612F"
+  },
+  {
+   "id": "capela-alta",
+   "titulo": "A capela alta e os vitrais",
+   "artista": "Arquitetos do rei Luís nono",
+   "ano": "1248",
+   "tecnica": "Vitral e pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Respire fundo: você entrou numa caixa de joias de vidro.",
+     "foco": null
+    },
+    {
+     "t": 4.49,
+     "texto": "A capela alta tem quinze janelas enormes, com mais de mil e cem cenas da Bíblia em vitral colorido.",
+     "foco": null
+    },
+    {
+     "t": 12.43,
+     "texto": "Quase dois terços dos vitrais são originais, do século treze, coisa raríssima no mundo.",
+     "foco": null
+    },
+    {
+     "t": 19.4,
+     "texto": "A ideia era fazer as paredes sumirem: a pedra vira só uma moldura fina, e quem manda é a luz colorida.",
+     "foco": null
+    },
+    {
+     "t": 27.58,
+     "texto": "Num dia de sol, a capela inteira fica azul, vermelha e dourada, como se você estivesse dentro de um vitral.",
+     "foco": null
+    }
+   ],
+   "duracao": 36.2,
+   "imagem": {
+    "l": 1280,
+    "a": 853,
+    "arquivo": "obras/capela-alta-4eafbd4ff1.jpg",
+    "bytes": 570888
+   },
+   "audio": {
+    "arquivo": "audio/capela-alta-fa049de4a6.mp3",
+    "bytes": 289479
+   },
+   "cor": "#663A31"
+  },
+  {
+   "id": "coroa-de-espinhos",
+   "titulo": "A coroa de espinhos",
+   "artista": "Relíquia trazida por São Luís",
+   "ano": "1239",
+   "tecnica": "Relicário de ouro e cristal",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A Sainte-Chapelle foi construída para guardar um tesouro: a coroa de espinhos de Jesus.",
+     "foco": null
+    },
+    {
+     "t": 7.34,
+     "texto": "O rei Luís nono comprou a relíquia em mil duzentos e trinta e nove, de um imperador endividado de Constantinopla.",
+     "foco": null
+    },
+    {
+     "t": 16.87,
+     "texto": "Ela custou mais caro que a capela inteira: o rei pagou uma fortuna, e construiu este relicário gigante de vidro para ela.",
+     "foco": null
+    },
+    {
+     "t": 27.07,
+     "texto": "A coroa ficava exposta ali no fundo, numa estrutura de ouro e cristal, para os fiéis verem de longe.",
+     "foco": null
+    },
+    {
+     "t": 35.5,
+     "texto": "Hoje a coroa fica na catedral de Notre-Dame, mas a capela continua sendo a caixa de joias feita para ela.",
+     "foco": null
+    }
+   ],
+   "duracao": 44.4,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/coroa-de-espinhos-7adc727c6e.jpg",
+    "bytes": 306876
+   },
+   "audio": {
+    "arquivo": "audio/coroa-de-espinhos-431f21fbbb.mp3",
+    "bytes": 355099
+   },
+   "cor": "#4B3E46"
+  },
+  {
+   "id": "vitrais-historia",
+   "titulo": "Como ler os vitrais",
+   "artista": "Mestres vidreiros de Paris",
+   "ano": "1248",
+   "tecnica": "Vitral",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Os vitrais contam a Bíblia como uma história em quadrinhos, para quem não sabia ler.",
+     "foco": null
+    },
+    {
+     "t": 6.47,
+     "texto": "A leitura começa no fundo da capela, à esquerda, com o Gênesis, a criação do mundo e de Adão e Eva.",
+     "foco": null
+    },
+    {
+     "t": 14.09,
+     "texto": "Seguindo pelas janelas, vêm o Êxodo, os reis de Israel, e no fim, a história da própria coroa de espinhos chegando a Paris.",
+     "foco": null
+    },
+    {
+     "t": 23.56,
+     "texto": "Repare nas cores dominantes: azul profundo e vermelho vivo, as cores mais caras e mais sagradas da época.",
+     "foco": null
+    },
+    {
+     "t": 31.64,
+     "texto": "Cada cena é pequenininha, então o truque é olhar de longe o conjunto, e depois escolher uma janela para caçar os detalhes.",
+     "foco": null
+    }
+   ],
+   "duracao": 41.0,
+   "imagem": {
+    "l": 1280,
+    "a": 852,
+    "arquivo": "obras/vitrais-historia-19b5f3ae61.jpg",
+    "bytes": 449514
+   },
+   "audio": {
+    "arquivo": "audio/vitrais-historia-ede12e3337.mp3",
+    "bytes": 328558
+   },
+   "cor": "#402A28"
+  },
+  {
+   "id": "rosacea",
+   "titulo": "A rosácea do Apocalipse",
+   "artista": "Mestres vidreiros de Paris",
+   "ano": "1485",
+   "tecnica": "Vitral",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Vire-se para a parede de entrada: esta é a rosácea, a janela redonda gigante da capela.",
+     "foco": null
+    },
+    {
+     "t": 7.24,
+     "texto": "Ela é mais nova que o resto, de mil quatrocentos e oitenta e cinco, e conta o Apocalipse, o fim do mundo na Bíblia.",
+     "foco": null
+    },
+    {
+     "t": 16.82,
+     "texto": "No centro está Cristo em majestade, cercado por anjos, monstros e cenas do juízo final.",
+     "foco": null
+    },
+    {
+     "t": 24.06,
+     "texto": "É o vitral mais detalhado da capela, feito para ser lido como um aviso: aqui dentro, a história sagrada termina.",
+     "foco": null
+    },
+    {
+     "t": 33.39,
+     "texto": "Se o sol estiver atrás dela, a rosácea acende como uma mandala de fogo colorido.",
+     "foco": null
+    }
+   ],
+   "duracao": 40.0,
+   "imagem": {
+    "l": 1280,
+    "a": 1175,
+    "arquivo": "obras/rosacea-050c3b47a1.jpg",
+    "bytes": 644919
+   },
+   "audio": {
+    "arquivo": "audio/rosacea-397fd82972.mp3",
+    "bytes": 320617
+   },
+   "cor": "#525252"
+  },
+  {
+   "id": "apostolos",
+   "titulo": "Os apóstolos de pedra",
+   "artista": "Escultores da corte de São Luís",
+   "ano": "1248",
+   "tecnica": "Pedra pintada",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Ao redor da capela, encostados nas colunas, estão os doze apóstolos em pedra.",
+     "foco": null
+    },
+    {
+     "t": 6.12,
+     "texto": "Seis deles são originais do século treze, os outros foram refeitos no século dezenove, na grande restauração.",
+     "foco": null
+    },
+    {
+     "t": 14.79,
+     "texto": "Cada apóstolo segura um disco com uma cruz, símbolo da consagração da capela.",
+     "foco": null
+    },
+    {
+     "t": 20.91,
+     "texto": "Repare que as estátuas já foram pintadas e douradas: na Idade Média, igreja nenhuma era cinzenta como a gente imagina.",
+     "foco": null
+    },
+    {
+     "t": 30.3,
+     "texto": "Na Revolução Francesa, a capela virou depósito de arquivos, e os vitrais sobreviveram por milagre atrás de armários.",
+     "foco": null
+    }
+   ],
+   "duracao": 39.5,
+   "audio": {
+    "arquivo": "audio/apostolos-5556ee7efc.mp3",
+    "bytes": 316438
+   }
+  },
+  {
+   "id": "escada-de-pedra",
+   "titulo": "A escada de pedra",
+   "artista": "Arquitetos do rei Luís nono",
+   "ano": "1248",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A subida para a capela alta é por esta escada estreita de pedra, escondida na parede.",
+     "foco": null
+    },
+    {
+     "t": 6.53,
+     "texto": "Na Idade Média, só o rei e a corte subiam por aqui; o povo ficava na capela de baixo.",
+     "foco": null
+    },
+    {
+     "t": 13.07,
+     "texto": "A escada é apertada de propósito: ela faz parte da estrutura que segura as paredes de vidro lá em cima.",
+     "foco": null
+    },
+    {
+     "t": 20.98,
+     "texto": "Suba devagar e repare como a luz muda de repente quando você chega no topo.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.7,
+   "imagem": {
+    "l": 986,
+    "a": 1280,
+    "arquivo": "obras/escada-de-pedra-4638c7fe4e.jpg",
+    "bytes": 430508
+   },
+   "audio": {
+    "arquivo": "audio/escada-de-pedra-644368ecd5.mp3",
+    "bytes": 214247
+   },
+   "cor": "#A59574"
+  },
+  {
+   "id": "sao-luis",
+   "titulo": "São Luís, o rei santo",
+   "artista": "Luís nono da França",
+   "ano": "1214 a 1270",
+   "tecnica": "História",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Quem construiu a Sainte-Chapelle foi Luís nono, o único rei da França que virou santo.",
+     "foco": null
+    },
+    {
+     "t": 6.7,
+     "texto": "Ele era famoso pela justiça: conta a lenda que julgava o povo sentado debaixo de um carvalho, ouvindo qualquer um.",
+     "foco": null
+    },
+    {
+     "t": 15.57,
+     "texto": "Luís gastou uma fortuna comprando relíquias da Paixão de Cristo, e esta capela é a caixa de joias delas.",
+     "foco": null
+    },
+    {
+     "t": 23.67,
+     "texto": "Ele morreu em mil duzentos e setenta, numa cruzada na Tunísia, e foi canonizado vinte e sete anos depois.",
+     "foco": null
+    }
+   ],
+   "duracao": 31.8,
+   "imagem": {
+    "l": 1025,
+    "a": 1280,
+    "arquivo": "obras/sao-luis-37b441eab3.jpg",
+    "bytes": 356248
+   },
+   "audio": {
+    "arquivo": "audio/sao-luis-128d6a43b9.mp3",
+    "bytes": 254998
+   },
+   "cor": "#4B4239"
+  },
+  {
+   "id": "altar-relicario",
+   "titulo": "O altar e o relicário",
+   "artista": "Ourives da corte",
+   "ano": "1248",
+   "tecnica": "Ouro e cristal",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "No fundo da capela, sobre o altar, ficava o grande relicário com a coroa de espinhos.",
+     "foco": null
+    },
+    {
+     "t": 6.47,
+     "texto": "Ele era de ouro e cristal, sustentado por anjos, para a relíquia ser vista de qualquer ponto da capela.",
+     "foco": null
+    },
+    {
+     "t": 14.31,
+     "texto": "Nas grandes festas, o próprio rei subia para mostrar a coroa ao povo, como um tesouro de Estado.",
+     "foco": null
+    },
+    {
+     "t": 21.62,
+     "texto": "O relicário original se perdeu na Revolução, mas o altar que você vê marca o lugar sagrado da capela.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.3,
+   "audio": {
+    "arquivo": "audio/altar-relicario-c2e4797162.mp3",
+    "bytes": 234727
+   }
+  },
+  {
+   "id": "cores-originais",
+   "titulo": "As cores originais",
+   "artista": "Pintores da corte",
+   "ano": "1248",
+   "tecnica": "Pintura e dourado",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Hoje a capela parece de pedra clara, mas no século treze ela era um festival de cor.",
+     "foco": null
+    },
+    {
+     "t": 6.41,
+     "texto": "Colunas, paredes e teto eram pintados de azul, vermelho e dourado, com flores de lis por toda parte.",
+     "foco": null
+    },
+    {
+     "t": 14.04,
+     "texto": "A restauração do século dezenove repintou tudo seguindo os vestígios originais encontrados na pedra.",
+     "foco": null
+    },
+    {
+     "t": 21.67,
+     "texto": "Repare nos medalhões pintados nas paredes: são cenas de santos e mártires, emolduradas como joias.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.2,
+   "audio": {
+    "arquivo": "audio/cores-originais-a6e933f4d3.mp3",
+    "bytes": 233473
+   }
+  },
+  {
+   "id": "revolucao-restauracao",
+   "titulo": "Revolução e restauração",
+   "artista": "História da capela",
+   "ano": "1789 a 1863",
+   "tecnica": "História",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Na Revolução Francesa, a Sainte-Chapelle quase desapareceu: virou depósito de arquivos do governo.",
+     "foco": null
+    },
+    {
+     "t": 7.75,
+     "texto": "Os vitrais sobreviveram porque ficaram escondidos atrás de armários cheios de papéis.",
+     "foco": null
+    },
+    {
+     "t": 14.48,
+     "texto": "No século dezenove, arquitetos famosos restauraram a capela durante vinte anos, vitral por vitral.",
+     "foco": null
+    },
+    {
+     "t": 22.24,
+     "texto": "É graças a essa restauração que hoje ela brilha de novo como em mil duzentos e quarenta e oito.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.8,
+   "audio": {
+    "arquivo": "audio/revolucao-restauracao-5d0878175f.mp3",
+    "bytes": 238279
+   }
+  },
+  {
+   "id": "palacio-da-cidade",
+   "titulo": "O palácio da Île de la Cité",
+   "artista": "Reis da França",
+   "ano": "séculos dez a quatorze",
+   "tecnica": "Pedra",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Você está na Île de la Cité, a ilha no meio do Sena onde Paris nasceu, há mais de dois mil anos.",
+     "foco": null
+    },
+    {
+     "t": 7.47,
+     "texto": "Na Idade Média, esta ilha era o centro do poder: palácio do rei, catedral e prisão, tudo a poucos metros.",
+     "foco": null
+    },
+    {
+     "t": 15.64,
+     "texto": "A Sainte-Chapelle era a capela particular do palácio, ligada aos aposentos do rei por uma galeria.",
+     "foco": null
+    },
+    {
+     "t": 23.27,
+     "texto": "Quando os reis se mudaram para o Louvre, a ilha ficou para a justiça, e é assim até hoje.",
+     "foco": null
+    }
+   ],
+   "duracao": 30.2,
+   "audio": {
+    "arquivo": "audio/palacio-da-cidade-02cee067b1.mp3",
+    "bytes": 241832
+   }
+  },
+  {
+   "id": "vitral-genesis",
+   "titulo": "O vitral do Gênesis",
+   "artista": "Mestres vidreiros de Paris",
+   "ano": "1248",
+   "tecnica": "Vitral",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A primeira janela, no fundo à esquerda, conta o Gênesis, o começo da Bíblia.",
+     "foco": null
+    },
+    {
+     "t": 5.72,
+     "texto": "Em cenas pequenininhas aparecem a criação do mundo, Adão e Eva, e a expulsão do paraíso.",
+     "foco": null
+    },
+    {
+     "t": 12.34,
+     "texto": "Cada medalhão é uma cena, lida de baixo para cima, como uma página de história em quadrinhos.",
+     "foco": null
+    },
+    {
+     "t": 19.34,
+     "texto": "Para o rei, começar a capela pelo Gênesis era dizer que a história do mundo terminava ali, na coroa de espinhos.",
+     "foco": null
+    }
+   ],
+   "duracao": 27.8,
+   "imagem": {
+    "l": 1280,
+    "a": 960,
+    "arquivo": "obras/vitral-genesis-09dca65914.jpg",
+    "bytes": 370247
+   },
+   "audio": {
+    "arquivo": "audio/vitral-genesis-1d78786bcd.mp3",
+    "bytes": 222397
+   },
+   "cor": "#786777"
+  },
+  {
+   "id": "vitral-exodo",
+   "titulo": "O vitral do Êxodo",
+   "artista": "Mestres vidreiros de Paris",
+   "ano": "1248",
+   "tecnica": "Vitral",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Seguindo pelas janelas, o vitral do Êxodo conta a saída dos hebreus do Egito, guiados por Moisés.",
+     "foco": null
+    },
+    {
+     "t": 8.12,
+     "texto": "Dá para caçar as pragas do Egito, a travessia do mar Vermelho e as tábuas da lei, cena por cena.",
+     "foco": null
+    },
+    {
+     "t": 16.15,
+     "texto": "O azul profundo domina esta janela: era a cor mais cara de fazer, com cobalto vindo de longe.",
+     "foco": null
+    },
+    {
+     "t": 23.93,
+     "texto": "Na Idade Média, azul era a cor do céu e da Virgem Maria, e Paris virou a capital desse azul.",
+     "foco": null
+    }
+   ],
+   "duracao": 31.6,
+   "audio": {
+    "arquivo": "audio/vitral-exodo-d82f27eb4b.mp3",
+    "bytes": 253326
+   }
+  },
+  {
+   "id": "vitral-reis",
+   "titulo": "Os reis de Israel nos vitrais",
+   "artista": "Mestres vidreiros de Paris",
+   "ano": "1248",
+   "tecnica": "Vitral",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Várias janelas contam a história dos reis de Israel, como Davi e Salomão.",
+     "foco": null
+    },
+    {
+     "t": 5.98,
+     "texto": "Não é por acaso: São Luís se via como herdeiro desses reis bíblicos, um rei justo e sagrado.",
+     "foco": null
+    },
+    {
+     "t": 13.52,
+     "texto": "Repare nas coroas e nos mantos dos personagens: eles se vestem como nobres franceses do século treze.",
+     "foco": null
+    },
+    {
+     "t": 21.8,
+     "texto": "Para quem olhava, a mensagem era clara: a França era a nova terra santa, e Paris, a nova Jerusalém.",
+     "foco": null
+    }
+   ],
+   "duracao": 29.9,
+   "imagem": {
+    "l": 1280,
+    "a": 1195,
+    "arquivo": "obras/vitral-reis-dfe88d6929.jpg",
+    "bytes": 199723
+   },
+   "audio": {
+    "arquivo": "audio/vitral-reis-0415b9c1eb.mp3",
+    "bytes": 239533
+   },
+   "cor": "#341E22"
+  },
+  {
+   "id": "vitral-paixao",
+   "titulo": "O vitral da Paixão",
+   "artista": "Mestres vidreiros de Paris",
+   "ano": "1248",
+   "tecnica": "Vitral",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Perto do altar, os vitrais contam a Paixão de Cristo, os últimos dias de Jesus.",
+     "foco": null
+    },
+    {
+     "t": 6.0,
+     "texto": "É aqui que a coroa de espinhos aparece na história, ligando o vitral à relíquia guardada na capela.",
+     "foco": null
+    },
+    {
+     "t": 13.51,
+     "texto": "As cenas são mais dramáticas, com mais vermelho, a cor do sangue e do sacrifício.",
+     "foco": null
+    },
+    {
+     "t": 19.66,
+     "texto": "O rei assistia à missa cercado por essa história, com a relíquia verdadeira logo à frente.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.5,
+   "audio": {
+    "arquivo": "audio/vitral-paixao-b4b87e895c.mp3",
+    "bytes": 212157
+   }
+  },
+  {
+   "id": "vitral-reliquias",
+   "titulo": "A chegada das relíquias",
+   "artista": "Mestres vidreiros de Paris",
+   "ano": "1248",
+   "tecnica": "Vitral",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "A última janela conta uma história que tinha acabado de acontecer: a chegada das relíquias a Paris.",
+     "foco": null
+    },
+    {
+     "t": 7.95,
+     "texto": "São Luís carregou a coroa de espinhos descalço, em procissão, como um penitente, e não como rei.",
+     "foco": null
+    },
+    {
+     "t": 15.66,
+     "texto": "É um dos primeiros vitrais da história a retratar um fato contemporâneo, quase uma reportagem em vidro.",
+     "foco": null
+    },
+    {
+     "t": 23.94,
+     "texto": "A capela inteira é isso: a Bíblia antiga terminando na França do rei santo.",
+     "foco": null
+    }
+   ],
+   "duracao": 30.0,
+   "audio": {
+    "arquivo": "audio/vitral-reliquias-e97bb92a39.mp3",
+    "bytes": 239951
+   }
+  },
+  {
+   "id": "estrutura-vidro",
+   "titulo": "A estrutura de vidro",
+   "artista": "Engenharia gótica",
+   "ano": "1248",
+   "tecnica": "Pedra e ferro",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Como é que paredes de vidro seguram um teto de pedra? O truque está escondido.",
+     "foco": null
+    },
+    {
+     "t": 6.09,
+     "texto": "Por fora, contrafortes de pedra e tirantes de ferro seguram a estrutura, como um esqueleto externo.",
+     "foco": null
+    },
+    {
+     "t": 13.83,
+     "texto": "Por dentro, sobram só colunas fininhas entre as janelas, e a parede praticamente desaparece.",
+     "foco": null
+    },
+    {
+     "t": 21.02,
+     "texto": "É o auge do estilo gótico radiante: o máximo de luz, o mínimo de pedra.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.6,
+   "imagem": {
+    "l": 853,
+    "a": 1280,
+    "arquivo": "obras/estrutura-vidro-c6657f95f4.jpg",
+    "bytes": 232410
+   },
+   "audio": {
+    "arquivo": "audio/estrutura-vidro-f18421b048.mp3",
+    "bytes": 212784
+   },
+   "cor": "#5E748F"
+  },
+  {
+   "id": "teto-estrelado",
+   "titulo": "O teto estrelado",
+   "artista": "Pintores da corte",
+   "ano": "1248",
+   "tecnica": "Pintura",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Olhe para cima: o teto da capela é uma abóbada azul cheia de estrelas douradas.",
+     "foco": null
+    },
+    {
+     "t": 6.17,
+     "texto": "A ideia era transformar a capela num pedaço do céu, com o rei rezando debaixo das estrelas.",
+     "foco": null
+    },
+    {
+     "t": 13.28,
+     "texto": "As nervuras de pedra que cruzam o teto são pintadas de vermelho e dourado, como fitas de presente.",
+     "foco": null
+    },
+    {
+     "t": 20.94,
+     "texto": "Num dia de sol, a luz dos vitrais bate no teto e mistura tudo num brilho só.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.9,
+   "audio": {
+    "arquivo": "audio/teto-estrelado-24f510227e.mp3",
+    "bytes": 215292
+   }
+  },
+  {
+   "id": "tesouro-perdido",
+   "titulo": "O tesouro perdido",
+   "artista": "Relíquias da Paixão",
+   "ano": "1239 a 1789",
+   "tecnica": "Ouro e relíquias",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "Além da coroa de espinhos, São Luís comprou um tesouro inteiro de relíquias da Paixão.",
+     "foco": null
+    },
+    {
+     "t": 6.36,
+     "texto": "Tinha fragmento da cruz, a lança que furou o lado de Cristo, a esponja, e até leite da Virgem Maria.",
+     "foco": null
+    },
+    {
+     "t": 13.76,
+     "texto": "Na Revolução, quase tudo se perdeu ou foi derretido, e só a coroa e um pedaço da cruz sobreviveram.",
+     "foco": null
+    },
+    {
+     "t": 21.09,
+     "texto": "Hoje as relíquias que restaram ficam guardadas na catedral de Notre-Dame.",
+     "foco": null
+    }
+   ],
+   "duracao": 26.5,
+   "audio": {
+    "arquivo": "audio/tesouro-perdido-de2dc3e5e8.mp3",
+    "bytes": 212157
+   }
+  },
+  {
+   "id": "sao-luis-justica",
+   "titulo": "A justiça de São Luís",
+   "artista": "História da França",
+   "ano": "século treze",
+   "tecnica": "História",
+   "falas": [
+    {
+     "t": 0.0,
+     "texto": "São Luís ficou famoso por uma ideia simples: a justiça valia para todos, até para os nobres.",
+     "foco": null
+    },
+    {
+     "t": 7.11,
+     "texto": "Ele proibiu os duelos judiciais e criou o direito de apelar ao rei contra qualquer senhor feudal.",
+     "foco": null
+    },
+    {
+     "t": 14.6,
+     "texto": "A lenda do carvalho de Vincennes, onde ele ouvia o povo, virou símbolo dessa justiça direta.",
+     "foco": null
+    },
+    {
+     "t": 21.71,
+     "texto": "A Sainte-Chapelle, ao lado do palácio da justiça, é o coração sagrado desse projeto de reino.",
+     "foco": null
+    }
+   ],
+   "duracao": 28.9,
+   "audio": {
+    "arquivo": "audio/sao-luis-justica-2749f88db6.mp3",
+    "bytes": 231383
+   }
+  }
+ ],
+ "formato": 1
+}
